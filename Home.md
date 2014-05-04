@@ -19,7 +19,7 @@ Project to create the libjsqlite.so used in geopaparazzi
    * [['Compiling and expected results'|Compiling-and-expected-results]]
    * [['Adding new project sources'|Adding-new-project-sources]]
    * [['Known portions of the project that do not work'|Known-portions-of-the-project-that-do-not-work]]
-   * [['when the use of `ndk-build clean` fails'|when-the-use-of-ndk--build-clean-fails]]
+   * [['when the use of `ndk-build clean` fails'|when-the-use-of-ndk-build-clean-fails]]
 
 ---
 2014-05-04: Mark Johnson, Berlin Germany
