@@ -1,7 +1,10 @@
 
+[<-- 'List of Themes'] (Home#themes) 
+
+
 ---
 
-Configuration used presently [2014-01-04]:
+Configuration used presently [**2014-01-04**]:
 * Android_4.1.1.mk  (Spatialite 4.1.1) [of which `Android.mk` is a copy]
    * iconv-1.13.1.mk
       * using directory `libiconv-1.13.1`
