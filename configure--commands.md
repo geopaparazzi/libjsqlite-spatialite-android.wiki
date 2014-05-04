@@ -1,4 +1,6 @@
 
+[<-- 'List of Themes'] (Home#themes) 
+
 ---
 `./configure` commands:
 * as a general rule, most projects can be configured with:
