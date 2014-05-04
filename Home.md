@@ -1,1 +1,26 @@
 Welcome to the libjsqlite-spatialite-android wiki!
+
+Project to create the libjsqlite.so used in geopaparazzi
+* `android-ndk-r9c` was used to compile this project properly
+   * `LOCAL_LDLIBS is always ignored for static libraries`
+* for proper SpatialIndex support, the rtree module must be activated in the sqlite.mk files
+   * `-DSQLITE_ENABLE_RTREE=1` in the common_sqlite_flags
+* in the `archive` directory there is a 
+   * `20140105.libjsqlite.4.1.1.tar.bz2` 
+      * with the compiled versions of `libjsqlite.so` for
+         * `armeabi`, `armeabi-v7a` and `x86`
+---
+<a name="themes"/>
+* `Themes`:
+   * [['Directory structure'|Directory-structure]]
+   * [['Configuration used presently [2014-01-04]'|Configuration-used-presently]]
+   * [['./configure` commands'|configure-commands]]
+   * [['Compiling and expected results'|Compiling-and-expected-results]]
+   * [['Adding new project sources'|Adding-new-project-sources]]
+   * [['Known portions of the project that do not work'|Known-portions-of-the-project-that-do-not-work]]
+   * [['when the use of `ndk-build clean` fails'|when-the-use-of-ndk--build-clean-fails]]
+
+---
+2014-05-04: Mark Johnson, Berlin Germany
+
+---
