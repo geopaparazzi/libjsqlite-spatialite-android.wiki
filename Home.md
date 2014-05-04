@@ -6,7 +6,7 @@ Project to create the libjsqlite.so used in geopaparazzi
 * for proper SpatialIndex support, the rtree module must be activated in the sqlite.mk files
    * `-DSQLITE_ENABLE_RTREE=1` in the common_sqlite_flags
 * in the `archive` directory there is a 
-   * [[`20140105.libjsqlite.4.1.1.tar.bz2` 7.6 MB |https://github.com/geopaparazzi/libjsqlite-spatialite-android/blob/master/archive/20140105.libjsqlite.4.1.1.tar.bz2 ]]
+   * [[`20140105.libjsqlite.4.1.1.tar.bz2` - 7.6 MB |https://github.com/geopaparazzi/libjsqlite-spatialite-android/blob/master/archive/20140105.libjsqlite.4.1.1.tar.bz2 ]]
       * with the compiled versions of `libjsqlite.so` for
          * `armeabi`, `armeabi-v7a` and `x86`
 
