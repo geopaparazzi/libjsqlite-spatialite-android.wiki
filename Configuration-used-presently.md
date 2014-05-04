@@ -1,8 +1,10 @@
-
 [<-- 'List of Themes'] (Home#themes) 
 
 
 ---
+
+Project to create the libjsqlite.so, for Spatialite 4.1.1 
+* `android-ndk-r9c` was used to compile this project properly
 
 Configuration used presently [**2014-01-04**]:
 * Android_4.1.1.mk  (Spatialite 4.1.1) [of which `Android.mk` is a copy]
