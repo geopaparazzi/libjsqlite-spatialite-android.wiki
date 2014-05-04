@@ -14,7 +14,7 @@ Project to create the libjsqlite.so used in geopaparazzi
 <a name="themes"/>
 * `Themes`:
    * [['Directory structure'|Directory-structure]]
-   * [['Configuration used presently [2014-01-04]'|Configuration-used-presently]]
+   * [['Configuration used presently [2014-01-04 - spatialite 4.1.1]'|Configuration-used-presently]]
    * [['./configure` commands'|configure--commands]]
    * [['Compiling and expected results'|Compiling-and-expected-results]]
    * [['Adding new project sources'|Adding-new-project-sources]]
