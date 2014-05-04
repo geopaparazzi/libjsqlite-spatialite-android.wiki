@@ -9,6 +9,7 @@ Project to create the libjsqlite.so used in geopaparazzi
    * `20140105.libjsqlite.4.1.1.tar.bz2` 
       * with the compiled versions of `libjsqlite.so` for
          * `armeabi`, `armeabi-v7a` and `x86`
+
 ---
 <a name="themes"/>
 * `Themes`:
