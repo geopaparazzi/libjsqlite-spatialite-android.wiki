@@ -1,5 +1,4 @@
 
-
 ---
 `./configure` commands:
 * as a general rule, most projects can be configured with:
@@ -9,14 +8,14 @@
    * needed settings must be done in the `sqlite-*.mk` files
 * with `spatialite`this rule does ***NOT*** apply.  [spatialite-users: 2014-01-02]
    * you must adapt the `./configure` depending on the GEOS-related settings
-      * `GEOS &lt; 3.3.0`
+      * `GEOS < 3.3.0`
          * `./configure --build=x86_64-pc-linux-gnu --host=arm-linux-eabi`
             * please note: these versions are nowadays completely obsolete and always impliy: `--disable-geosadvanced=yes`
       * `GEOS 3.3.x`
          * <pre>./configure --build=x86_64-pc-linux-gnu --host=arm-linux-eabi
             --enable-geosadvanced=yes</pre>
             * but always implies: `--disable-geostrunk=yes`
-      * `GEOS &gt; 3.4.x`
+      * `GEOS > 3.4.x`
          * <pre>./configure --build=x86_64-pc-linux-gnu --host=arm-linux-eabi
            --enable-geosadvanced=yes --enable-geostrunk=yes</pre>
             * (e.g. suppprting the Delaunay Triangulation)
