@@ -14,6 +14,14 @@ The original source code archive can be found in the `archive` directory
    * **used by**:
       * [['rasterlite2-4.2.0.mk - Rasterlite2 - with Spatialite 4.2.0-dev'|Rasterlite2---rasterlite2-4.2.0.mk]]
 
+
+---
+***compile errors**
+```
+curl-7.36.0/include/curl/curlrules.h:142:3: error: size of array '__curl_rule_01__' is negative
+curl-7.36.0/include/curl/curlrules.h:152:3: error: size of array '__curl_rule_02__' is negative
+```
+
 ---
 2014-05-05: Mark Johnson, Berlin Germany
 
