@@ -42,11 +42,6 @@ The source code used here is based of the **development** version extracted on
          * `cairo-svg.h`
          * `cairo-pdf.h`
 
-* `rl2wms.c`
-   * `... fatal error: ...`
-      * changed `libxml/parser.h` to
-         * `parser.h`
-
 ---
 **Note:**
 * when compiled, `rasterlite2.c` receives the following errors:
