@@ -35,7 +35,7 @@ Project to create the libjsqlite.so used in geopaparazzi
             * [[`geos-3.4.2.mk`|geos-3.4.2.mk]]
 
 ---
-   * [['Android_4.2.0.mk - for Spatialite 4.2.0, without Rasterlite2'|Android_4.2.0.mk]]
+   * [['Android_4.2.0.mk - for Spatialite 4.2.0, without Rasterlite2'|Android_4.2.0.mk]] **(not yet tested)**
       * [[`jsqlite-20120209.mk`|jsqlite-20120209.mk]]
          * [[`sqlite-3080100.mk`|sqlite-3080100.mk]]
          * [['spatialite-4.2.0.mk'|spatialite-4.2.0.mk]]
