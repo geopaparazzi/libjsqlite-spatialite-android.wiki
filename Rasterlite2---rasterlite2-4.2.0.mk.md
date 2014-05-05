@@ -24,7 +24,7 @@ The source code used here is based of the **development** version extracted on
          * `libjpeg-8d.mk`
    * `giflib-5.0.6.mk`
    * `cairo-1.12.14.mk`
-   * `libpng-1.6.10.mk`
+   * [[`libpng-1.6.10.mk` | libpng---libpng-1.6.10.mk]]
    * `libwebp-0.4.0.mk`
    * **more, no doubt, will be added**
    * `lzma-xz-5.0.5.mk`
