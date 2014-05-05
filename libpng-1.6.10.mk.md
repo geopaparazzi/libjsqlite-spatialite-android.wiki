@@ -17,8 +17,9 @@ The original source code archive can be found in the `archive` directory
       * will be read in from `png.h`
 
 ---
-* **used by**:
-   * [['rasterlite2-4.2.0.mk - Rasterlite2 - with Spatialite 4.2.0-dev'|Rasterlite2---rasterlite2-4.2.0.mk]]
+* [`libpng-1.6.10.mk`] (https://github.com/geopaparazzi/libjsqlite-spatialite-android/blob/master/libjsqlite-spatialite-android/spatialite-android-library/jni/libpng-1.6.10.mk)
+   * **used by**:
+      * [['rasterlite2-4.2.0.mk - Rasterlite2 - with Spatialite 4.2.0-dev'|Rasterlite2---rasterlite2-4.2.0.mk]]
 
 ---
 2014-05-05: Mark Johnson, Berlin Germany
