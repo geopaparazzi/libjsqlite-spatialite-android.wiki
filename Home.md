@@ -25,9 +25,33 @@ Project to create the libjsqlite.so used in geopaparazzi
 <a name="projects"/>
 * `Projects`:
    * [['Android_4.1.1.mk - for Spatialite 4.1.1'|Android_4.1.1.mk]]
+      * [[`jsqlite-20120209.mk`|jsqlite-20120209.mk]]
+         * [[`sqlite-3080100.mk`|sqlite-3080100.mk]]
+         * [['spatialite-4.1.1.mk '|spatialite-4.1.1.mk]]
+            * [[`iconv-1.13.1.mk`|iconv-1.13.1.mk]]
+               * For Spatialite with VirtualShapes,VirtualXL support
+                  * `iconv` is needed
+            * [[`proj4-4.8.0.mk`|proj4-4.8.0.mk]]
+            * [[`geos-3.4.2.mk`|geos-3.4.2.mk]]
    * [['Android_4.2.0.mk - for Spatialite 4.2.0, without Rasterlite2'|Android_4.2.0.mk]]
+      * [[`jsqlite-20120209.mk`|jsqlite-20120209.mk]]
+         * [[`sqlite-3080100.mk`|sqlite-3080100.mk]]
+         * [['spatialite-4.2.0.mk'|spatialite-4.2.0.mk]]
+            * [[`iconv-1.13.1.mk`|iconv-1.13.1.mk]]
+               * For Spatialite with VirtualShapes,VirtualXL support
+                  * `iconv` is needed
+            * [[`proj4-4.8.0.mk`|proj4-4.8.0.mk]]
+            * [[`geos-3.4.2.mk`|geos-3.4.2.mk]]
    * [['Android_R4.2.0.mk - for Spatialite 4.2.0, with Rasterlite2'|Android_R4.2.0.mk]]
-      * [['rasterlite2-4.2.0.mk - Rasterlite2 - with Spatialite 4.2.0-dev'|Rasterlite2---rasterlite2-4.2.0.mk]]
+      * [[`jsqlite-R4.2.0.mk`|jsqlite-R4.2.0.mk]]
+         * [[`sqlite-3080100.mk`|sqlite-3080100.mk]]
+         * [['spatialite-4.2.0.mk '|spatialite-4.2.0.mk]]
+            * [[`iconv-1.13.1.mk`|iconv-1.13.1.mk]]
+               * For Spatialite with VirtualShapes,VirtualXL support
+                  * `iconv` is needed
+            * [[`proj4-4.8.0.mk`|proj4-4.8.0.mk]]
+            * [[`geos-3.4.2.mk`|geos-3.4.2.mk]]
+         * [['rasterlite2-4.2.0.mk - Rasterlite2 - with Spatialite 4.2.0-dev'|Rasterlite2---rasterlite2-4.2.0.mk]]
 
 ---
 2014-05-04: Mark Johnson, Berlin Germany
