@@ -1,0 +1,20 @@
+---
+[<-- 'List of Themes'] (Home#themes) 
+
+[<-- 'List of Projects'] (Home#projects) 
+
+---
+**libxml2-2.9.1.mk - for Rasterlite2**
+
+The original source code archive can be found in the `archive` directory
+* [[`libxml2-2.9.1.tar.gz` - 898.5.4 kB |https://github.com/geopaparazzi/libjsqlite-spatialite-android/blob/master/archive/libxml2-2.9.1.tar.gz ]]
+
+---
+* **dependent on**
+   * `iconv-1.13.1.mk` 
+
+
+---
+2014-05-05: Mark Johnson, Berlin Germany
+
+---
