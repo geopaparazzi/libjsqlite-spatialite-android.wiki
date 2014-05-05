@@ -1,0 +1,19 @@
+---
+[<-- 'List of Themes'] (Home#themes) 
+
+[<-- 'List of Projects'] (Home#projects) 
+
+---
+**cairo-1.12.14.mk - for Rasterlite2**
+
+The original source code archive can be found in the `archive` directory
+* [[`cairo-1.12.14.tar.xz` - 898.5 kB |https://github.com/geopaparazzi/libjsqlite-spatialite-android/blob/master/archive/cairo-1.12.14.tar.xz ]]
+
+---
+* **used by**:
+   * [['rasterlite2-4.2.0.mk - Rasterlite2 - with Spatialite 4.2.0-dev'|Rasterlite2---rasterlite2-4.2.0.mk]]
+
+---
+2014-05-05: Mark Johnson, Berlin Germany
+
+---
