@@ -27,10 +27,10 @@ The source code used here is based of the **development** version extracted on
 **Note:**
 * when compiled, it receives the following errors:
 
----
+```
 /tmp/ccBXOaPj.s: Assembler messages:
 /tmp/ccBXOaPj.s:254: Error: branch out of range
----
+```
 
 * to resolve this it must be compile without without `-g` and `-O` added:
    * `rasterlite2_flags := -O` 
