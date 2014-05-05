@@ -16,10 +16,11 @@ The original source code archive can be found in the `archive` directory
 
 
 ---
-***compile errors**
+***compile errors***
+* `curl-7.36.0/include/curl/curlrules.h`
 ```
-curl-7.36.0/include/curl/curlrules.h:142:3: error: size of array '__curl_rule_01__' is negative
-curl-7.36.0/include/curl/curlrules.h:152:3: error: size of array '__curl_rule_02__' is negative
+:142:3: error: size of array '__curl_rule_01__' is negative
+;152:3: error: size of array '__curl_rule_02__' is negative
 ```
 
 ---
