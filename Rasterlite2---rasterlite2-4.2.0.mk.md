@@ -22,7 +22,7 @@ The source code used here is based of the **development** version extracted on
          * [[`proj4-4.8.0.mk`|proj4-4.8.0.mk]]
          * [[`libtiff-4.0.3.mk`|libtiff-4.0.3.mk]]
          * [[`libjpeg-8d.mk`|libjpeg-8d.mk]]
-   * [[`giflib-5.0.6.mk`|]]
+   * [[`giflib-5.0.6.mk`|giflib-5.0.6.mk]]
    * [[`cairo-1.12.14.mk`|cairo-1.12.14.mk]]
    * [[`libpng-1.6.10.mk` | libpng-1.6.10.mk]]
    * [[`libwebp-0.4.0.mk`|libwebp-0.4.0.mk]]
