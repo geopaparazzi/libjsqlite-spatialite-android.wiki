@@ -25,14 +25,14 @@ The source code used here is based of the **development** version extracted on
 
 ---
 **Note:**
-* when compiled, it receives the following errors:
+* when compiled, `rasterlite2.c` receives the following errors:
 
 ```
 /tmp/ccBXOaPj.s: Assembler messages:
 /tmp/ccBXOaPj.s:254: Error: branch out of range
 ```
 
-* to resolve this `rasterlite2.c` must be compile 
+* to resolve this it must be compiled
    * without `-g` and `-O` added (which overrides  -g):
       * `rasterlite2_flags := -O` in `rasterlite2-4.2.0.mk`
 
