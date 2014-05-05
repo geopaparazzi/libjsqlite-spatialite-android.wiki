@@ -11,8 +11,8 @@ The original source code archive can be found in the `archive` directory
 
 ---
 * [`libxml2-2.9.1.mk`] (https://github.com/geopaparazzi/libjsqlite-spatialite-android/blob/master/libjsqlite-spatialite-android/spatialite-android-library/jni/libxml2-2.9.1.mk)
-* **dependent on**
-   * [[`iconv-1.13.1.mk`|iconv-1.13.1.mk]] 
+   * **dependent on**
+      * [[`iconv-1.13.1.mk`|iconv-1.13.1.mk]] 
 
 
 ---
