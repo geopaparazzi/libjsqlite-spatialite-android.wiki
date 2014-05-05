@@ -11,9 +11,9 @@ The original source code archive can be found in the `archive` directory
 
 ---
 * **used in**
-   * `[[`spatialite-4.1.1.mk` | spatialite-4.1.1.mk]]` 
-   * `[[`spatialite-4.2.0.mk` | spatialite-4.2.0.mk]]` 
-   * `[[`libxml2-2.9.1` | libxml2-2.9.1]]`
+   * [[`spatialite-4.1.1.mk` | spatialite-4.1.1.mk]]
+   * [[`spatialite-4.2.0.mk` | spatialite-4.2.0.mk]] 
+   * [[`libxml2-2.9.1` | libxml2-2.9.1]]
 
 
 ---
