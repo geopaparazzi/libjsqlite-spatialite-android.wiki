@@ -10,7 +10,6 @@ The original source code archive can be found in the `archive` directory
 * [[`libiconv-1.13.1.tar.gz` - 4.7 MB |https://github.com/geopaparazzi/libjsqlite-spatialite-android/blob/master/archive/libiconv-1.13.1.tar.gz ]]
 
 ---
----
 * [iconv-1.13.1.mk] (https://github.com/geopaparazzi/libjsqlite-spatialite-android/blob/master/libjsqlite-spatialite-android/spatialite-android-library/jni/iconv-1.13.1.mk)
    * **used in**
       * [[`spatialite-4.1.1.mk` | spatialite-4.1.1.mk]]
