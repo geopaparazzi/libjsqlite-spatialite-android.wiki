@@ -15,15 +15,15 @@
       * `ndk-build`
 
 ---
-* `Android_R4.2.0.mk`
-   * `jsqlite-R4.2.0.mk`
-      * `sqlite-3080100.mk`
-      * `spatialite-4.2.0.mk`
-         * `iconv-1.13.1.mk`
+* [[`Android_R4.2.0.mk`|Android_R4.2.0.mk]]
+   * [[`jsqlite-R4.2.0.mk`|jsqlite-R4.2.0.mk]]
+      * [[`sqlite-3080100.mk`|sqlite-3080100.mk]]
+      * [['spatialite-4.2.0.mk without Rasterlite2 '|spatialite-4.2.0.mk]]
+         * [[`iconv-1.13.1.mk`|iconv-1.13.1.mk]]
             * For Spatialite with VirtualShapes,VirtualXL support
                * `iconv` is needed
-         * `proj4-4.8.0.mk`
-         * `geos-3.4.2.mk`
+         * [[`proj4-4.8.0.mk`|proj4-4.8.0.mk]]
+         * [[`geos-3.4.2.mk`|geos-3.4.2.mk]]
       * [['rasterlite2-4.2.0.mk - Rasterlite2 - with Spatialite 4.2.0-dev'|Rasterlite2---rasterlite2-4.2.0.mk]]
 
 ---
