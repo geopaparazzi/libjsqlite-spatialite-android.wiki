@@ -7,7 +7,7 @@
 **libpng-1.6.10.mk - for Rasterlite2**
 
 The original source code archive can be found in the `archive` directory
-* [[`libpng-1.6.10.tar.xz` - 898.5.4 kB |https://github.com/geopaparazzi/libjsqlite-spatialite-android/blob/master/archive/libpng-1.6.10.tar.xz ]]
+* [[`libpng-1.6.10.tar.xz` - 898.5 kB |https://github.com/geopaparazzi/libjsqlite-spatialite-android/blob/master/archive/libpng-1.6.10.tar.xz ]]
 
 ---
 * unpacked from archive
