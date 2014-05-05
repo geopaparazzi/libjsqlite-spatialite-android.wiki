@@ -20,6 +20,8 @@
       * `sqlite-3080100.mk`
       * `spatialite-4.2.0.mk`
          * `iconv-1.13.1.mk`
+            * For Spatialite with VirtualShapes,VirtualXL support
+               * `iconv` is needed
          * `proj4-4.8.0.mk`
          * `geos-3.4.2.mk`
       * `iconv-1.13.1.mk`
