@@ -14,6 +14,20 @@
       * `ndk-build`
 
 ---
+* `Android_4.1.1.mk`
+   * `jsqlite-R4.2.0.mk`
+      * `sqlite-3080100.mk`
+      * `spatialite-4.1.1.mk`
+         * `iconv-1.13.1.mk`
+            * For Spatialite with VirtualShapes,VirtualXL support
+               * `iconv` is needed
+         * `proj4-4.8.0.mk`
+         * `geos-3.4.2.mk`
+      * `iconv-1.13.1.mk`
+      * `proj4-4.8.0.mk`
+      * `geos-3.4.2.mk`
+
+---
 **Note**:
 * with `ndk-build V=1` 
    * you can see where flags for compiling are being used
