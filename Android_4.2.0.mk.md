@@ -8,6 +8,13 @@
 * this is based [2014-05-02] on **development** coded extracted on `2014-05-02`
 
 ---
+* to create this project:
+   * replace `Android.mk` with `Android_4.2.0.mk` 
+   * run
+      * `ndk-build clean`
+      * `ndk-build`
+
+---
 2014-05-05: Mark Johnson, Berlin Germany
 
 ---
