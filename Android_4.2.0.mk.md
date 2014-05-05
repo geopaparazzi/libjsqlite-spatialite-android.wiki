@@ -8,6 +8,17 @@
 * this is based [2014-05-02] on **development** coded extracted on `2014-05-02`
 
 ---
+* [[`Android_4.2.0.mk`|Android_4.2.0.mk]]
+   * [[`jsqlite-R4.2.0.mk`|jsqlite-R4.2.0.mk]]
+      * [[`sqlite-3080100.mk`|sqlite-3080100.mk]]
+      * [['spatialite-4.2.0.mk without Rasterlite2 '|spatialite-4.2.0.mk]]
+         * [[`iconv-1.13.1.mk`|iconv-1.13.1.mk]]
+            * For Spatialite with VirtualShapes,VirtualXL support
+               * `iconv` is needed
+         * [[`proj4-4.8.0.mk`|proj4-4.8.0.mk]]
+         * [[`geos-3.4.2.mk`|geos-3.4.2.mk]]
+
+---
 * to create this project:
    * replace `Android.mk` with `Android_4.2.0.mk` 
    * run
