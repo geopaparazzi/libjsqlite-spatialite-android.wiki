@@ -34,6 +34,9 @@ The source code used here is based of the **development** version extracted on
    * `rl2paint.c:56:25: fatal error: cairo/cairo.h`
       * changed `cairo/cairo.h` to
          * `cairo.h`
+      * the same for 
+         * `cairo-svg.h`
+         * `cairo-pdf.h`
 
 ---
 **Note:**
