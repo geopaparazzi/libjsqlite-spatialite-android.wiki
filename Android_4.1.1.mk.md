@@ -6,6 +6,13 @@
 ---
 **Android_4.1.1.mk - for Spatialite 4.1.1**
 
+---
+* to create this project:
+   * replace `Android.mk` with `Android_4.1.1.mk` 
+   * run
+      * `ndk-build clean`
+      * `ndk-build`
+
 
 ---
 2014-05-05: Mark Johnson, Berlin Germany
