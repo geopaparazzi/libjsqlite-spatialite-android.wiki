@@ -27,7 +27,7 @@
       * `iconv-1.13.1.mk`
       * `proj4-4.8.0.mk`
       * `geos-3.4.2.mk`
-      * [['Rasterlite2 - with Spatialite 4.2.0-dev'|Rasterlite2---rasterlite2-4.2.0.mk]]
+      * [['Rasterlite2 - with Spatialite 4.2.0-dev - rasterlite2-4.2.0.mk'|Rasterlite2---rasterlite2-4.2.0.mk]]
 
 ---
 **Note**:
