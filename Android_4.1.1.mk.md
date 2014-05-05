@@ -7,7 +7,7 @@
 **Android_4.1.1.mk - for Spatialite 4.1.1**
 
 ---
-* `Android_4.1.1.mk`
+* [`Android_4.1.1.mk`] (https://github.com/geopaparazzi/libjsqlite-spatialite-android/blob/master/libjsqlite-spatialite-android/spatialite-android-library/jni/Android_4.1.1.mk)
    * [[`jsqlite-20120209.mk`|jsqlite-20120209.mk]]
       * [[`sqlite-3080100.mk`|sqlite-3080100.mk]]
       * [['spatialite-4.1.1.mk '|spatialite-4.1.1.mk]]
