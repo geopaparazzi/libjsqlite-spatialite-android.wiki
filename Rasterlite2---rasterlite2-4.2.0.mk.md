@@ -44,8 +44,6 @@ The source code used here is based of the **development** version extracted on
 
 * `rl2wms.c`
    * `... fatal error: ...`
-      * changed `curl/curl.h` to
-         * `curl.h`
       * changed `libxml/parser.h` to
          * `parser.h`
 
