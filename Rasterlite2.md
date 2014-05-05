@@ -32,11 +32,13 @@ The source code used here is based of the **development** version extracted on
 /tmp/ccBXOaPj.s:254: Error: branch out of range
 ```
 
-* to resolve this it must be compile without without `-g` and `-O` added:
-   * `rasterlite2_flags := -O` 
+* to resolve this it must be compile without without `-g` and `-O` added (which overrides  -g):
+   * `rasterlite2_flags := -O` in `rasterlite2-4.2.0.mk`
 
 * with `ndk-build V=1` 
    * you can see where flags for compiling are being used
+      * the `-g` comes first (from the original `Makefile` of the project) 
+      * `-O` comes later, overriding `-g`
 
 ---
 2014-05-05: Mark Johnson, Berlin Germany
