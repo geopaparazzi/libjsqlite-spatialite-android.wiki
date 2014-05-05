@@ -16,6 +16,8 @@ The development source code from 2014-05-02 can be found in the `archive` direct
 ---
 * **dependent on**::
    * [['proj4-4.8.0.mk '|proj4-4.8.0.mk]]
+   * [[`libtiff-4.0.3.mk`|libtiff-4.0.3.mk]]
+   * [[`libjpeg-8d.mk`|libjpeg-8d.mk]]
 
 ---
 2014-05-05: Mark Johnson, Berlin Germany
