@@ -20,7 +20,7 @@ This function is now DEPRECATED because is not reentrant (not thread safe);
 
 ---
 * **used by**:
-   * [['spatialite-R4.2.0.mk '|spatialite-R4.2.0.mk]]
+   * [['Android_R4.2.0.mk - for Spatialite 4.2.0, with Rasterlite2'|Android_R4.2.0.mk]]
       * same as [[`jsqlite-20120209.mk`|jsqlite-20120209.mk]] **plus** support for
          * [['rasterlite2-4.2.0.mk - Rasterlite2 - with Spatialite 4.2.0-dev'|Rasterlite2---rasterlite2-4.2.0.mk]]
 
