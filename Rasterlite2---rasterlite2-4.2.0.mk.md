@@ -26,7 +26,8 @@ The source code used here is based of the **development** version extracted on
    * `cairo-1.12.14.mk`
    * [[`libpng-1.6.10.mk` | libpng---libpng-1.6.10.mk]]
    * `libwebp-0.4.0.mk`
-   * [[`libxml2-2.9.1` | libxml2-2.9.1]]
+   * [[`libxml2-2.9.1.mk` | libxml2-2.9.1.mk]]
+      * [[`iconv-1.13.1.mk`|iconv-1.13.1.mk]]
    * **more, no doubt, will be added**
    * `lzma-xz-5.0.5.mk`
       * this has not yet been properly built
