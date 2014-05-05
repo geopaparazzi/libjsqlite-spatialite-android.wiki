@@ -11,7 +11,7 @@
 * [[`Android_4.2.0.mk`|Android_4.2.0.mk]]
    * [[`jsqlite-R4.2.0.mk`|jsqlite-R4.2.0.mk]]
       * [[`sqlite-3080100.mk`|sqlite-3080100.mk]]
-      * [['spatialite-4.2.0.mk without Rasterlite2 '|spatialite-4.2.0.mk]]
+      * [['spatialite-4.2.0.mk'|spatialite-4.2.0.mk]]
          * [[`iconv-1.13.1.mk`|iconv-1.13.1.mk]]
             * For Spatialite with VirtualShapes,VirtualXL support
                * `iconv` is needed
