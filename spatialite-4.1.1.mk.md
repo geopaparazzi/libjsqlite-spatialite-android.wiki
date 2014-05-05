@@ -1,0 +1,20 @@
+---
+[<-- 'List of Themes'] (Home#themes) 
+
+[<-- 'List of Projects'] (Home#projects) 
+
+---
+**Spatialite 4.1.1**
+
+The original source code archive can be found in the `archive` directory
+* [[`libspatialite-4.1.1.tar.gz` - 3.8 MB |https://github.com/geopaparazzi/libjsqlite-spatialite-android/blob/master/archive/libspatialite-4.1.1.tar.gz ]]
+
+---
+* **dependent on**:
+   * [[`iconv-1.13.1.mk` | iconv-1.13.1.mk]]
+
+
+---
+2014-05-05: Mark Johnson, Berlin Germany
+
+---
