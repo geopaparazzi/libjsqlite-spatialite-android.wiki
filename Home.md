@@ -73,8 +73,8 @@ Project to create the libjsqlite.so used in geopaparazzi
                * this has not yet been properly built
 
 ---
-* **any `*.mk` files `not` found above in the project **
-   * should be consider, for the moment at least, unusable
+* any `*.mk` files `not` found above in the project
+   * should be considered, for the moment at least, **unusable**
 
 ---
 2014-05-05: Mark Johnson, Berlin Germany
