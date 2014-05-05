@@ -23,6 +23,17 @@ The source code used here is based of the **development** version extracted on
    * `lzma-xz-5.0.5.mk`
       * this has not yet been properly built
 
+---
+**Note:**
+* when compiled, it receives the following errors:
+
+---
+/tmp/ccBXOaPj.s: Assembler messages:
+/tmp/ccBXOaPj.s:254: Error: branch out of range
+---
+
+* to resolve this it must be compile without without `-g` and `-O` added:
+   * `rasterlite2_flags := -O` 
 
 ---
 2014-05-05: Mark Johnson, Berlin Germany
