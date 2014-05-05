@@ -8,7 +8,7 @@
 
 ---
 * `Android_4.1.1.mk`
-   * [[`jsqlite-R4.2.0.mk`|jsqlite-R4.2.0.mk]]
+   * [[`jsqlite-20120209.mk`|jsqlite-20120209.mk]]
       * [[`sqlite-3080100.mk`|sqlite-3080100.mk]]
       * [['spatialite-4.1.1.mk '|spatialite-4.1.1.mk]]
          * [[`iconv-1.13.1.mk`|iconv-1.13.1.mk]]
