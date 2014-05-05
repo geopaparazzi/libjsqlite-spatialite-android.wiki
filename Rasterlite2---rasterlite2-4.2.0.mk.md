@@ -34,6 +34,7 @@ The source code used here is based of the **development** version extracted on
    * `rl2paint.c:56:25: fatal error: cairo/cairo.h`
       * changed `cairo/cairo.h` to
          * `cairo.h`
+
 ---
 **Note:**
 * when compiled, `rasterlite2.c` receives the following errors:
