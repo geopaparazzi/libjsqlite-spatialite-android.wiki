@@ -15,22 +15,23 @@ The source code used here is based of the **development** version extracted on
       * reference in project make file [[`jsqlite-R4.2.0.mk`|jsqlite-R4.2.0.mk]]
 
 ---
-* **dependent on**:
-   * [[`sqlite-3080100.mk`|sqlite-3080100.mk]]
-   * [[`libgeotiff-1.4.0.mk`|libgeotiff-1.4.0.mk]]
-      * which is depends on
-         * [[`proj4-4.8.0.mk`|proj4-4.8.0.mk]]
-         * [[`libtiff-4.0.3.mk`|libtiff-4.0.3.mk]]
-         * [[`libjpeg-8d.mk`|libjpeg-8d.mk]]
-   * [[`giflib-5.0.6.mk`|giflib-5.0.6.mk]]
-   * [[`cairo-1.12.14.mk`|cairo-1.12.14.mk]]
-   * [[`libpng-1.6.10.mk` | libpng-1.6.10.mk]]
-   * [[`libwebp-0.4.0.mk`|libwebp-0.4.0.mk]]
-   * [[`libxml2-2.9.1.mk`| libxml2-2.9.1.mk]]
-      * [[`iconv-1.13.1.mk`|iconv-1.13.1.mk]]
-   * [[`libcurl-7.36.0.mk`|libcurl-7.36.0.mk]]
-   * [[`lzma-xz-5.0.5.mk`|lzma-xz-5.0.5.mk]]
-      * this has not yet been properly built
+* [`rasterlite2-4.2.0.mk`](https://github.com/geopaparazzi/libjsqlite-spatialite-android/blob/master/libjsqlite-spatialite-android/spatialite-android-library/jni/rasterlite2-4.2.0.mk)
+   * **dependent on**:
+      * [[`sqlite-3080100.mk`|sqlite-3080100.mk]]
+      * [[`libgeotiff-1.4.0.mk`|libgeotiff-1.4.0.mk]]
+         * which is depends on
+            * [[`proj4-4.8.0.mk`|proj4-4.8.0.mk]]
+            * [[`libtiff-4.0.3.mk`|libtiff-4.0.3.mk]]
+            * [[`libjpeg-8d.mk`|libjpeg-8d.mk]]
+      * [[`giflib-5.0.6.mk`|giflib-5.0.6.mk]]
+      * [[`cairo-1.12.14.mk`|cairo-1.12.14.mk]]
+      * [[`libpng-1.6.10.mk` | libpng-1.6.10.mk]]
+      * [[`libwebp-0.4.0.mk`|libwebp-0.4.0.mk]]
+      * [[`libxml2-2.9.1.mk`| libxml2-2.9.1.mk]]
+         * [[`iconv-1.13.1.mk`|iconv-1.13.1.mk]]
+      * [[`libcurl-7.36.0.mk`|libcurl-7.36.0.mk]]
+      * [[`lzma-xz-5.0.5.mk`|lzma-xz-5.0.5.mk]]
+         * this has not yet been properly built
 
 ---
 **needed code changes**
