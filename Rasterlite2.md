@@ -1,0 +1,31 @@
+[<-- 'List of Themes'] (Home#themes) 
+
+The source code used here is based of the **development** version extracted on
+* 2014-05-02
+* [[`20140502.librasterlite2-4.2.0.tar.bz2` - 14.4 MB |https://github.com/geopaparazzi/libjsqlite-spatialite-android/blob/master/archive/20140502.librasterlite2-4.2.0.tar.bz2 ]]
+
+---
+* used in project make file `Android_R4.2.0.mk`
+   * make file `rasterlite2-4.2.0.mk`
+      * reference in project make file `jsqlite-R4.2.0.mk`
+
+---
+* **dependent on**:
+   * `sqlite-3080100.mk`
+   * `libgeotiff-1.4.0.mk`
+      * which is depends on
+         * `proj4-4.8.0.mk`
+         * `libtiff-4.0.3.mk`
+         * `libjpeg-8d.mk`
+   * `giflib-5.0.6.mk`
+   * `cairo-1.12.14.mk`
+   * **more, no doubt, will be added**
+   * `lzma-xz-5.0.5.mk`
+      * this has not yet been properly built
+
+
+---
+2014-05-05: Mark Johnson, Berlin Germany
+
+---
+
