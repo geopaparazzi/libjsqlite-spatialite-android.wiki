@@ -22,6 +22,14 @@ Project to create the libjsqlite.so used in geopaparazzi
    * [['when the use of `ndk-build clean` fails'|when-the-use-of-ndk-build-clean-fails]]
 
 ---
+<a name="projects"/>
+* `Projects`:
+   * [['Android_4.1.1.mk - for Spatialite 4.1.1'|Android_4.1.1.mk]]
+   * [['Android_4.2.0.mk - for Spatialite 4.2.0, without Rasterlite2'|Android_4.2.0.mk]]
+   * [['Android_R4.2.0.mk - for Spatialite 4.2.0, with Rasterlite2'|Android_R4.2.0.mk]]
+      * [['Rasterlite2 - with Spatialite 4.2.0-dev'|Rasterlite2---rasterlite2-4.2.0.mk]]
+
+---
 2014-05-04: Mark Johnson, Berlin Germany
 
 ---
