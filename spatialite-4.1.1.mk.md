@@ -10,10 +10,12 @@ The original source code archive can be found in the `archive` directory
 * [[`libspatialite-4.1.1.tar.gz` - 3.8 MB |https://github.com/geopaparazzi/libjsqlite-spatialite-android/blob/master/archive/libspatialite-4.1.1.tar.gz ]]
 
 ---
-* **dependent on**:
-   * [[`iconv-1.13.1.mk` | iconv-1.13.1.mk]]
-   * [['proj4-4.8.0.mk '|proj4-4.8.0.mk]]
-   * [[`geos-3.4.2.mk`|geos-3.4.2.mk]]
+---
+* [spatialite-4.1.1.mk] (https://github.com/geopaparazzi/libjsqlite-spatialite-android/blob/master/libjsqlite-spatialite-android/spatialite-android-library/jni/spatialite-4.1.1.mk)
+   * **dependent on**:
+      * [[`iconv-1.13.1.mk` | iconv-1.13.1.mk]]
+      * [['proj4-4.8.0.mk '|proj4-4.8.0.mk]]
+      * [[`geos-3.4.2.mk`|geos-3.4.2.mk]]
 
 
 ---
