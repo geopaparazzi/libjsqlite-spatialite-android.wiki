@@ -15,7 +15,7 @@
       * `ndk-build`
 
 ---
-* [[`Android_R4.2.0.mk`|Android_R4.2.0.mk]]
+* `Android_R4.2.0.mk`
    * [[`jsqlite-R4.2.0.mk`|jsqlite-R4.2.0.mk]]
       * [[`sqlite-3080100.mk`|sqlite-3080100.mk]]
       * [['spatialite-4.2.0.mk '|spatialite-4.2.0.mk]]
