@@ -35,9 +35,8 @@ The source code used here is based of the **development** version extracted on
 * to resolve this it must be compile without without `-g` and `-O` added:
    * `rasterlite2_flags := -O` 
 
-* with
-   * `ndk-build V=1` 
-      * you can see where flags for compiling are being used
+* with `ndk-build V=1` 
+   * you can see where flags for compiling are being used
 
 ---
 2014-05-05: Mark Johnson, Berlin Germany
