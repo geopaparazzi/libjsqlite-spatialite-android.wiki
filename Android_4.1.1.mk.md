@@ -23,9 +23,6 @@
                * `iconv` is needed
          * `proj4-4.8.0.mk`
          * `geos-3.4.2.mk`
-      * `iconv-1.13.1.mk`
-      * `proj4-4.8.0.mk`
-      * `geos-3.4.2.mk`
 
 ---
 **Note**:
