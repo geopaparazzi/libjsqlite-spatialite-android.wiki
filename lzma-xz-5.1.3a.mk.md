@@ -35,7 +35,7 @@ The original source code archive can be found in the `archive` directory
 
 * `xxz-5.1.3alpha/src/liblzma/common/common.h`
 
-```
+```c
 :58:4: error: #error UINT32_C is not defined and unsigned int is not 32-bit.
 :122:4: error: #error size_t is not 32-bit or 64-bit
 :126:3: error: #error size_t is not 32-bit or 64-bit
@@ -45,14 +45,14 @@ The original source code archive can be found in the `archive` directory
 
 * `xz-5.1.3alpha/src/liblzma/check/check.c:13`
 
-```
+```c
 src/liblzma/common/common.h:112:27: error: expected ';', ',' or ')' before 'in'
 src/liblzma/common/common.h:155:2: error: unknown type name 'lzma_code_function'
 src/liblzma/common/common.h:267:51: error: expected ';', ',' or ')' before 'in'
 ```
 
 
----
+---c
 * **code change**
    * `none as yet`: 
 
