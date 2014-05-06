@@ -59,6 +59,9 @@ src/liblzma/common/common.h:267:51: error: expected ';', ',' or ')' before 'in'
       * but only when 
          * `UINT32_C` is not defined and
             * is `_WIN32` or `_MSC_VER` 
+               * which is **not** the case
+
+* same problem as in [--> 'libcurl-7.36.0.mk'] (libcurl-7.36.0.mk#error_cause) 
 
 ---
 * **code changes**
