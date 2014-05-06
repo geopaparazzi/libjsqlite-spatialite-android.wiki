@@ -17,16 +17,30 @@ The original source code archive can be found in the `archive` directory
 
 ---
 ***compile errors***
-* `xz-5.1.3alpha/src/common/mythread.h`
+* `lzma <= check.c`
+   * `xz-5.1.3alpha/src/common/mythread.h`
 ```
  :85:1:error: unknown type name 'sigset_t'
 ```
-* `sigset_t` is however defined in android
-   * `arch-arm/usr/include/asm/signal.h:typedef unsigned long sigset_t;
-`
+      * `sigset_t` is however defined in android
+         * `arch-arm/usr/include/asm/signal.h:typedef unsigned long sigset_t;`
 
-* **cause**
-   * **unknown** 2015-05-06
+      * **cause**
+         * `-DMYTHREAD_ENABLED=1` in `lzma-xz-5.1.3a.mk` was not set
+
+   * `xxz-5.1.3alpha/src/liblzma/common/common.h`
+```
+:58:4: error: #error UINT32_C is not defined and unsigned int is not 32-bit.
+:122:4: error: #error size_t is not 32-bit or 64-bit
+:126:3: error: #error size_t is not 32-bit or 64-bit
+```
+
+   * `xz-5.1.3alpha/src/liblzma/check/check.c:13`
+```
+common.h:112:27: error: expected ';', ',' or ')' before 'in'
+common.h:155:2: error: unknown type name 'lzma_code_function'
+common.h:267:51: error: expected ';', ',' or ')' before 'in'
+```
 
 
 ---
