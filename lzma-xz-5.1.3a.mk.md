@@ -29,9 +29,10 @@ lzma_flags := \
       * `./configure --build=x86_64-pc-linux-gnu --host=arm-linux-eabi`
          * with `make` it had compiled properly
 
-**Will be left for future reference**
 
 ---
+
+**Will be left for future reference**, but otherwise ignore it
 
 ```c
 /* definition to expand macro then apply to pragma message */
