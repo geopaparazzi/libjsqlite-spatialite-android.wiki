@@ -25,11 +25,12 @@ The original source code archive can be found in the `archive` directory
 
 ```
 
-      * `sigset_t` is however defined in android
-         * `arch-arm/usr/include/asm/signal.h:typedef unsigned long sigset_t;`
+* `sigset_t` is however defined in android
+   * `arch-arm/usr/include/asm/signal.h:typedef unsigned long sigset_t;`
 
-      * **cause**
-         * `-DMYTHREAD_ENABLED=1` in `lzma-xz-5.1.3a.mk` was not set
+* **cause**
+   * `-DMYTHREAD_ENABLED=1` in `lzma-xz-5.1.3a.mk` was not set
+
 
    * `xxz-5.1.3alpha/src/liblzma/common/common.h`
 
