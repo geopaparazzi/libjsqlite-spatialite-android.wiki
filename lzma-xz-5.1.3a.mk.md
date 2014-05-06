@@ -26,7 +26,11 @@ The original source code archive can be found in the `archive` directory
 #pragma message(VAR_NAME_VALUE(UINT_MAX))
 /*
 note: #pragma message: UINT32_C=UINT32_C
+// this is being defined in limits.h: with
+// #define	UINT_MAX	0xffffffffU	/* max value for an unsigned int */
 note: #pragma message: UINT_MAX=0xffffffffU
+#define UINT_MAX UINT32_C(4294967295)
+note: #pragma message: UINT_MAX=4294967295U
 */
 ```
 
