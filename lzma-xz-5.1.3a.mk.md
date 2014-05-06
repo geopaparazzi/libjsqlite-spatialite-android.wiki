@@ -14,6 +14,19 @@ The original source code archive can be found in the `archive` directory
    * **used by**:
       * [['rasterlite2-4.2.0.mk - Rasterlite2 - with Spatialite 4.2.0-dev'|Rasterlite2---rasterlite2-4.2.0.mk]]
 
+
+---
+* Note: all the **errors** below were resolve when using the following in `lzma-xz-5.1.3a.mk`
+   * as was done in the `Makefile`created with
+      * `./configure --build=x86_64-pc-linux-gnu --host=arm-linux-eabi `
+
+```c
+lzma_flags := \
+	-DHAVE_CONFIG_H \
+	-std=gnu99
+```
+**Will be left for future reference**
+
 ---
 
 ```c
@@ -33,9 +46,6 @@ note: #pragma message: UINT_MAX=0xffffffffU
 note: #pragma message: UINT_MAX=4294967295U
 */
 ```
-
-
-
 ---
 ***compile errors***
 * `lzma <= check.c`
