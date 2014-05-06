@@ -31,8 +31,9 @@ The original source code archive can be found in the `archive` directory
 * **cause**
    * `-DMYTHREAD_ENABLED=1` in `lzma-xz-5.1.3a.mk` was not set
 
+--
 
-   * `xxz-5.1.3alpha/src/liblzma/common/common.h`
+* `xxz-5.1.3alpha/src/liblzma/common/common.h`
 
 ```
 :58:4: error: #error UINT32_C is not defined and unsigned int is not 32-bit.
@@ -40,7 +41,10 @@ The original source code archive can be found in the `archive` directory
 :126:3: error: #error size_t is not 32-bit or 64-bit
 ```
 
-   * `xz-5.1.3alpha/src/liblzma/check/check.c:13`
+--
+
+* `xz-5.1.3alpha/src/liblzma/check/check.c:13`
+
 ```
 common.h:112:27: error: expected ';', ',' or ')' before 'in'
 common.h:155:2: error: unknown type name 'lzma_code_function'
