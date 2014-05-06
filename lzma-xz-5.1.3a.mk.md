@@ -54,6 +54,8 @@ src/liblzma/common/common.h:267:51: error: expected ';', ',' or ')' before 'in'
 // 'in' is a 'const uint8_t *restrict', which may be caused by the above '58.4' error
 ```
 
+* `uint8_c` is defined in `src/liblzma/api/lzma.h`
+   * `typedef unsigned __int8 uint8_t`
 
 ---
 * **code changes**
