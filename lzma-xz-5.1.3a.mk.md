@@ -46,9 +46,9 @@ The original source code archive can be found in the `archive` directory
 * `xz-5.1.3alpha/src/liblzma/check/check.c:13`
 
 ```
-common.h:112:27: error: expected ';', ',' or ')' before 'in'
-common.h:155:2: error: unknown type name 'lzma_code_function'
-common.h:267:51: error: expected ';', ',' or ')' before 'in'
+src/liblzma/common/common.h:112:27: error: expected ';', ',' or ')' before 'in'
+src/liblzma/common/common.h:155:2: error: unknown type name 'lzma_code_function'
+src/liblzma/common/common.h:267:51: error: expected ';', ',' or ')' before 'in'
 ```
 
 
