@@ -23,6 +23,7 @@ The original source code archive can be found in the `archive` directory
 ;152:3: error: size of array '__curl_rule_02__' is negative
 ```
 * **cause**
+<a name="error_cause"/>
    * during `./ configure` on 64-bit machine
       * `CURL_SIZEOF_CURL_OFF_T`
       * `CURL_SIZEOF_CURL_OFF_T`
@@ -33,7 +34,7 @@ The original source code archive can be found in the `archive` directory
 
 
 ---
-* **code change**
+* **code changes**
    * `curl-7.36.0/include/curl/curlbuild.h`
       * `#define CURL_SIZEOF_LONG 4`
       * `#define CURL_SIZEOF_CURL_OFF_T 4`
