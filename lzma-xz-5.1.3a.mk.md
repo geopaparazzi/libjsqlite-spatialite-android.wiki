@@ -69,6 +69,9 @@ note: #pragma message: UINT_MAX=4294967295U
       * `stdint.h` is being read, so `uint8_t` is known
       * `limits.h` is being read, so `SIZE_MAX` is known
          * `#line 46 "stdint.h being read\n"`
+   * `value of UINT_MAX=0xffffffffU`
+      * `#define UINT_MAX UINT32_C(4294967295)`
+         * removed errors 58:4,122:4 and 126:3
 
 --
 
@@ -94,7 +97,8 @@ src/liblzma/common/common.h:267:51: error: expected ';', ',' or ')' before 'in'
 
 ---
 * **code changes**
-   * `none as yet`: 
+   * `xz-5.1.3alpha/src/common/sysdefs.h`: 
+      * `#define UINT_MAX UINT32_C(4294967295)`
 
 
 ---
