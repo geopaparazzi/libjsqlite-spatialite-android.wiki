@@ -56,6 +56,9 @@ src/liblzma/common/common.h:267:51: error: expected ';', ',' or ')' before 'in'
 
 * `uint8_c` is defined in `src/liblzma/api/lzma.h`
    * `typedef unsigned __int8 uint8_t`
+      * but only when 
+         * `UINT32_C` is not defined and
+            * is `_WIN32` or `_MSC_VER` 
 
 ---
 * **code changes**
