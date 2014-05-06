@@ -33,7 +33,7 @@ The original source code archive can be found in the `archive` directory
 
 --
 
-* `xxz-5.1.3alpha/src/liblzma/common/common.h`
+* `xz-5.1.3alpha/src/common/sysdefs.h`
 
 ```c
 :58:4: error: #error UINT32_C is not defined and unsigned int is not 32-bit.
