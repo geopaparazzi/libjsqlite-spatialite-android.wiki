@@ -22,6 +22,7 @@ The original source code archive can be found in the `archive` directory
 ```
  :85:1:error: unknown type name 'sigset_t'
 ```
+
       * `sigset_t` is however defined in android
          * `arch-arm/usr/include/asm/signal.h:typedef unsigned long sigset_t;`
 
@@ -29,6 +30,7 @@ The original source code archive can be found in the `archive` directory
          * `-DMYTHREAD_ENABLED=1` in `lzma-xz-5.1.3a.mk` was not set
 
    * `xxz-5.1.3alpha/src/liblzma/common/common.h`
+
 ```
 :58:4: error: #error UINT32_C is not defined and unsigned int is not 32-bit.
 :122:4: error: #error size_t is not 32-bit or 64-bit
