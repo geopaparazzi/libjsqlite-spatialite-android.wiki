@@ -14,6 +14,16 @@ The original source code archive can be found in the `archive` directory
    * **used by**:
       * [['rasterlite2-4.2.0.mk - Rasterlite2 - with Spatialite 4.2.0-dev'|Rasterlite2---rasterlite2-4.2.0.mk]]
 
+---
+
+```c
+/* definition to expand macro then apply to pragma message */
+#define VALUE_TO_STRING(x) #x
+#define VALUE(x) VALUE_TO_STRING(x)
+#define VAR_NAME_VALUE(var) #var "="  VALUE(var)
+//
+#pragma message(VAR_NAME_VALUE(UINT_MAX))
+```
 
 ---
 ***compile errors***
@@ -43,8 +53,10 @@ The original source code archive can be found in the `archive` directory
 
 * **cause**
    * `-DHAVE_STDINT_H=1` in `lzma-xz-5.1.3a.mk` was not being set
+   * `-DHAVE_LIMITS_H=1` in `lzma-xz-5.1.3a.mk` was not being set
       * this does **not** resolve the `check.c:13` problem
       * `stdint.h` is being read, so `uint8_t` is known
+      * `limits.h` is being read, so `SIZE_MAX` is known
          * `#line 46 "stdint.h being read\n"`
 
 --
