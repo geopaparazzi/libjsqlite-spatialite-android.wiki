@@ -17,14 +17,18 @@ The original source code archive can be found in the `archive` directory
 
 ---
 * Note: all the **errors** below were resolve when using the following in `lzma-xz-5.1.3a.mk`
-   * as was done in the `Makefile`created with
-      * `./configure --build=x86_64-pc-linux-gnu --host=arm-linux-eabi `
 
 ```c
 lzma_flags := \
-	-DHAVE_CONFIG_H \
-	-std=gnu99
+-DHAVE_CONFIG_H \
+-E \
+-std=gnu99
 ```
+
+   * as was done in the `Makefile` created with
+      * `./configure --build=x86_64-pc-linux-gnu --host=arm-linux-eabi`
+         * with `make` it had compiled properly
+
 **Will be left for future reference**
 
 ---
