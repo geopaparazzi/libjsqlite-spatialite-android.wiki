@@ -44,6 +44,7 @@ The original source code archive can be found in the `archive` directory
 * **cause**
    * `-DHAVE_STDINT_H=1` in `lzma-xz-5.1.3a.mk` was not being set
       * this does **not** resolve the `check.c:13` problem
+      * `stdint.h` is being read, so `uint8_t` is known
 
 --
 
