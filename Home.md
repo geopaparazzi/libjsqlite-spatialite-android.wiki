@@ -24,6 +24,7 @@ Project to create the libjsqlite.so used in geopaparazzi
 ---
 <a name="projects"/>
 * `Projects`:
+<a name="projects_4.1.1"/>
    * [['Android_4.1.1.mk - for Spatialite 4.1.1'|Android_4.1.1.mk]]
       * [[`jsqlite-20120209.mk`|jsqlite-20120209.mk]]
          * [[`sqlite-3080100.mk`|sqlite-3080100.mk]]
@@ -35,6 +36,7 @@ Project to create the libjsqlite.so used in geopaparazzi
             * [[`geos-3.4.2.mk`|geos-3.4.2.mk]]
 
 ---
+<a name="projects_4.2.0"/>
    * [['Android_4.2.0.mk - for Spatialite 4.2.0, without Rasterlite2'|Android_4.2.0.mk]] **(not yet tested)**
       * [[`jsqlite-20120209.mk`|jsqlite-20120209.mk]]
          * [[`sqlite-3080100.mk`|sqlite-3080100.mk]]
@@ -46,6 +48,7 @@ Project to create the libjsqlite.so used in geopaparazzi
             * [[`geos-3.4.2.mk`|geos-3.4.2.mk]]
 
 ---
+<a name="projects_R4.2.0"/>
    * [['Android_R4.2.0.mk - for Spatialite 4.2.0, with Rasterlite2'|Android_R4.2.0.mk]] **(under development)**
       * [[`jsqlite-R4.2.0.mk`|jsqlite-R4.2.0.mk]]
          * [[`sqlite-3080100.mk`|sqlite-3080100.mk]]
