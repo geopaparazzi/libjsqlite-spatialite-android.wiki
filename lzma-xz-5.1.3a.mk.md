@@ -21,9 +21,16 @@ The original source code archive can be found in the `archive` directory
 #define VALUE_TO_STRING(x) #x
 #define VALUE(x) VALUE_TO_STRING(x)
 #define VAR_NAME_VALUE(var) #var "="  VALUE(var)
-//
+// print out values
 #pragma message(VAR_NAME_VALUE(UINT_MAX))
+#pragma message(VAR_NAME_VALUE(UINT_MAX))
+/*
+note: #pragma message: UINT32_C=UINT32_C
+note: #pragma message: UINT_MAX=0xffffffffU
+*/
 ```
+
+
 
 ---
 ***compile errors***
