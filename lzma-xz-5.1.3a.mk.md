@@ -29,7 +29,7 @@ The original source code archive can be found in the `archive` directory
    * `arch-arm/usr/include/asm/signal.h:typedef unsigned long sigset_t;`
 
 * **cause**
-   * `-DMYTHREAD_ENABLED=1` in `lzma-xz-5.1.3a.mk` was not set
+   * `-DMYTHREAD_ENABLED=1` in `lzma-xz-5.1.3a.mk` was not being set
 
 --
 
@@ -40,6 +40,10 @@ The original source code archive can be found in the `archive` directory
 :122:4: error: #error size_t is not 32-bit or 64-bit
 :126:3: error: #error size_t is not 32-bit or 64-bit
 ```
+
+* **cause**
+   * `-DHAVE_STDINT_H=1` in `lzma-xz-5.1.3a.mk` was not being set
+      * this does **not** resolve the `check.c:13` problem
 
 --
 
