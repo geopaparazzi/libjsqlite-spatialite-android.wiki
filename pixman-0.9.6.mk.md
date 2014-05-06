@@ -15,6 +15,6 @@ The original source code archive can be found in the `archive` directory
       * [['cairo 1.12.14.mk for Rasterlite2 - with Spatialite 4.2.0-dev'|cairo 1.12.14.mk]]
 
 ---
-2014-05-05: Mark Johnson, Berlin Germany
+2014-05-06: Mark Johnson, Berlin Germany
 
 ---
