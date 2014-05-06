@@ -52,8 +52,8 @@ src/liblzma/common/common.h:267:51: error: expected ';', ',' or ')' before 'in'
 ```
 
 
----c
-* **code change**
+---
+* **code changes**
    * `none as yet`: 
 
 
