@@ -47,8 +47,11 @@ The original source code archive can be found in the `archive` directory
 
 ```c
 src/liblzma/common/common.h:112:27: error: expected ';', ',' or ')' before 'in'
+// 'in' is a 'const uint8_t *restrict', which may be caused by the above '58.4' error
 src/liblzma/common/common.h:155:2: error: unknown type name 'lzma_code_function'
+// 155 is caused by 112
 src/liblzma/common/common.h:267:51: error: expected ';', ',' or ')' before 'in'
+// 'in' is a 'const uint8_t *restrict', which may be caused by the above '58.4' error
 ```
 
 
