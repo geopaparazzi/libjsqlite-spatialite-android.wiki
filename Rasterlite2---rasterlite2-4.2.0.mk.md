@@ -31,7 +31,6 @@ The source code used here is based of the **development** version extracted on
          * [[`iconv-1.13.1.mk`|iconv-1.13.1.mk]]
       * [[`libcurl-7.36.0.mk`|libcurl-7.36.0.mk]]
       * [[`lzma-xz-5.1.3a.mk`|lzma-xz-5.1.3a.mk]]
-         * this has not yet been properly built
 
 ---
 **needed code changes**
