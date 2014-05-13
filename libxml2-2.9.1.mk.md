@@ -16,6 +16,13 @@ The original source code archive can be found in the `archive` directory
 
 
 ---
+*** flags settings***
+```
+xml2_flags := \
+	-DLIBXML_THREAD_ENABLED=1
+```
+
+---
 2014-05-05: Mark Johnson, Berlin Germany
 
 ---
