@@ -14,7 +14,16 @@ The original source code archive can be found in the `archive` directory
    * **used by**:
       * [['rasterlite2-4.2.0.mk - Rasterlite2 - with Spatialite 4.2.0-dev'|Rasterlite2---rasterlite2-4.2.0.mk]]
 
+
 ---
-2014-05-05: Mark Johnson, Berlin Germany
+
+***flags settings***
+
+```
+webp_flags := \
+ -DHAVE_CONFIG_H=1 
+```
+---
+2014-05-13: Mark Johnson, Berlin Germany
 
 ---
