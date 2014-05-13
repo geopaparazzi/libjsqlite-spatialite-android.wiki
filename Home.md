@@ -71,6 +71,7 @@ Project to create the libjsqlite.so used in geopaparazzi
                * [[`pixman-0.32.4.mk`|pixman-0.32.4.mk]]
             * [[`libpng-1.6.10.mk` | libpng-1.6.10.mk]]
             * [[`libwebp-0.4.0.mk`|libwebp-0.4.0.mk]]
+           bbbb* ***code changes***
                * this has not yet been properly built
             * [[`libxml2-2.9.1.mk`| libxml2-2.9.1.mk]]
                * [[`iconv-1.13.1.mk`|iconv-1.13.1.mk]]
