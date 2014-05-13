@@ -23,6 +23,13 @@ The original source code archive can be found in the `archive` directory
 webp_flags := \
  -DHAVE_CONFIG_H=1 
 ```
+
+---
+***code changes***
+* `cpu.c`
+   * added `machine/`
+      * `#include <machine/cpu-features.h>`
+
 ---
 2014-05-13: Mark Johnson, Berlin Germany
 
