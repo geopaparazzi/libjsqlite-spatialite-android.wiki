@@ -26,8 +26,9 @@ xml2_flags := \
 ```
 
 ***code changes***
-* ` /* # define USE_LOCALE */`
-   * to prevent the following errors:
+* in `trio.c`
+   * ` /* # define USE_LOCALE */`
+      * to prevent the following errors:
 
 ```
 error: 'struct lconv' has no member named 'decimal_point'
