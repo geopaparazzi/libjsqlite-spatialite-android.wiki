@@ -15,6 +15,16 @@ The original source code archive can be found in the `archive` directory
       * [['cairo 1.12.14.mk for Rasterlite2 - with Spatialite 4.2.0-dev'|cairo 1.12.14.mk]]
 
 ---
+
+***flags settings***
+
+```
+pixman_flags := \
+ -DHAVE_CONFIG_H=1 
+```
+
+
+---
 2014-05-13: Mark Johnson, Berlin Germany
 
 ---
