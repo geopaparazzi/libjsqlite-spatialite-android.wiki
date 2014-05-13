@@ -21,7 +21,8 @@ The original source code archive can be found in the `archive` directory
 
 ```
 xml2_flags := \
- -DHAVE_CONFIG_H \
+ -DHAVE_CONFIG_H=1 \
+ -D HAVE_ERRNO_H=0 \
  -DLIBXML_THREAD_ENABLED=1
 ```
 
