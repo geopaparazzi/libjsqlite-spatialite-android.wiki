@@ -39,7 +39,7 @@ Project to create the libjsqlite.so used in geopaparazzi
 <a name="project_4.2.0"/>
    * [['Android_4.2.0.mk - for Spatialite 4.2.0, without Rasterlite2'|Android_4.2.0.mk]] **(not yet tested)**
       * [[`jsqlite-20120209.mk`|jsqlite-20120209.mk]]
-         * [[`sqlite-3080100.mk`|sqlite-3080100.mk]]
+         * [[`sqlite-3080403.mk`|sqlite-3080403.mk]]
          * [['spatialite-4.2.0.mk'|spatialite-4.2.0.mk]]
             * [[`iconv-1.13.1.mk`|iconv-1.13.1.mk]]
                * For Spatialite with VirtualShapes,VirtualXL support
@@ -51,7 +51,7 @@ Project to create the libjsqlite.so used in geopaparazzi
 <a name="project_R4.2.0"/>
    * [['Android_R4.2.0.mk - for Spatialite 4.2.0, with Rasterlite2'|Android_R4.2.0.mk]] **(under development)**
       * [[`jsqlite-R4.2.0.mk`|jsqlite-R4.2.0.mk]]
-         * [[`sqlite-3080100.mk`|sqlite-3080100.mk]]
+         * [[`sqlite-3080403.mk`|sqlite-3080403.mk]]
          * [['spatialite-4.2.0.mk '|spatialite-4.2.0.mk]]
             * [[`iconv-1.13.1.mk`|iconv-1.13.1.mk]]
                * For Spatialite with VirtualShapes,VirtualXL support
@@ -67,7 +67,7 @@ Project to create the libjsqlite.so used in geopaparazzi
                   * [[`libjpeg-8d.mk`|libjpeg-8d.mk]]
             * [[`giflib-5.0.6.mk`|giflib-5.0.6.mk]]
             * [[`cairo-1.12.14.mk`|cairo-1.12.14.mk]]
-               * [[`pixman-0.9.6.mk`|pixman-0.9.6.mk]]
+               * [[`pixman-0.32.4.mk`|pixman-0.32.4.mk]]
                * this has not yet been properly built
             * [[`libpng-1.6.10.mk` | libpng-1.6.10.mk]]
             * [[`libwebp-0.4.0.mk`|libwebp-0.4.0.mk]]
@@ -81,6 +81,6 @@ Project to create the libjsqlite.so used in geopaparazzi
    * should be considered, for the moment at least, **unusable**
 
 ---
-2014-05-06: Mark Johnson, Berlin Germany
+2014-05-13: Mark Johnson, Berlin Germany
 
 ---
