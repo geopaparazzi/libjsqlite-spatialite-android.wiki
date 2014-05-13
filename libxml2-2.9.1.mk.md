@@ -17,7 +17,7 @@ The original source code archive can be found in the `archive` directory
 
 ---
 
-*** flags settings***
+***flags settings***
 
 ```
 xml2_flags := \
