@@ -59,6 +59,7 @@ Project to create the libjsqlite.so used in geopaparazzi
             * [[`proj4-4.8.0.mk`|proj4-4.8.0.mk]]
             * [[`geos-3.4.2.mk`|geos-3.4.2.mk]]
          * [['rasterlite2-4.2.0.mk - Rasterlite2 - with Spatialite 4.2.0-dev'|Rasterlite2---rasterlite2-4.2.0.mk]]
+            * ***code changes***
             * [[`sqlite-3080100.mk`|sqlite-3080100.mk]]
             * [[`libgeotiff-1.4.0.mk`|libgeotiff-1.4.0.mk]]
                * which is depends on
@@ -71,7 +72,7 @@ Project to create the libjsqlite.so used in geopaparazzi
                * [[`pixman-0.32.4.mk`|pixman-0.32.4.mk]]
             * [[`libpng-1.6.10.mk` | libpng-1.6.10.mk]]
             * [[`libwebp-0.4.0.mk`|libwebp-0.4.0.mk]]
-           bbbb* ***code changes***
+               * ***code changes***
                * this has not yet been properly built
             * [[`libxml2-2.9.1.mk`| libxml2-2.9.1.mk]]
                * [[`iconv-1.13.1.mk`|iconv-1.13.1.mk]]
