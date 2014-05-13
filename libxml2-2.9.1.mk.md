@@ -16,12 +16,25 @@ The original source code archive can be found in the `archive` directory
 
 
 ---
+
 *** flags settings***
+
 ```
 xml2_flags := \
  -DHAVE_CONFIG_H \
  -DLIBXML_THREAD_ENABLED=1
 ```
+
+***code changes***
+* ` /* # define USE_LOCALE */`
+   * to prevent the following errors:
+
+```
+error: 'struct lconv' has no member named 'decimal_point'
+error: 'struct lconv' has no member named 'thousands_sep'
+error: 'struct lconv' has no member named 'grouping'
+```
+
 
 ---
 2014-05-05: Mark Johnson, Berlin Germany
