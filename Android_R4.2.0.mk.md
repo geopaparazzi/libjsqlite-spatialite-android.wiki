@@ -19,7 +19,7 @@
 ---
 * [`Android_R4.2.0.mk`] (https://github.com/geopaparazzi/libjsqlite-spatialite-android/blob/master/libjsqlite-spatialite-android/spatialite-android-library/jni/Android_R4.2.0.mk)
    * [[`jsqlite-R4.2.0.mk`|jsqlite-R4.2.0.mk]]
-      * [[`sqlite-3080100.mk`|sqlite-3080100.mk]]
+      * [[`sqlite-3080404.mk`|sqlite-3080403.mk]]
       * [['spatialite-4.2.0.mk '|spatialite-4.2.0.mk]]
          * [[`iconv-1.13.1.mk`|iconv-1.13.1.mk]]
             * For Spatialite with VirtualShapes,VirtualXL support
