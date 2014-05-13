@@ -29,6 +29,9 @@ lzma_flags := \
       * `./configure --build=x86_64-pc-linux-gnu --host=arm-linux-eabi`
          * with `make` it had compiled properly
 
+---
+***link errors***
+*  no archive symbol table (run ranlib)` 
 
 ---
 
