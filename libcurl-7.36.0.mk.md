@@ -39,6 +39,10 @@ The original source code archive can be found in the `archive` directory
       * `#define CURL_SIZEOF_LONG 4`
       * `#define CURL_SIZEOF_CURL_OFF_T 4`
 
+   * `curl-7.36.0/src/tool_xattr.c:25:66: fatal error: sys/xattr.h: No such file or directory`
+      * `<linux/xattr.h>` instead of `<sys/xattr.h>`
+`
+
 ---
 2014-05-05: Mark Johnson, Berlin Germany
 
