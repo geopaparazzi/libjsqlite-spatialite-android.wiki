@@ -10,7 +10,7 @@
 ---
 * [`Android_4.2.0.mk`] (https://github.com/geopaparazzi/libjsqlite-spatialite-android/blob/master/libjsqlite-spatialite-android/spatialite-android-library/jni/Android_4.2.0.mk)
    * [[`jsqlite-20120209.mk`|jsqlite-20120209.mk]]
-      * [[`sqlite-3080100.mk`|sqlite-3080100.mk]]
+      * [[`sqlite-3080403.mk`|sqlite-3080403.mk]]
       * [['spatialite-4.2.0.mk'|spatialite-4.2.0.mk]]
          * [[`iconv-1.13.1.mk`|iconv-1.13.1.mk]]
             * For Spatialite with VirtualShapes,VirtualXL support
@@ -33,6 +33,6 @@
       * `-O` comes later, overriding `-g`
 
 ---
-2014-05-05: Mark Johnson, Berlin Germany
+2014-05-13: Mark Johnson, Berlin Germany
 
 ---
