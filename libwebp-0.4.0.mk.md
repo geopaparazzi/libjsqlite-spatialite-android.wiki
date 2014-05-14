@@ -35,7 +35,7 @@ webp_flags := \
 libwebp-0.4.0/src/dsp/cpu.c:60:3: error: unknown type name 'AndroidCpuFamily'
 libwebp-0.4.0/src/dsp/cpu.c:63:27: error: 'ANDROID_CPU_FAMILY_ARM' undeclared (first use in this function)
 libwebp-0.4.0/src/dsp/cpu.c:64:34: error: 'ANDROID_CPU_ARM_FEATURE_NEON' undeclared (first use in this function)
-``
+```
 
 ---
 2014-05-13: Mark Johnson, Berlin Germany
