@@ -15,6 +15,16 @@ The original source code archive can be found in the `archive` directory
       * [['rasterlite2-4.2.0.mk - Rasterlite2 - with Spatialite 4.2.0-dev'|Rasterlite2---rasterlite2-4.2.0.mk]]
 
 ---
+***flags settings***
+
+```
+cairo_flags := \
+ -DCAIRO_NO_MUTEX=1 \
+ -DHAVE_STDINT_H \
+ -DHAVE_UINT64_T 
+```
+
+---
 ***code changes***
 * `cairo-output-stream.c:318:32: error: 'struct lconv' has no member named 'decimal_point'`
    * `decimal_point = '.'; // locale_data->decimal_point;`
