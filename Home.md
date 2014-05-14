@@ -77,7 +77,8 @@ GEOPAPARAZZI: DaoSpatialite.JavaSqliteDescription[
 sqlite[3.8.4.3],spatialite[4.2.0-devel],
 proj4[Rel. 4.8.0, 6 March 2012],geos[3.4.2-CAPI-1.8.2 r3921],
 spatialite_properties[HasIconv[1],HasMathSql[1],HasGeoCallbacks[0],HasProj[1],
-HasGeos[1],HasGeosAdvanced[1],HasGeosTrunk[0],HasLwGeom[0],HasLibXML2[0],HasEpsg[1],HasFreeXL[0]],
+HasGeos[1],HasGeosAdvanced[1],HasGeosTrunk[0],HasLwGeom[0],
+HasLibXML2[0],HasEpsg[1],HasFreeXL[0]],
 rasterlite2_properties[none]]
 ```
 
