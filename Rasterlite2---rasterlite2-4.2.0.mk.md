@@ -36,6 +36,14 @@ The source code used here is based of the **development** version extracted on
       * [[`lzma-xz-5.1.3a.mk`|lzma-xz-5.1.3a.mk]]
 
 ---
+***flags settings***
+
+```
+rasterlite2_flags := \
+ -DTARGET_CPU=\"$(ANDROID_ABI)\" \
+ -O 
+```
+---
 **needed code changes**
 * `rl2paint.c`
    * `rl2paint.c:56:25: fatal error: cairo/cairo.h`
