@@ -15,6 +15,24 @@ The original source code archive can be found in the `archive` directory
       * [['rasterlite2-4.2.0.mk - Rasterlite2 - with Spatialite 4.2.0-dev'|Rasterlite2---rasterlite2-4.2.0.mk]]
 
 
+
+---
+*** 2014-05-14***: final version that compiled and linked properly
+
+```c
+./configure --host=arm-linux-androideabi --target=arm-linux-androideabi --enable-static --with-pic --disable-xz --disable-xzdec --disable-lzmainfo --disable-scripts --disable-lzmadec --disable-shared
+```
+
+```c
+lzma_flags := \
+	-DHAVE_CONFIG_H \
+ -g -O2 \
+	-std=gnu99
+```
+
+---
+
+**Will be left for future reference**, but otherwise ignore it
 ---
 * Note: all the **errors** below were resolve when using the following in `lzma-xz-5.1.3a.mk`
 
