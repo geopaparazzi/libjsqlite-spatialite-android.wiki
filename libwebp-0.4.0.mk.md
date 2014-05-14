@@ -57,7 +57,7 @@ endif
             * `[armeabi-v7a] Compile thumb  : webp <= dec_neon.c`
             * `Error: selected processor does not support Thumb mode`  ...
                * resolved after adding `-mfpu=neon`
-      * and add to the **end of ** `Android_R4.2.0.mk`
+      * and add to the **end of** `Android_R4.2.0.mk`
          * `$(call import-module,android/cpufeatures`
 
 ```c
