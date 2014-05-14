@@ -61,7 +61,7 @@ endif
 
 ---
 <a name="project_4.2.0"/>
-   * [['Android_4.2.0.mk - for Spatialite 4.2.0, without Rasterlite2'|Android_4.2.0.mk]] **(not yet tested)**
+   * [['Android_4.2.0.mk - for Spatialite 4.2.0, without Rasterlite2'|Android_4.2.0.mk]] 
       * [[`jsqlite-20120209.mk`|jsqlite-20120209.mk]]
          * [[`sqlite-3080403.mk`|sqlite-3080403.mk]]
          * [['spatialite-4.2.0.mk'|spatialite-4.2.0.mk]]
@@ -70,6 +70,16 @@ endif
                   * `iconv` is needed
             * [[`proj4-4.8.0.mk`|proj4-4.8.0.mk]]
             * [[`geos-3.4.2.mk`|geos-3.4.2.mk]]
+
+* first test look correct:
+```c
+GEOPAPARAZZI: DaoSpatialite.JavaSqliteDescription[
+sqlite[3.8.4.3],spatialite[4.2.0-devel],
+proj4[Rel. 4.8.0, 6 March 2012],geos[3.4.2-CAPI-1.8.2 r3921],
+spatialite_properties[HasIconv[1],HasMathSql[1],HasGeoCallbacks[0],HasProj[1],
+HasGeos[1],HasGeosAdvanced[1],HasGeosTrunk[0],HasLwGeom[0],HasLibXML2[0],HasEpsg[1],HasFreeXL[0]],
+rasterlite2_properties[none]]
+```
 
 ---
 <a name="project_R4.2.0"/>
