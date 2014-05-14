@@ -61,8 +61,12 @@
          * added to: `Android_R4.2.0.mk`
             * [[`Android NDK CPU Features detection library`|http://www.kandroid.org/ndk/docs/CPU-FEATURES.html]]
 
+   * add the following in the projects that need `cpufeatures`
+      * in this case [[`libwebp-0.4.0.mk`|libwebp-0.4.0.mk]]
+      * `LOCAL_STATIC_LIBRARIES := cpufeatures`
+         * after the source files
+   a add as **last** entry in `Android_R4.2.0.mk`
 ```c
-LOCAL_STATIC_LIBRARIES := cpufeatures
 $(call import-module,android/cpufeatures)
 ```
 
