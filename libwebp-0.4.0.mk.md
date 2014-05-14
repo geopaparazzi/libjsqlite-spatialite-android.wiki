@@ -31,10 +31,11 @@ webp_flags := \
       * `#include <machine/cpu-features.h>`
 
 * this later caused to following while compiling for `armeabi-v7a`:
+   * `libwebp-0.4.0/src/dsp/cpu.c`
 ```c
-libwebp-0.4.0/src/dsp/cpu.c:60:3: error: unknown type name 'AndroidCpuFamily'
-libwebp-0.4.0/src/dsp/cpu.c:63:27: error: 'ANDROID_CPU_FAMILY_ARM' undeclared (first use in this function)
-libwebp-0.4.0/src/dsp/cpu.c:64:34: error: 'ANDROID_CPU_ARM_FEATURE_NEON' undeclared (first use in this function)
+:60:3: error: unknown type name 'AndroidCpuFamily'
+:63:27: error: 'ANDROID_CPU_FAMILY_ARM' undeclared (first use in this function)
+:64:34: error: 'ANDROID_CPU_ARM_FEATURE_NEON' undeclared (first use in this function)
 ```
 
 ---
