@@ -18,7 +18,7 @@ Project to create the libjsqlite.so used in geopaparazzi
          * must be used for `armeabi  armeabi-v7a`
          * but **not** used for `x86`
 
-```c
+```bash
 webp_flags := \
  -DHAVE_CONFIG_H=1 
 
