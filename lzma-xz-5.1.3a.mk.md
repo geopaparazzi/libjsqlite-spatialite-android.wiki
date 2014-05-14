@@ -31,7 +31,7 @@ lzma_flags := \
 
 ---
 ***link errors***
-*  no archive symbol table (run ranlib)` 
+*  `/obj/local/armeabi/liblzma.a: no archive symbol table (run ranlib)` 
 
 ---
 
