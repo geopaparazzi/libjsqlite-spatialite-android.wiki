@@ -54,10 +54,12 @@
       * the `-g` comes first (from the original `Makefile` of the project) 
       * `-O` comes later, overriding `-g`
 
+<a name="cpufeatures"/>
 * ` unknown type name 'AndroidCpuFamily'`
    * after compiling correctly for `armeabi`
       * `armeabi-v7a` failed during **libwebp**
          * added to: `Android_R4.2.0.mk`
+            * [[`Android NDK CPU Features detection library`|http://www.kandroid.org/ndk/docs/CPU-FEATURES.html]]
 
 ```c
 LOCAL_STATIC_LIBRARIES := cpufeatures
