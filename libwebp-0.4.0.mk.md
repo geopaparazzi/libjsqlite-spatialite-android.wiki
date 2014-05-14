@@ -21,7 +21,8 @@ The original source code archive can be found in the `archive` directory
 
 ```
 webp_flags := \
- -DHAVE_CONFIG_H=1 
+ -DHAVE_CONFIG_H=1 \
+ -mfpu=neon
 ```
 
 ---
@@ -29,6 +30,8 @@ webp_flags := \
 * `cpu.c`
    * added `machine/`
       * `#include <machine/cpu-features.h>`
+         * this is ***not needed*** after adding
+            * `LOCAL_STATIC_LIBRARIES := cpufeatures` to `libwebp-0.4.0.mk`
 
 * this later caused to following while compiling for `armeabi-v7a`:
    * `libwebp-0.4.0/src/dsp/cpu.c`
@@ -45,6 +48,9 @@ webp_flags := \
          * `armeabi-v7a` : Assembler messages:
             * `[armeabi-v7a] Compile thumb  : webp <= dec_neon.c`
             * `Error: selected processor does not support Thumb mode`  ...
+               * resolved after adding `-mfpu=neon`
+      * and add to the **end of ** `Android_R4.2.0.mk`
+         * `$(call import-module,android/cpufeatures`
 
 
 
