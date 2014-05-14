@@ -24,8 +24,12 @@ webp_flags := \
 
 ifeq ($(TARGET_ARCH),x86)
  LOCAL_CFLAGS   := $(webp_flags)
-else
- LOCAL_CFLAGS   := -mfpu=neon $(webp_flags)
+else 
+ ifeq ($(TARGET_ARCH),mips)
+  LOCAL_CFLAGS   := $(webp_flags)
+ else
+  LOCAL_CFLAGS   := -mfpu=neon $(webp_flags)
+ endif
 endif
 ```
 
