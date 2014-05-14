@@ -37,6 +37,12 @@ webp_flags := \
 :63:27: error: 'ANDROID_CPU_FAMILY_ARM' undeclared (first use in this function)
 :64:34: error: 'ANDROID_CPU_ARM_FEATURE_NEON' undeclared (first use in this function)
 ```
+* added
+   * `LOCAL_STATIC_LIBRARIES := cpufeatures`to ``libwebp-0.4.0.mk``
+      * `#include <cpu-features.h>` in `libwebp-0.4.0/src/dsp/cpu.c`
+         * compiled and linked for
+            * `armeabi`
+
 
 ---
 2014-05-13: Mark Johnson, Berlin Germany
