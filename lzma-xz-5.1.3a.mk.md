@@ -27,14 +27,14 @@ The original source code archive can be found in the `archive` directory
 
 ```c
 lzma_flags := \
-	-DHAVE_CONFIG_H \
+ -DHAVE_CONFIG_H \
  -g -O2 \
-	-std=gnu99
+ -std=gnu99
 ```
 
 ---
-
 **Will be left for future reference**, but otherwise ignore it
+
 ---
 * Note: all the **errors** below were resolve when using the following in `lzma-xz-5.1.3a.mk`
 
