@@ -25,6 +25,12 @@ webp_flags := \
  -mfpu=neon
 ```
 
+* after source files:
+   * ``LOCAL_STATIC_LIBRARIES := cpufeatures` to `libwebp-0.4.0.mk`
+      * and add to the **end of ** `Android_R4.2.0.mk`
+         * `$(call import-module,android/cpufeatures`
+
+
 ---
 ***code changes***
 * `cpu.c`
@@ -52,9 +58,16 @@ webp_flags := \
       * and add to the **end of ** `Android_R4.2.0.mk`
          * `$(call import-module,android/cpufeatures`
 
+```c
+[armeabi-v7a] StaticLibrary  : libwebp.a
+[armeabi-v7a] SharedLibrary  : libjsqlite.so
+[armeabi-v7a] Install        : libjsqlite.so => libs/armeabi-v7a/libjsqlite.so
+```
 
+* at the moment we are happy
+   * `[x86]` is now compiling
 
 ---
-2014-05-13: Mark Johnson, Berlin Germany
+2014-05-14: Mark Johnson, Berlin Germany
 
 ---
