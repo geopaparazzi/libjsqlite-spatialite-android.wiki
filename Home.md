@@ -123,6 +123,12 @@ rasterlite2_properties[none]]
             * [[`libcurl-7.36.0.mk`|libcurl-7.36.0.mk]]
             * [[`lzma-xz-5.1.3a.mk`|lzma-xz-5.1.3a.mk]]
 
+* first results:
+   * the created library’s are only half the expected size
+```c
+
+```
+
 ---
 * any `*.mk` files `not` found above in the project
    * should be considered, for the moment at least, **unusable**
