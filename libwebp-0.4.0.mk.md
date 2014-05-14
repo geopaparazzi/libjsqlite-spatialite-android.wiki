@@ -20,9 +20,11 @@ The original source code archive can be found in the `archive` directory
 ***flags settings***
 
 ```
-webp_flags := \
- -DHAVE_CONFIG_H=1 \
- -mfpu=neon
+ifeq ($(TARGET_ARCH),x86)
+ LOCAL_CFLAGS   := $(webp_flags))
+else
+ LOCAL_CFLAGS   := -mfpu=neon $(webp_flags)
+endif
 ```
 
 * after source files:
