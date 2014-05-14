@@ -41,7 +41,7 @@
                   * this has not yet been properly built
             * [[`libpng-1.6.10.mk` | libpng-1.6.10.mk]]
             * [[`libwebp-0.4.0.mk`|libwebp-0.4.0.mk]]
-               * ***code changes needed***
+               * ***'cpufeatures' needed***
             * [[`libxml2-2.9.1.mk`| libxml2-2.9.1.mk]]
                * [[`iconv-1.13.1.mk`|iconv-1.13.1.mk]]
             * [[`libcurl-7.36.0.mk`|libcurl-7.36.0.mk]]
