@@ -53,6 +53,7 @@ Project to create the libjsqlite.so used in geopaparazzi
       * status **2014-05-14**:
          * `armeabi` compiled and linked
          * `armeabi-v7a`: failed with **libwebp**
+            * ` unknown type name 'AndroidCpuFamily`
          * `X86`
       * [[`jsqlite-R4.2.0.mk`|jsqlite-R4.2.0.mk]]
          * [[`sqlite-3080403.mk`|sqlite-3080403.mk]]
