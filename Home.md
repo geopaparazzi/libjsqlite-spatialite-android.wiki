@@ -51,10 +51,13 @@ Project to create the libjsqlite.so used in geopaparazzi
 <a name="project_R4.2.0"/>
    * [['Android_R4.2.0.mk - for Spatialite 4.2.0, with Rasterlite2'|Android_R4.2.0.mk]] **(under development)**
       * status **2014-05-14**:
-         * `armeabi` compiled and linked
-         * `armeabi-v7a`: failed with **libwebp cpu.c**
+         * `armeabi` compiled and linked (with `-mfpu=neon')
+         * `armeabi-v7a`: 
             * [['unknown type name 'AndroidCpuFamily'|Android_R4.2.0.mk#cpufeatures]]
+            * `-mfpu=neon' added to `libwebp-0.4.0.mk` file
          * `X86`
+            * `[x86] Compile : webp <= alpha.c`
+               * `cc1: error: unrecognized command line option '-mfpu=neon'`
       * [[`jsqlite-R4.2.0.mk`|jsqlite-R4.2.0.mk]]
          * [[`sqlite-3080403.mk`|sqlite-3080403.mk]]
          * [['spatialite-4.2.0.mk '|spatialite-4.2.0.mk]]
@@ -75,7 +78,7 @@ Project to create the libjsqlite.so used in geopaparazzi
             * [[`cairo-1.12.14.mk`|cairo-1.12.14.mk]]
                * ***code changes needed***
                * [[`pixman-0.32.4.mk`|pixman-0.32.4.mk]]
-                  * this has not yet been properly built
+                  * removed from `cairo-1.12.14.mk`
             * [[`libpng-1.6.10.mk` | libpng-1.6.10.mk]]
             * [[`libwebp-0.4.0.mk`|libwebp-0.4.0.mk]]
                * ***code changes needed***
