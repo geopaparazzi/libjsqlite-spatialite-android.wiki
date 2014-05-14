@@ -29,7 +29,7 @@ endif
 
 * after source files:
    * ``LOCAL_STATIC_LIBRARIES := cpufeatures` to `libwebp-0.4.0.mk`
-      * and add to the **end of ** `Android_R4.2.0.mk`
+      * and add to the **end of** `Android_R4.2.0.mk`
          * `$(call import-module,android/cpufeatures`
 
 
