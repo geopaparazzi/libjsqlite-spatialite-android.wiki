@@ -71,11 +71,11 @@ endif
 <a name="project_R4.2.0"/>
    * [['Android_R4.2.0.mk - for Spatialite 4.2.0, with Rasterlite2'|Android_R4.2.0.mk]] **(under development)**
       * status **2014-05-14**:
-         * `armeabi` compiled and linked (with `-mfpu=neon')
-         * `armeabi-v7a`:  compiled and linked (with `-mfpu=neon')
+         * `armeabi` compiled and linked (with `-mfpu=neon`)
+         * `armeabi-v7a`:  compiled and linked (with `-mfpu=neon`)
             * [['unknown type name 'AndroidCpuFamily'|Android_R4.2.0.mk#cpufeatures]]
             * `-mfpu=neon' added to `libwebp-0.4.0.mk` file
-         * `X86` compiled and linked (**without** `-mfpu=neon')
+         * `X86` compiled and linked (**without** `-mfpu=neon`)
             * `[x86] Compile : webp <= alpha.c`
                * `cc1: error: unrecognized command line option '-mfpu=neon'`
                   * use of `ifeq` in flag settings resolved this
