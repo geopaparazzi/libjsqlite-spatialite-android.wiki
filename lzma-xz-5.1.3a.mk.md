@@ -17,7 +17,7 @@ The original source code archive can be found in the `archive` directory
 
 
 ---
-***2014-05-14***: final version that compiled and linked properly
+**2014-05-14**: final version that compiled and linked properly
 
 ```c
 ./configure --host=arm-linux-androideabi --target=arm-linux-androideabi 
@@ -33,7 +33,7 @@ lzma_flags := \
 ```
 
 ---
-**Will be left for future reference**, but otherwise ignore it
+What follows **will be left for future reference**, but otherwise ignore it
 
 ---
 * Note: all the **errors** below were resolve when using the following in `lzma-xz-5.1.3a.mk`
