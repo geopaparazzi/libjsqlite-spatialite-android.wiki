@@ -42,6 +42,10 @@ webp_flags := \
       * `#include <cpu-features.h>` in `libwebp-0.4.0/src/dsp/cpu.c`
          * compiled and linked for
             * `armeabi`
+         * `armeabi-v7a` : Assembler messages:
+            * `[armeabi-v7a] Compile thumb  : webp <= dec_neon.c`
+            * `Error: selected processor does not support Thumb mode`  ...
+
 
 
 ---
