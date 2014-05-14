@@ -23,7 +23,7 @@ webp_flags := \
  -DHAVE_CONFIG_H=1 
 
 ifeq ($(TARGET_ARCH),x86)
- LOCAL_CFLAGS   := $(webp_flags))
+ LOCAL_CFLAGS   := $(webp_flags)
 else
  LOCAL_CFLAGS   := -mfpu=neon $(webp_flags)
 endif
@@ -75,9 +75,10 @@ endif
          * `armeabi-v7a`:  compiled and linked (with `-mfpu=neon')
             * [['unknown type name 'AndroidCpuFamily'|Android_R4.2.0.mk#cpufeatures]]
             * `-mfpu=neon' added to `libwebp-0.4.0.mk` file
-         * `X86` fails with `-mfpu=neon'
+         * `X86` compiled and linked (**without** `-mfpu=neon')
             * `[x86] Compile : webp <= alpha.c`
                * `cc1: error: unrecognized command line option '-mfpu=neon'`
+                  * use of `ifeq` in flag settings resolved this
       * [[`jsqlite-R4.2.0.mk`|jsqlite-R4.2.0.mk]]
          * [[`sqlite-3080403.mk`|sqlite-3080403.mk]]
          * [['spatialite-4.2.0.mk '|spatialite-4.2.0.mk]]
