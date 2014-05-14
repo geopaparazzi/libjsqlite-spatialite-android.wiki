@@ -17,7 +17,7 @@ The original source code archive can be found in the `archive` directory
 
 
 ---
-*** 2014-05-14***: final version that compiled and linked properly
+***2014-05-14***: final version that compiled and linked properly
 
 ```c
 ./configure --host=arm-linux-androideabi --target=arm-linux-androideabi 
