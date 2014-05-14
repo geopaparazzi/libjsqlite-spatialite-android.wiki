@@ -21,7 +21,7 @@ The original source code archive can be found in the `archive` directory
 
 ```bash
 ifeq ($(TARGET_ARCH),x86)
- LOCAL_CFLAGS   := $(webp_flags))
+ LOCAL_CFLAGS   := $(webp_flags)
 else
  LOCAL_CFLAGS   := -mfpu=neon $(webp_flags)
 endif
