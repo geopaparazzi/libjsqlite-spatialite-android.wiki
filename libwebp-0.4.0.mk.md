@@ -32,7 +32,7 @@ webp_flags := \
 
 
 ---
-***code changes***
+***code changes*** [2014-05-14: no longer needed]
 * `cpu.c`
    * added `machine/`
       * `#include <machine/cpu-features.h>`
