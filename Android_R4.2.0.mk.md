@@ -27,6 +27,25 @@
          * [[`proj4-4.8.0.mk`|proj4-4.8.0.mk]]
          * [[`geos-3.4.2.mk`|geos-3.4.2.mk]]
       * [['rasterlite2-4.2.0.mk - Rasterlite2 - with Spatialite 4.2.0-dev'|Rasterlite2---rasterlite2-4.2.0.mk]]
+            * ***code changes needed***
+            * [[`sqlite-3080100.mk`|sqlite-3080100.mk]]
+            * [[`libgeotiff-1.4.0.mk`|libgeotiff-1.4.0.mk]]
+               * which is depends on
+                  * [[`proj4-4.8.0.mk`|proj4-4.8.0.mk]]
+                  * [[`libtiff-4.0.3.mk`|libtiff-4.0.3.mk]]
+                  * [[`libjpeg-8d.mk`|libjpeg-8d.mk]]
+            * [[`giflib-5.0.6.mk`|giflib-5.0.6.mk]]
+            * [[`cairo-1.12.14.mk`|cairo-1.12.14.mk]]
+               * ***code changes needed***
+               * [[`pixman-0.32.4.mk`|pixman-0.32.4.mk]]
+                  * this has not yet been properly built
+            * [[`libpng-1.6.10.mk` | libpng-1.6.10.mk]]
+            * [[`libwebp-0.4.0.mk`|libwebp-0.4.0.mk]]
+               * ***code changes needed***
+            * [[`libxml2-2.9.1.mk`| libxml2-2.9.1.mk]]
+               * [[`iconv-1.13.1.mk`|iconv-1.13.1.mk]]
+            * [[`libcurl-7.36.0.mk`|libcurl-7.36.0.mk]]
+            * [[`lzma-xz-5.1.3a.mk`|lzma-xz-5.1.3a.mk]]
 
 ---
 **Note**:
@@ -35,9 +54,18 @@
       * the `-g` comes first (from the original `Makefile` of the project) 
       * `-O` comes later, overriding `-g`
 
+* ` unknown type name 'AndroidCpuFamily'`
+   * after compiling correctly for `armeabi`
+      * `armeabi-v7a` failed during **libwebp**
+         * added to: `Android_R4.2.0.mk`
+
+```c
+LOCAL_STATIC_LIBRARIES := cpufeatures
+$(call import-module,android/cpufeatures)
+```
 
 
 ---
-2014-05-05: Mark Johnson, Berlin Germany
+2014-05-14: Mark Johnson, Berlin Germany
 
 ---
