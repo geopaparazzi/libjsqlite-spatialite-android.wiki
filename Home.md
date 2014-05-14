@@ -9,6 +9,26 @@ Project to create the libjsqlite.so used in geopaparazzi
    * [[`20140105.libjsqlite.4.1.1.tar.bz2` - 7.6 MB |https://github.com/geopaparazzi/libjsqlite-spatialite-android/blob/master/archive/20140105.libjsqlite.4.1.1.tar.bz2 ]]
       * with the compiled versions of `libjsqlite.so` for
          * `armeabi`, `armeabi-v7a` and `x86`
+            * defined as `APP_ABI:= armeabi  armeabi-v7a x86`in `Application.mk`
+
+--
+* setting compiler **specific** flags
+   * `TARGET_ARCH` will have the **present** compiler that is running
+      * `-mfpu=neon` for ``libwebp-0.4.0.mk``
+         * must be used for `armeabi  armeabi-v7a`
+         * but **not** used for `x86`
+
+```c
+webp_flags := \
+ -DHAVE_CONFIG_H=1 
+
+ifeq ($(TARGET_ARCH),x86)
+ LOCAL_CFLAGS   := $(webp_flags))
+else
+ LOCAL_CFLAGS   := -mfpu=neon $(webp_flags)
+endif
+```
+
 
 ---
 <a name="themes"/>
