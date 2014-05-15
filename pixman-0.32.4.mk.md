@@ -19,16 +19,31 @@ The original source code archive can be found in the `archive` directory
 ***flags settings***
 * do **not** use `HAS_CONFIG`
 ```
-pixman_flags := \
+ pixman_flags := \
+ -DPACKAGE="android-cairo" \
  -D_USE_MATH_DEFINES \
  -DPIXMAN_NO_TLS \
- -DUSE_ARM_NEON \
- -DUSE_ARM_SIMD \
  -O2 \
  -std=c99 \
  -Wno-missing-field-initializers \
- -DPACKAGE="android-cairo" \
  -include "limits.h" 
+
+ifeq ($(TARGET_ARCH),x86)
+ LOCAL_CFLAGS   := $(webp_flags)
+else 
+ ifeq ($(TARGET_ARCH),mips)
+  LOCAL_CFLAGS   := $(webp_flags)
+ else
+  LOCAL_CFLAGS   := -DUSE_ARM_NEON -DUSE_ARM_SIMD  $(webp_flags)
+  pixman_src := \
+  	$(PIXMAN_PATH)/pixman/pixman-arm-simd.c \
+ 	$(PIXMAN_PATH)/pixman/pixman-arm-simd-asm.S  \
+	$(PIXMAN_PATH)/pixman/pixman-arm-neon.c \
+	$(PIXMAN_PATH)/pixman/pixman-arm-neon-asm.S  \
+	$(PIXMAN_PATH)/pixman/pixman-arm-neon-asm-bilinear.S \
+	$(PIXMAN_PATH)/pixman/pixman-arm-simd-asm-scaled.S \
+ endif
+endif
 ```
 
 
