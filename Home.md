@@ -116,6 +116,7 @@ rasterlite2_properties[none]]
             * [[`cairo-1.12.14.mk`|cairo-1.12.14.mk]]
                * ***code changes needed***
                * [[`pixman-0.32.4.mk`|pixman-0.32.4.mk]]
+               * [[`freetype-2.5.3.mk`|freetype-2.5.3.mk]]
             * [[`libpng-1.6.10.mk` | libpng-1.6.10.mk]]
             * [[`libwebp-0.4.0.mk`|libwebp-0.4.0.mk]]
                * ***code changes needed***
@@ -135,6 +136,6 @@ rasterlite2_properties[none]]
    * should be considered, for the moment at least, **unusable**
 
 ---
-2014-05-13: Mark Johnson, Berlin Germany
+2014-05-15: Mark Johnson, Berlin Germany
 
 ---
