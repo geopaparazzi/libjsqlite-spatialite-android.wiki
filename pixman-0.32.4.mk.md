@@ -17,13 +17,18 @@ The original source code archive can be found in the `archive` directory
 ---
 
 ***flags settings***
-
+* do **not** use `HAS_CONFIG`
 ```
 pixman_flags := \
- -mmmx -Winline \
- -msse2 -Winline \
- -mssse3 -Winline \
- -DHAVE_CONFIG_H=1
+ -D_USE_MATH_DEFINES \
+ -DPIXMAN_NO_TLS \
+ -DUSE_ARM_NEON \
+ -DUSE_ARM_SIMD \
+ -O2 \
+ -std=c99 \
+ -Wno-missing-field-initializers \
+ -DPACKAGE="android-cairo" \
+ -include "limits.h" 
 ```
 
 
