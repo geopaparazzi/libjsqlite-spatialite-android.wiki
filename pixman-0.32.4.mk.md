@@ -41,7 +41,7 @@ else
 	$(PIXMAN_PATH)/pixman/pixman-arm-neon.c \
 	$(PIXMAN_PATH)/pixman/pixman-arm-neon-asm.S  \
 	$(PIXMAN_PATH)/pixman/pixman-arm-neon-asm-bilinear.S \
-	$(PIXMAN_PATH)/pixman/pixman-arm-simd-asm-scaled.S \
+	$(PIXMAN_PATH)/pixman/pixman-arm-simd-asm-scaled.S 
  endif
 endif
 ```
