@@ -20,11 +20,14 @@ The original source code archive can be found in the `archive` directory
 
 ```
 pixman_flags := \
- -DHAVE_CONFIG_H=1 
+ -mmmx -Winline \
+ -msse2 -Winline \
+ -mssse3 -Winline \
+ -DHAVE_CONFIG_H=1
 ```
 
 
 ---
-2014-05-13: Mark Johnson, Berlin Germany
+2014-05-15: Mark Johnson, Berlin Germany
 
 ---
