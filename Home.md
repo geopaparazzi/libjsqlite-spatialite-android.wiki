@@ -116,7 +116,6 @@ rasterlite2_properties[none]]
             * [[`cairo-1.12.14.mk`|cairo-1.12.14.mk]]
                * ***code changes needed***
                * [[`pixman-0.32.4.mk`|pixman-0.32.4.mk]]
-                  * removed from `cairo-1.12.14.mk`
             * [[`libpng-1.6.10.mk` | libpng-1.6.10.mk]]
             * [[`libwebp-0.4.0.mk`|libwebp-0.4.0.mk]]
                * ***code changes needed***
