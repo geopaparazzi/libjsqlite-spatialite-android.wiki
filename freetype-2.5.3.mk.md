@@ -7,7 +7,7 @@
 **freetype-2.5.3 - for cairo-1.12.14**
 
 The original source code archive can be found in the `archive` directory
-* [[`freetype-2.5.3.tar.gz` - 2.3 MB |https://github.com/geopaparazzi/libjsqlite-spatialite-android/blob/master/archive/pixman-0.32.4.tar.gz ]]
+* [[`freetype-2.5.3.tar.gz` - 2.3 MB |https://github.com/geopaparazzi/libjsqlite-spatialite-android/blob/master/archive/freetype-2.5.3.tar.gz ]]
 
 ---
 * [`freetype-2.5.3.mk`] (https://github.com/geopaparazzi/libjsqlite-spatialite-android/blob/master/libjsqlite-spatialite-android/spatialite-android-library/jni/freetype-2.5.3.mk)
