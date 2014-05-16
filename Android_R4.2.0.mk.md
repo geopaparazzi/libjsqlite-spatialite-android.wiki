@@ -38,7 +38,9 @@
             * [[`cairo-1.12.14.mk`|cairo-1.12.14.mk]]
                * ***code changes needed***
                * [[`pixman-0.32.4.mk`|pixman-0.32.4.mk]]
-               * [[`freetype-2.5.3`|freetype-2.5.3.mk]]                
+               * [[`freetype-2.5.3.mk`|freetype-2.5.3.mk]]
+               * [[`fontconfig-2.11.1.mk`|fontconfig-2.11.1.mk]]
+                  * [[`expat-2.1.0.mk`|expat-2.1.0.mk]]                
             * [[`libpng-1.6.10.mk` | libpng-1.6.10.mk]]
             * [[`libwebp-0.4.0.mk`|libwebp-0.4.0.mk]]
                * ***'cpufeatures' needed***
@@ -72,6 +74,6 @@ $(call import-module,android/cpufeatures)
 
 
 ---
-2014-05-14: Mark Johnson, Berlin Germany
+2014-05-16: Mark Johnson, Berlin Germany
 
 ---
