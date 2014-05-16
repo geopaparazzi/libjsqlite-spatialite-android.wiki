@@ -129,6 +129,8 @@ rasterlite2_properties[none]]
 
 * first results:
    * the created library’s are only half the expected size
+      * caused by false placement of spatialite and rasterlite2 in [[`jsqlite-R4.2.0.mk`|jsqlite-R4.2.0.mk]]
+         * now the `undefined references` are being resolved
 ```c
 
 ```
@@ -138,6 +140,6 @@ rasterlite2_properties[none]]
    * should be considered, for the moment at least, **unusable**
 
 ---
-2014-05-15: Mark Johnson, Berlin Germany
+2014-05-16: Mark Johnson, Berlin Germany
 
 ---
