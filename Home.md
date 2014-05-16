@@ -117,6 +117,8 @@ rasterlite2_properties[none]]
                * ***code changes needed***
                * [[`pixman-0.32.4.mk`|pixman-0.32.4.mk]]
                * [[`freetype-2.5.3.mk`|freetype-2.5.3.mk]]
+               * [[`fontconfig-2.11.1.mk`|fontconfig-2.11.1.mk]]
+                  * [[`expat-2.1.0.mk`|expat-2.1.0.mk]]                  
             * [[`libpng-1.6.10.mk` | libpng-1.6.10.mk]]
             * [[`libwebp-0.4.0.mk`|libwebp-0.4.0.mk]]
                * ***code changes needed***
