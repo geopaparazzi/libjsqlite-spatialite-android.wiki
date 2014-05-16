@@ -29,19 +29,19 @@ The original source code archive can be found in the `archive` directory
  -include "limits.h" 
 
 ifeq ($(TARGET_ARCH),x86)
- LOCAL_CFLAGS   := $(webp_flags)
+ LOCAL_CFLAGS   := $(pixman_flags)
 else 
  ifeq ($(TARGET_ARCH),mips)
-  LOCAL_CFLAGS   := $(webp_flags)
+  LOCAL_CFLAGS   := $(pixman_flags)
  else
-  LOCAL_CFLAGS   := -DUSE_ARM_NEON -DUSE_ARM_SIMD  $(webp_flags)
+  LOCAL_CFLAGS   := -DUSE_ARM_NEON -DUSE_ARM_SIMD  $(pixman_flags)
   pixman_src := \
   	$(PIXMAN_PATH)/pixman/pixman-arm-simd.c \
- 	$(PIXMAN_PATH)/pixman/pixman-arm-simd-asm.S  \
-	$(PIXMAN_PATH)/pixman/pixman-arm-neon.c \
-	$(PIXMAN_PATH)/pixman/pixman-arm-neon-asm.S  \
-	$(PIXMAN_PATH)/pixman/pixman-arm-neon-asm-bilinear.S \
-	$(PIXMAN_PATH)/pixman/pixman-arm-simd-asm-scaled.S 
+ 	 $(PIXMAN_PATH)/pixman/pixman-arm-simd-asm.S  \
+	 $(PIXMAN_PATH)/pixman/pixman-arm-neon.c \
+	 $(PIXMAN_PATH)/pixman/pixman-arm-neon-asm.S  \
+	 $(PIXMAN_PATH)/pixman/pixman-arm-neon-asm-bilinear.S \
+	 $(PIXMAN_PATH)/pixman/pixman-arm-simd-asm-scaled.S 
  endif
 endif
 ```
