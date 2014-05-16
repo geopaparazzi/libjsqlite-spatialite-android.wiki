@@ -17,16 +17,16 @@ The original source code archive can be found in the `archive` directory
 ---
 
 ***flags settings***
-```
+```c
  freetype_flags := \
  -DDARWIN_NO_CARBON \
  -DFT2_BUILD_LIBRARY \
-	-fPIC \
+ -fPIC \
  -DPIC
 ```
 
 
 ---
-2014-05-15: Mark Johnson, Berlin Germany
+2014-05-16: Mark Johnson, Berlin Germany
 
 ---
