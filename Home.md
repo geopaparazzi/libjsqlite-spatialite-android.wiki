@@ -84,7 +84,7 @@ HasGeos[1],HasGeosAdvanced[1],HasGeosTrunk[0],
 HasLwGeom[0],HasLibXML2[1],HasEpsg[1],HasFreeXL[0]],
 rasterlite2_properties[none]]
 ```
-* in the `archive` directory there is a archive with the compile librarys:
+* in the `archive` directory there is a archive with the compile library’s:
    * [[`20140517.libjsqlite.4.2.0.tar.bz2` - 9.5 MB |https://github.com/geopaparazzi/libjsqlite-spatialite-android/blob/master/archive/20140517.libjsqlite.4.2.0.tar.bz2 ]]
 
 ---
