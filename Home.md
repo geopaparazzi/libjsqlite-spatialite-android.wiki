@@ -70,6 +70,8 @@ endif
                   * `iconv` is needed
             * [[`proj4-4.8.0.mk`|proj4-4.8.0.mk]]
             * [[`geos-3.4.2.mk`|geos-3.4.2.mk]]
+            * [[`libxml2-2.9.1.mk`| libxml2-2.9.1.mk]]
+               * [[`iconv-1.13.1.mk`|iconv-1.13.1.mk]]
 
 * first test look correct:
 ```c
@@ -104,6 +106,8 @@ rasterlite2_properties[none]]
                   * `iconv` is needed
             * [[`proj4-4.8.0.mk`|proj4-4.8.0.mk]]
             * [[`geos-3.4.2.mk`|geos-3.4.2.mk]]
+            * [[`libxml2-2.9.1.mk`| libxml2-2.9.1.mk]]
+               * [[`iconv-1.13.1.mk`|iconv-1.13.1.mk]]
          * [['rasterlite2-4.2.0.mk - Rasterlite2 - with Spatialite 4.2.0-dev'|Rasterlite2---rasterlite2-4.2.0.mk]]
             * ***code changes needed***
             * [[`sqlite-3080100.mk`|sqlite-3080100.mk]]
