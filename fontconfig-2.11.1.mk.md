@@ -19,6 +19,9 @@ The original source code archive can be found in the `archive` directory
 ***flags settings***
 ```c
  fontconfig_flags := \
+ -DFONTCONFIG_PATH=\"/sdcard/.fcconfig\" \
+ -DFC_CACHEDIR=\"/sdcard/.fccache\" \
+ -DFC_DEFAULT_FONTS=\"/system/fonts\" \
  -DHAVE_CONFIG_H
 ```
 
