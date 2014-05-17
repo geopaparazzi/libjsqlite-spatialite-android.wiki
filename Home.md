@@ -73,7 +73,7 @@ endif
             * [[`libxml2-2.9.1.mk`| libxml2-2.9.1.mk]]
                * [[`iconv-1.13.1.mk`|iconv-1.13.1.mk]]
 
-* first test look correct:
+* first test look correct [2014-05-17]:
 ```c
 DaoSpatialite.JavaSqliteDescription[
 sqlite[3.8.4.3],spatialite[4.2.0-devel],
@@ -84,7 +84,7 @@ HasGeos[1],HasGeosAdvanced[1],HasGeosTrunk[0],
 HasLwGeom[0],HasLibXML2[1],HasEpsg[1],HasFreeXL[0]],
 rasterlite2_properties[none]]
 ```
-* in the `archive` directory there is a 
+* in the `archive` directory there is a archive with the compile librarys:
    * [[`20140517.libjsqlite.4.2.0.tar.bz2` - 9.5 MB |https://github.com/geopaparazzi/libjsqlite-spatialite-android/blob/master/archive/20140517.libjsqlite.4.2.0.tar.bz2 ]]
 
 ---
