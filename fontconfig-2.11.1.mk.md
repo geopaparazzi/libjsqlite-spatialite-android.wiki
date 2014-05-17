@@ -25,6 +25,9 @@ The original source code archive can be found in the `archive` directory
  -DHAVE_CONFIG_H
 ```
 
+***code changes***
+* `error: 'struct lconv' has no member named 'decimal_point'`
+   * fcxml.c - FcStrtod
 
 ---
 2014-05-17: Mark Johnson, Berlin Germany
