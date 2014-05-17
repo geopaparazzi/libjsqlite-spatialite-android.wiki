@@ -18,11 +18,12 @@ The original source code archive can be found in the `archive` directory
 
 ***flags settings***
 ```c
- fontconfig_flags := 
+ fontconfig_flags := \
+ -DHAVE_CONFIG_H
 ```
 
 
 ---
-2014-05-16: Mark Johnson, Berlin Germany
+2014-05-17: Mark Johnson, Berlin Germany
 
 ---
