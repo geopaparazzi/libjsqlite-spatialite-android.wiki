@@ -28,9 +28,10 @@ The original source code archive can be found in the `archive` directory
  -Wno-missing-field-initializers \
  -include "limits.h"
 
-# Extra spaces are allowed and ignored at the beginning of the conditional directive line,
-# but a tab is not allowed.
-# (If the line begins with a tab, it will be considered part of a recipe for a rule.)
+# Extra spaces are allowed and ignored at the beginning of the conditional 
+# directive line,but a tab is not allowed.
+# (If the line begins with a tab, 
+#  it will be considered part of a recipe for a rule.)
 
 ifeq ($(TARGET_ARCH),x86)
  LOCAL_CFLAGS   := $(pixman_flags)
