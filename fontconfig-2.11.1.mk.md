@@ -23,7 +23,7 @@ The original source code archive can be found in the `archive` directory
  -DFC_CACHEDIR=\"/sdcard/.fccache\" \
  -DFC_DEFAULT_FONTS=\"/system/fonts\" \
  -DHAVE_RANDOM=0 \
- -DSIZEOF_VOID=4 \
+ -DSIZEOF_VOID_P=4 \
  -DALIGNOF_DOUBLE=4 \
  -DHAVE_CONFIG_H
 
