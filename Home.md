@@ -90,15 +90,13 @@ rasterlite2_properties[none]]
 ---
 <a name="project_R4.2.0"/>
    * [['Android_R4.2.0.mk - for Spatialite 4.2.0, with Rasterlite2'|Android_R4.2.0.mk]] **(under development)**
-      * status **2014-05-14**:
+      * status **2014-05-18**:
          * `armeabi` compiled and linked (with `-mfpu=neon`)
          * `armeabi-v7a`:  compiled and linked (with `-mfpu=neon`)
-            * [['unknown type name 'AndroidCpuFamily'|Android_R4.2.0.mk#cpufeatures]]
-            * `-mfpu=neon' added to `libwebp-0.4.0.mk` file
          * `X86` compiled and linked (**without** `-mfpu=neon`)
-            * `[x86] Compile : webp <= alpha.c`
-               * `cc1: error: unrecognized command line option '-mfpu=neon'`
-                  * use of `ifeq` in flag settings resolved this
+            * `pixman-0.32.4.mk` and `libwebp-0.4.0.mk`
+               * `NEON / SIMD`
+                  * specfic code must be **excluded**
       * [[`jsqlite-R4.2.0.mk`|jsqlite-R4.2.0.mk]]
          * [[`sqlite-3080403.mk`|sqlite-3080403.mk]]
          * [['spatialite-4.2.0.mk '|spatialite-4.2.0.mk]]
@@ -133,9 +131,8 @@ rasterlite2_properties[none]]
             * [[`lzma-xz-5.1.3a.mk`|lzma-xz-5.1.3a.mk]]
 
 * first results:
-   * the created library’s are only half the expected size
-      * caused by false placement of spatialite and rasterlite2 in [[`jsqlite-R4.2.0.mk`|jsqlite-R4.2.0.mk]]
-         * now the `undefined references` are being resolved
+   * not yet tested
+
 ```c
 
 ```
