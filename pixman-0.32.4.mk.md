@@ -18,7 +18,7 @@ The original source code archive can be found in the `archive` directory
 
 ***flags settings***
 * do **not** use `HAS_CONFIG`
-```
+```mk
  pixman_flags := \
  -DPACKAGE="android-cairo-$(TARGET_ARCH)" \
  -D_USE_MATH_DEFINES \
@@ -33,7 +33,7 @@ The original source code archive can be found in the `archive` directory
 # (If the line begins with a tab, 
 #  it will be considered part of a recipe for a rule.)
 
-ifeq ($(TARGET_ARCH),armeabi-v7a)
+ifneq ($(TARGET_ARCH),x86)
  LOCAL_CFLAGS   := -DUSE_ARM_NEON -DUSE_ARM_SIMD $(pixman_flags)
  pixman_src := \
  $(PIXMAN_PATH)/pixman/pixman-arm-simd.c \
