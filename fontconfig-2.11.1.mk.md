@@ -22,7 +22,14 @@ The original source code archive can be found in the `archive` directory
  -DFONTCONFIG_PATH=\"/sdcard/.fcconfig\" \
  -DFC_CACHEDIR=\"/sdcard/.fccache\" \
  -DFC_DEFAULT_FONTS=\"/system/fonts\" \
+ -DHAVE_RANDOM=0 \
+ -DSIZEOF_VOID=4 \
+ -DALIGNOF_DOUBLE=4 \
  -DHAVE_CONFIG_H
+
+# fontconfig-2.11.1/config.h: comment out
+# HAVE_RANDOM_R
+# HAVE_SYS_STATVFS_H
 ```
 
 ***code changes***
