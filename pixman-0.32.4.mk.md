@@ -18,7 +18,7 @@ The original source code archive can be found in the `archive` directory
 
 ***flags settings***
 * do **not** use `HAS_CONFIG`
-```mk
+```bash
  pixman_flags := \
  -DPACKAGE="android-cairo-$(TARGET_ARCH)" \
  -D_USE_MATH_DEFINES \
