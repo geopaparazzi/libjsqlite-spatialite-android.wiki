@@ -38,7 +38,7 @@ The source code used here is based of the **development** version extracted on
 ---
 ***flags settings***
 
-```c
+```bash
 rasterlite2_flags := \
  -DTARGET_CPU=\"$(ANDROID_ABI)\" \
  -O 
