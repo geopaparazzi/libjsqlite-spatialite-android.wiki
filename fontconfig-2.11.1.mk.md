@@ -24,8 +24,13 @@ The original source code archive can be found in the `archive` directory
  -DFC_DEFAULT_FONTS=\"/system/fonts\" \
  -DHAVE_RANDOM=0 \
  -DSIZEOF_VOID_P=4 \
- -DALIGNOF_DOUBLE=4 \
  -DHAVE_CONFIG_H
+
+ifeq ($(TARGET_ARCH),arm)
+ fontconfig_flags += -DALIGNOF_DOUBLE=8
+else
+ fontconfig_flags += -DALIGNOF_DOUBLE=4
+endif
 
 # fontconfig-2.11.1/config.h: comment out
 # HAVE_RANDOM_R
