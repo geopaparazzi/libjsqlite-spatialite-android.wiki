@@ -21,7 +21,14 @@ The original source code archive can be found in the `archive` directory
 cairo_flags := \
  -DCAIRO_NO_MUTEX=1 \
  -DHAVE_STDINT_H \
- -DHAVE_UINT64_T 
+ -DHAVE_UINT64_T  \
+ -DCAIRO_HAS_FC_FONT \
+ -O2 \
+ -std=c99 \
+ -Wno-missing-field-initializers \
+ -Wno-attributes \
+ -DPACKAGE_VERSION="android-cairo" \
+ -fPIC
 ```
 
 ---
