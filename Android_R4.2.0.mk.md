@@ -55,6 +55,7 @@
    * normal spatialite functionality
    * unexpected rasterlite2 version number
    * [--> `first image retrieved in geopaparazzi`] (RL2_GetMapImage-from-geopaparazzi-01)
+   * [--> `first image shown in geopaparazzi`] (RL2_GetMapImage-from-geopaparazzi-02)
 
 ```c
 GEOPAPARAZZI: DaoSpatialite.JavaSqliteDescription[
