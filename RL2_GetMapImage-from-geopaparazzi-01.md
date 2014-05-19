@@ -1,7 +1,7 @@
 First attempt to retrieve a RasterLite2 Image from spatialite database with RasterLite2 images
 
 
-...
+--
 * `SpatialiteUtilities.`
 
    * public static byte[] rl2_GetMapImage( Database sqlite_db,String sourceSrid, String destSrid, 
