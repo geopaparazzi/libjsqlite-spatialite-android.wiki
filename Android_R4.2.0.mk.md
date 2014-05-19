@@ -18,15 +18,17 @@
 
 ---
 * [`Android_R4.2.0.mk`] (https://github.com/geopaparazzi/libjsqlite-spatialite-android/blob/master/libjsqlite-spatialite-android/spatialite-android-library/jni/Android_R4.2.0.mk)
-   * [[`jsqlite-R4.2.0.mk`|jsqlite-R4.2.0.mk]]
-      * [[`sqlite-3080404.mk`|sqlite-3080403.mk]]
-      * [['spatialite-4.2.0.mk '|spatialite-4.2.0.mk]]
-         * [[`iconv-1.13.1.mk`|iconv-1.13.1.mk]]
-            * For Spatialite with VirtualShapes,VirtualXL support
-               * `iconv` is needed
-         * [[`proj4-4.8.0.mk`|proj4-4.8.0.mk]]
-         * [[`geos-3.4.2.mk`|geos-3.4.2.mk]]
-      * [['rasterlite2-4.2.0.mk - Rasterlite2 - with Spatialite 4.2.0-dev'|Rasterlite2---rasterlite2-4.2.0.mk]]
+      * [[`jsqlite-R4.2.0.mk`|jsqlite-R4.2.0.mk]]
+         * [[`sqlite-3080403.mk`|sqlite-3080403.mk]]
+         * [['spatialite-4.2.0.mk '|spatialite-4.2.0.mk]]
+            * [[`iconv-1.13.1.mk`|iconv-1.13.1.mk]]
+               * For Spatialite with VirtualShapes,VirtualXL support
+                  * `iconv` is needed
+            * [[`proj4-4.8.0.mk`|proj4-4.8.0.mk]]
+            * [[`geos-3.4.2.mk`|geos-3.4.2.mk]]
+            * [[`libxml2-2.9.1.mk`| libxml2-2.9.1.mk]]
+               * [[`iconv-1.13.1.mk`|iconv-1.13.1.mk]]
+         * [['rasterlite2-4.2.0.mk - Rasterlite2 - with Spatialite 4.2.0-dev'|Rasterlite2---rasterlite2-4.2.0.mk]]
             * ***code changes needed***
             * [[`sqlite-3080100.mk`|sqlite-3080100.mk]]
             * [[`libgeotiff-1.4.0.mk`|libgeotiff-1.4.0.mk]]
@@ -40,14 +42,34 @@
                * [[`pixman-0.32.4.mk`|pixman-0.32.4.mk]]
                * [[`freetype-2.5.3.mk`|freetype-2.5.3.mk]]
                * [[`fontconfig-2.11.1.mk`|fontconfig-2.11.1.mk]]
-                  * [[`expat-2.1.0.mk`|expat-2.1.0.mk]]                
+                  * [[`expat-2.1.0.mk`|expat-2.1.0.mk]]                  
             * [[`libpng-1.6.10.mk` | libpng-1.6.10.mk]]
             * [[`libwebp-0.4.0.mk`|libwebp-0.4.0.mk]]
-               * ***'cpufeatures' needed***
+               * ***code changes needed***
             * [[`libxml2-2.9.1.mk`| libxml2-2.9.1.mk]]
                * [[`iconv-1.13.1.mk`|iconv-1.13.1.mk]]
             * [[`libcurl-7.36.0.mk`|libcurl-7.36.0.mk]]
             * [[`lzma-xz-5.1.3a.mk`|lzma-xz-5.1.3a.mk]]
+
+* first results:
+   * normal spatialite functionality
+   * unexpected rasterlite2 version number
+   * [`first image retrieved in geopaparazzi`] (RL2_GetMapImage-from-geopaparazzi-01)
+
+```c
+GEOPAPARAZZI: DaoSpatialite.JavaSqliteDescription[
+sqlite[3.8.4.3],spatialite[4.2.0-devel],proj4[Rel. 4.8.0, 6 March 2012],
+geos[3.4.2-CAPI-1.8.2 r3921],
+spatialite_properties
+[
+ HasIconv[1],HasMathSql[1],HasGeoCallbacks[0],HasProj[1],
+ HasGeos[1],HasGeosAdvanced[1],HasGeosTrunk[0],HasLwGeom[0],
+ HasLibXML2[1],HasEpsg[1],HasFreeXL[0]],
+ rasterlite2_properties[1.6.10;]
+]
+```
+* `rasterlite2_properties`
+   * should show `0.8;armeabi-v7a`
 
 ---
 **Note**:
