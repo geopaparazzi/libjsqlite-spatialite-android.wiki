@@ -12,6 +12,17 @@ First attempt to retrieve a RasterLite2 Image from spatialite database with Rast
        int transparent, int quality, int reaspect )
 
 ---
+* Retrieve a portion of the Raster-Image
+  * as `TILE`
+
+```sql
+
+```
+* ![1890.423C_42348.5000.3068](images/RasterLite2/20140519.1890.berlin_stadt_postgrenzen_rasterlite2.db.tile.png)
+   * the time needed in geopaparazzi
+      * `? seconds`
+
+---
 
 * the area of the 1:5000 Map (423C_42348) in Berlin :
    * image retrieved with `SELECT RL2_GetMapImage(..)`
