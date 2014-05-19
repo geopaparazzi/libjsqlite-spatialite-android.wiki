@@ -13,14 +13,28 @@ First attempt to retrieve a RasterLite2 Image from spatialite database with Rast
 
 ---
 * Retrieve a portion of the Raster-Image
-  * as `TILE`
+   * as `TILE`
+      * here `jpeg` was used, since the `png` was not very good
 
 ```sql
+05-19 09:33:19.855 15220 15244 I GEOPAPARAZZI: SpatialiteUtilities: 
+rl2_GetMapImage sql[
+SELECT RL2_GetMapImage('berlin_stadtteilgrenzen.1880', 
+ST_Transform
+(
+ BuildMBR(13.377227783,52.517056554,13.378601074,52.516220864,4326),
+ 3068
+),256,256,'default','image/jpeg','#ffffff',0,80,0);]
+
+05-19 09:33:19.905 15220 15244 I GEOPAPARAZZI: FileUtilities
+[/storage/emulated/0/maps/spatialite_versions/
+1890.berlin_stadt_postgrenzen_rasterlite2.db.tile.jpg]
+data.length[9079]
 
 ```
-* ![1890.423C_42348.5000.3068](images/RasterLite2/20140519.1890.berlin_stadt_postgrenzen_rasterlite2.db.tile.png)
+* ![tile_osm : 18/140813/85975](images/RasterLite2/20140519.1890.berlin_stadt_postgrenzen_rasterlite2.db.tile.jpg)
    * the time needed in geopaparazzi
-      * `? seconds`
+      * `0.05 seconds`
 
 ---
 
