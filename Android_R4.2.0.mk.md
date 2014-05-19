@@ -3,6 +3,8 @@
 
 [<-- 'List of Projects'] (Home#projects) 
 
+[<-- 'List of Project Android_R4.2.0'] (Home#project_R4.2.0) 
+
 ---
 **Android_R4.2.0.mk - for Spatialite 4.2.0, with Rasterlite2**
 * this is based [2014-05-02] on **development** coded extracted on `2014-05-02`
@@ -17,7 +19,7 @@
 ---
 * [`Android_R4.2.0.mk`] (https://github.com/geopaparazzi/libjsqlite-spatialite-android/blob/master/libjsqlite-spatialite-android/spatialite-android-library/jni/Android_R4.2.0.mk)
    * [[`jsqlite-R4.2.0.mk`|jsqlite-R4.2.0.mk]]
-      * [[`sqlite-3080100.mk`|sqlite-3080100.mk]]
+      * [[`sqlite-3080404.mk`|sqlite-3080403.mk]]
       * [['spatialite-4.2.0.mk '|spatialite-4.2.0.mk]]
          * [[`iconv-1.13.1.mk`|iconv-1.13.1.mk]]
             * For Spatialite with VirtualShapes,VirtualXL support
@@ -25,6 +27,27 @@
          * [[`proj4-4.8.0.mk`|proj4-4.8.0.mk]]
          * [[`geos-3.4.2.mk`|geos-3.4.2.mk]]
       * [['rasterlite2-4.2.0.mk - Rasterlite2 - with Spatialite 4.2.0-dev'|Rasterlite2---rasterlite2-4.2.0.mk]]
+            * ***code changes needed***
+            * [[`sqlite-3080100.mk`|sqlite-3080100.mk]]
+            * [[`libgeotiff-1.4.0.mk`|libgeotiff-1.4.0.mk]]
+               * which is depends on
+                  * [[`proj4-4.8.0.mk`|proj4-4.8.0.mk]]
+                  * [[`libtiff-4.0.3.mk`|libtiff-4.0.3.mk]]
+                  * [[`libjpeg-8d.mk`|libjpeg-8d.mk]]
+            * [[`giflib-5.0.6.mk`|giflib-5.0.6.mk]]
+            * [[`cairo-1.12.14.mk`|cairo-1.12.14.mk]]
+               * ***code changes needed***
+               * [[`pixman-0.32.4.mk`|pixman-0.32.4.mk]]
+               * [[`freetype-2.5.3.mk`|freetype-2.5.3.mk]]
+               * [[`fontconfig-2.11.1.mk`|fontconfig-2.11.1.mk]]
+                  * [[`expat-2.1.0.mk`|expat-2.1.0.mk]]                
+            * [[`libpng-1.6.10.mk` | libpng-1.6.10.mk]]
+            * [[`libwebp-0.4.0.mk`|libwebp-0.4.0.mk]]
+               * ***'cpufeatures' needed***
+            * [[`libxml2-2.9.1.mk`| libxml2-2.9.1.mk]]
+               * [[`iconv-1.13.1.mk`|iconv-1.13.1.mk]]
+            * [[`libcurl-7.36.0.mk`|libcurl-7.36.0.mk]]
+            * [[`lzma-xz-5.1.3a.mk`|lzma-xz-5.1.3a.mk]]
 
 ---
 **Note**:
@@ -33,9 +56,24 @@
       * the `-g` comes first (from the original `Makefile` of the project) 
       * `-O` comes later, overriding `-g`
 
+<a name="cpufeatures"/>
+* ` unknown type name 'AndroidCpuFamily'`
+   * after compiling correctly for `armeabi`
+      * `armeabi-v7a` failed during **libwebp**
+         * added to: `Android_R4.2.0.mk`
+            * [[`Android NDK CPU Features detection library`|http://www.kandroid.org/ndk/docs/CPU-FEATURES.html]]
+
+   * add the following in the projects that need `cpufeatures`
+      * in this case [[`libwebp-0.4.0.mk`|libwebp-0.4.0.mk]]
+      * `LOCAL_STATIC_LIBRARIES := cpufeatures`
+         * after the source files
+   a add as **last** entry in `Android_R4.2.0.mk`
+```c
+$(call import-module,android/cpufeatures)
+```
 
 
 ---
-2014-05-05: Mark Johnson, Berlin Germany
+2014-05-16: Mark Johnson, Berlin Germany
 
 ---

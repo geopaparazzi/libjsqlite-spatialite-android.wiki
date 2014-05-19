@@ -25,14 +25,24 @@ The source code used here is based of the **development** version extracted on
             * [[`libjpeg-8d.mk`|libjpeg-8d.mk]]
       * [[`giflib-5.0.6.mk`|giflib-5.0.6.mk]]
       * [[`cairo-1.12.14.mk`|cairo-1.12.14.mk]]
+         * ***code changes***
+         * [[`pixman-0.32.4.mk`|pixman-0.32.4.mk]]
       * [[`libpng-1.6.10.mk` | libpng-1.6.10.mk]]
       * [[`libwebp-0.4.0.mk`|libwebp-0.4.0.mk]]
+         * ***code changes***
       * [[`libxml2-2.9.1.mk`| libxml2-2.9.1.mk]]
          * [[`iconv-1.13.1.mk`|iconv-1.13.1.mk]]
       * [[`libcurl-7.36.0.mk`|libcurl-7.36.0.mk]]
-      * [[`lzma-xz-5.0.5.mk`|lzma-xz-5.0.5.mk]]
-         * this has not yet been properly built
+      * [[`lzma-xz-5.1.3a.mk`|lzma-xz-5.1.3a.mk]]
 
+---
+***flags settings***
+
+```bash
+rasterlite2_flags := \
+ -DTARGET_CPU=\"$(ANDROID_ABI)\" \
+ -O 
+```
 ---
 **needed code changes**
 * `rl2paint.c`
