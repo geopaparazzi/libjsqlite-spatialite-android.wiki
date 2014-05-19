@@ -44,6 +44,9 @@ if (mapType.equals("RasterLite2"))
     }
 
 ```
+* Area around Brandenburger Tor at Zoom 16
+   * with `SpatialView` of geometries of 1912
+
 * ![geopaparazzi - Zoom 16](images/RasterLite2/20140519.Rasterlite2.Zoom_16.png)
    * slower than the mbtiles rendering
       * about the same as when downloading from an online service
