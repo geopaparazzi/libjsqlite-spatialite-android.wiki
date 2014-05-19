@@ -46,7 +46,7 @@ if (mapType.equals("RasterLite2"))
 ```
 * ![geopaparazzi - Zoom 16](images/RasterLite2/20140519.Rasterlite2.Zoom_16.png)
    * slower than mbtiles
-   * black line around tiles
+   * black line around tiles starting at zoom level 17-20
      
 ---
 
