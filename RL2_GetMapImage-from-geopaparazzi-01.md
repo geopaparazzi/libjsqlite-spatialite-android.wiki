@@ -51,7 +51,9 @@ First attempt to retrieve a RasterLite2 Image from spatialite database with Rast
     }
 /*
 05-19 08:03:41.802  3537  3560 I GEOPAPARAZZI: SpatialiteUtilities: 
-rl2_GetMapImage sql[SELECT RL2_GetMapImage('berlin_stadtteilgrenzen.1880', BuildMBR(20800.0,22000.0,24000.0,19600.0),1500,1100,'default','image/png','#ffffff',0,0,1);]
+rl2_GetMapImage sql[
+SELECT RL2_GetMapImage('berlin_stadtteilgrenzen.1880', BuildMBR(20800.0,22000.0,24000.0,19600.0),
+1500,1100,'default','image/png','#ffffff',0,0,1);]
 
 05-19 08:03:46.707  3537  3560 I GEOPAPARAZZI: 
 FileUtilities[/storage/emulated/0/maps/spatialite_versions/1890.berlin_stadt_postgrenzen_rasterlite2.db.png] data.length[3257055]
