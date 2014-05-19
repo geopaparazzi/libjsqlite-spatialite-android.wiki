@@ -56,7 +56,8 @@ SELECT RL2_GetMapImage
 (
  'berlin_stadtteilgrenzen.1880', 
  BuildMBR(20800.0,22000.0,24000.0,19600.0),
- 1500,1100,'default','image/png','#ffffff',0,0,1);
+ 1500,1100,'default','image/png','#ffffff',0,0,1
+);
 ]
 
 05-19 08:03:46.707  3537  3560 I GEOPAPARAZZI: 
