@@ -95,7 +95,7 @@ FileUtilities[/storage/emulated/0/maps/spatialite_versions/1890.berlin_stadt_pos
 
 --
 **big image requests fail**
-* `private SpatialiteUtilities.rl2_GetMapImage`
+* `SpatialiteUtilities.rl2_GetMapImage`
    * the application dies
 ```c
 this internal lib error is not being caught and the application crashes
