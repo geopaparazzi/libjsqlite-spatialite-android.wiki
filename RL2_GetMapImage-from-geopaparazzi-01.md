@@ -93,9 +93,22 @@ FileUtilities[/storage/emulated/0/maps/spatialite_versions/1890.berlin_stadt_pos
    * the time needed in geopaparazzi
       * `4.905 seconds`
 
+--
+**big image requests fail**
+* `SpatialiteUtilities.rl2_GetMapImage`
+   * the application dies
+```c
+this internal lib error is not being caught and the application crashes
+- the request was for a image 1/3 of the orignale size of 10607x8292 (3535x2764)
+- big images should be avoided
+'libc    : Fatal signal 11 (SIGSEGV) at 0x80c7a000 (code=1), thread 4216 (AsyncTask #2)'
+'/data/app-lib/eu.hydrologis.geopaparazzi-2/libjsqlite.so (rl2_raster_decode+8248)'
+'I WindowState: WIN DEATH: Window{41ee0100 u0 eu.hydrologis.geopaparazzi/eu.hydrologis.geopaparazzi.GeoPaparazziActivity}'
+``` 
+
      
 ---
 
-2014-05-19: Mark Johnson, Berlin Germany
+2014-05-20: Mark Johnson, Berlin Germany
 
 ---
