@@ -97,6 +97,6 @@ $(call import-module,android/cpufeatures)
 
 
 ---
-2014-05-16: Mark Johnson, Berlin Germany
+2014-05-22: Mark Johnson, Berlin Germany
 
 ---
