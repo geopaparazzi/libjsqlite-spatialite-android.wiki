@@ -85,7 +85,7 @@ HasLwGeom[0],HasLibXML2[1],HasEpsg[1],HasFreeXL[0]],
 rasterlite2_properties[none]]
 ```
 * in the `archive` directory there is a archive with the compile library’s:
-   * [[`20140517.libjsqlite.4.2.0.tar.bz2` - 9.5 MB |https://github.com/geopaparazzi/libjsqlite-spatialite-android/blob/master/archive/20140517.libjsqlite.4.2.0.tar.bz2 ]]
+   * [[`20140522.libjsqlite.4.2.0.tar.bz2` - 9.5 MB |https://github.com/geopaparazzi/libjsqlite-spatialite-android/blob/master/archive/20140522.libjsqlite.4.2.0.tar.bz2 ]]
 
 ---
 <a name="project_R4.2.0"/>
@@ -98,11 +98,14 @@ rasterlite2_properties[none]]
                * `NEON / SIMD`
                   * specfic code must be **excluded**
 
+* in the `archive` directory there is a archive with the compile library’s:
+   * [[`20140522.libjsqlite.R4.2.0.tar.bz2` - 14.5 MB |https://github.com/geopaparazzi/libjsqlite-spatialite-android/blob/master/archive/20140522.libjsqlite.R4.2.0.tar.bz2 ]]
+
 ---
 * any `*.mk` files `not` found above in the project
    * should be considered, for the moment at least, **unusable**
 
 ---
-2014-05-16: Mark Johnson, Berlin Germany
+2014-05-22: Mark Johnson, Berlin Germany
 
 ---
