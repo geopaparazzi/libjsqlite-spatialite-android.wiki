@@ -5,7 +5,7 @@
 
 ---
 **Android_4.2.0.mk - for Spatialite 4.2.0, without Rasterlite2**
-* this is based [2014-05-02] on **development** coded extracted on `2014-05-02`
+* this is based [2014-05-22] on **RC1** code archive
 
 ---
 * [`Android_4.2.0.mk`] (https://github.com/geopaparazzi/libjsqlite-spatialite-android/blob/master/libjsqlite-spatialite-android/spatialite-android-library/jni/Android_4.2.0.mk)
@@ -33,6 +33,6 @@
       * `-O` comes later, overriding `-g`
 
 ---
-2014-05-13: Mark Johnson, Berlin Germany
+2014-05-22: Mark Johnson, Berlin Germany
 
 ---
