@@ -61,18 +61,20 @@
 
 ```c
 GEOPAPARAZZI: DaoSpatialite.JavaSqliteDescription[
-sqlite[3.8.4.3],spatialite[4.2.0-devel],proj4[Rel. 4.8.0, 6 March 2012],
+sqlite[3.8.4.3],spatialite[4.2.0-rc1],proj4[Rel. 4.8.0, 6 March 2012],
 geos[3.4.2-CAPI-1.8.2 r3921],
 spatialite_properties
 [
  HasIconv[1],HasMathSql[1],HasGeoCallbacks[0],HasProj[1],
- HasGeos[1],HasGeosAdvanced[1],HasGeosTrunk[0],HasLwGeom[0],
- HasLibXML2[1],HasEpsg[1],HasFreeXL[0]],
- rasterlite2_properties[1.6.10;]
-]
+ HasGeos[1],HasGeosAdvanced[1],HasGeosTrunk[0],HasLwGeom[0],HasLibXML2[1],
+ HasEpsg[1],HasFreeXL[0], HasGeoPackage[1],
+ target_cpu[armeabi-v7a]
+],
+rasterlite2_properties[1.6.10]]
 ```
 * `rasterlite2_properties`
-   * should show `0.8;armeabi-v7a`
+   * should show `0.8`
+      * but is showing the first static lib being linked (libpng)
 
 ---
 **Note**:
