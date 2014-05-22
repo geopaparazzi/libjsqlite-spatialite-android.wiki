@@ -7,7 +7,7 @@
 
 ---
 **Android_R4.2.0.mk - for Spatialite 4.2.0, with Rasterlite2**
-* this is based [2014-05-02] on **development** coded extracted on `2014-05-02`
+* this is based [2014-05-22] on **RC1** code 
 
 ---
 * to create this project:
