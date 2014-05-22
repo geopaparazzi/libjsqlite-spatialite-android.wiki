@@ -89,8 +89,8 @@ rasterlite2_properties[none]]
 
 ---
 <a name="project_R4.2.0"/>
-   * [['Android_R4.2.0.mk - for Spatialite 4.2.0, with Rasterlite2'|Android_R4.2.0.mk]] **(under development)**
-      * status **2014-05-18**:
+   * [['Android_R4.2.0.mk - for Spatialite 4.2.0, with Rasterlite2'|Android_R4.2.0.mk]] 
+      * status **2014-05-22**:
          * `armeabi` compiled and linked (with `-mfpu=neon`)
          * `armeabi-v7a`:  compiled and linked (with `-mfpu=neon`)
          * `X86` compiled and linked (**without** `-mfpu=neon`)
