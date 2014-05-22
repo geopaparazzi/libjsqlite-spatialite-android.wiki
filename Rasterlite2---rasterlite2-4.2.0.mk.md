@@ -39,9 +39,18 @@ The source code used here is based of the **development** version extracted on
 ***flags settings***
 
 ```bash
+# comment out TARGET_CPU in config.h - will be replaced with TARGET_ARCH_ABI
+spatialite_flags := \
+ -DOMIT_FREEXL \
+ -DTARGET_CPU=\"$(TARGET_ARCH_ABI)\" \
+ -Dfdatasync=fsync \
+ -DSQLITE_ENABLE_RTREE=1 \
+ -DSQLITE_OMIT_BUILTIN_TEST=1
+
+# comment out TARGET_CPU in config.h - will be replaced with TARGET_ARCH_ABI
 rasterlite2_flags := \
- -DTARGET_CPU=\"$(ANDROID_ABI)\" \
- -O 
+ -DTARGET_CPU=\"$(TARGET_ARCH_ABI)\" \
+ -O
 ```
 ---
 **needed code changes**
