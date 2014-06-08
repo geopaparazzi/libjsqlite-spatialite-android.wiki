@@ -85,7 +85,8 @@ DaoSpatialite.JavaSqliteDescription
  [
   HasIconv[1],HasMathSql[1],HasGeoCallbacks[0],HasProj[1],
   HasGeos[1],HasGeosAdvanced[1],HasGeosTrunk[0],HasLwGeom[0],HasLibXML2[1],
-  HasEpsg[1],HasFreeXL[0],HasGeoPackage[1],target_cpu[armeabi-v7a]],rasterlite2_properties[none]
+  HasEpsg[1],HasFreeXL[0],HasGeoPackage[1],target_cpu[armeabi-v7a],
+  rasterlite2_properties[none]
  ]
 ] recovery_mode[3]
 ```
