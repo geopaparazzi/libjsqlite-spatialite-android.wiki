@@ -73,16 +73,21 @@ endif
             * [[`libxml2-2.9.1.mk`| libxml2-2.9.1.mk]]
                * [[`iconv-1.13.1.mk`|iconv-1.13.1.mk]]
 
-* first test look correct [2014-05-17]:
+* this version will be used in the next release of `geopaparazzi` [2014-06-08]:
 ```c
-DaoSpatialite.JavaSqliteDescription[
-sqlite[3.8.4.3],spatialite[4.2.0-devel],
-proj4[Rel. 4.8.0, 6 March 2012],geos[3.4.2-CAPI-1.8.2 r3921],
-spatialite_properties[
-HasIconv[1],HasMathSql[1],HasGeoCallbacks[0],HasProj[1],
-HasGeos[1],HasGeosAdvanced[1],HasGeosTrunk[0],
-HasLwGeom[0],HasLibXML2[1],HasEpsg[1],HasFreeXL[0]],
-rasterlite2_properties[none]]
+DaoSpatialite.JavaSqliteDescription
+[
+ sqlite[3.8.4.3],
+ spatialite[4.2.0-rc1],
+ proj4[Rel. 4.8.0, 6 March 2012],
+ geos[3.4.2-CAPI-1.8.2 r3921],
+ spatialite_properties
+ [
+  HasIconv[1],HasMathSql[1],HasGeoCallbacks[0],HasProj[1],
+  HasGeos[1],HasGeosAdvanced[1],HasGeosTrunk[0],HasLwGeom[0],HasLibXML2[1],
+  HasEpsg[1],HasFreeXL[0],HasGeoPackage[1],target_cpu[armeabi-v7a]],rasterlite2_properties[none]
+ ]
+] recovery_mode[3]
 ```
 * in the `archive` directory there is a archive with the compile library’s:
    * [[`20140522.libjsqlite.4.2.0.tar.bz2` - 9.5 MB |https://github.com/geopaparazzi/libjsqlite-spatialite-android/blob/master/archive/20140522.libjsqlite.4.2.0.tar.bz2 ]]
