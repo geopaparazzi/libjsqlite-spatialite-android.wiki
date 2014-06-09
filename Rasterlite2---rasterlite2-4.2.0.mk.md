@@ -52,15 +52,6 @@ rasterlite2_flags := \
  -DTARGET_CPU=\"$(TARGET_ARCH_ABI)\" \
  -O
 ```
----
-**needed code changes**
-* `rl2paint.c`
-   * `rl2paint.c:56:25: fatal error: cairo/cairo.h`
-      * changed `cairo/cairo.h` to
-         * `cairo.h`
-      * the same for 
-         * `cairo-svg.h`
-         * `cairo-pdf.h`
 
 ---
 **Note:**
@@ -81,7 +72,7 @@ rasterlite2_flags := \
       * `-O` comes later, overriding `-g`
 
 ---
-2014-05-05: Mark Johnson, Berlin Germany
+2014-06-08: Mark Johnson, Berlin Germany
 
 ---
 
