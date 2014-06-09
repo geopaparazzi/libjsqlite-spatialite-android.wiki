@@ -105,7 +105,7 @@ DaoSpatialite.JavaSqliteDescription
                   * specfic code must be **excluded**
 
 * in the `archive` directory there is a archive with the compile library’s:
-   * [[`20140522.libjsqlite.R4.2.0.tar.bz2` - 14.5 MB |https://github.com/geopaparazzi/libjsqlite-spatialite-android/blob/master/archive/20140522.libjsqlite.R4.2.0.tar.bz2 ]]
+   * [[`20140608.libjsqlite.R4.2.0.tar.bz2` - 14.5 MB |https://github.com/geopaparazzi/libjsqlite-spatialite-android/blob/master/archive/20140608.libjsqlite.R4.2.0.tar.bz2 ]]
 
 ---
 * any `*.mk` files `not` found above in the project
