@@ -9,7 +9,7 @@
 
 ---
 **Android_R4.2.0.mk - for Spatialite 4.2.0, with Rasterlite2**
-* this is based [2014-05-22] on **RC1** code 
+* this is based [2014-06-08] on **RC1** code 
 
 ---
 * to create this project:
@@ -101,6 +101,6 @@ $(call import-module,android/cpufeatures)
 
 
 ---
-2014-05-22: Mark Johnson, Berlin Germany
+2014-06-08: Mark Johnson, Berlin Germany
 
 ---
