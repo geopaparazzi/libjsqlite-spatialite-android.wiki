@@ -31,9 +31,6 @@
 
 ---
 **Note**:
-* `TARGET_CPU` 
-   * in `config.h`
-      * must be commented out
 * with `ndk-build V=1` 
    * you can see where flags for compiling are being used
       * the `-g` comes first (from the original `Makefile` of the project) 
