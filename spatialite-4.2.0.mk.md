@@ -6,7 +6,7 @@
 ---
 **Spatialite 4.2.0**
 
-Based on the development source code from 2014-05-17 
+Based on the development source code from 2014-07-09 
 
 ---
 * [`spatialite-4.2.0.mk`] (https://github.com/geopaparazzi/libjsqlite-spatialite-android/blob/master/libjsqlite-spatialite-android/spatialite-android-library/jni/spatialite-4.2.0.mk)
