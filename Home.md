@@ -6,7 +6,7 @@ Project to create the libjsqlite.so used in geopaparazzi
 * for proper SpatialIndex support, the rtree module must be activated in the sqlite.mk files
    * `-DSQLITE_ENABLE_RTREE=1` in the common_sqlite_flags
 * in the `archive` directory there is a 
-   * [[`20140105.libjsqlite.4.1.1.tar.bz2` - 7.6 MB |https://github.com/geopaparazzi/libjsqlite-spatialite-android/blob/master/archive/20140105.libjsqlite.4.1.1.tar.bz2 ]]
+   * [[`20140105.libjsqlite.4.1.1.tar.bz2` - 7.6 MB |https://raw.github.com/geopaparazzi/libjsqlite-spatialite-android/blob/master/archive/20140105.libjsqlite.4.1.1.tar.bz2 ]]
       * with the compiled versions of `libjsqlite.so` for
          * `armeabi`, `armeabi-v7a` and `x86`
             * defined as `APP_ABI:= armeabi  armeabi-v7a x86`in `Application.mk`
@@ -91,7 +91,7 @@ DaoSpatialite.JavaSqliteDescription
 ] recovery_mode[3]
 ```
 * in the `archive` directory there is a archive with the compile library’s:
-   * [[`20140522.libjsqlite.4.2.0.tar.bz2` - 9.5 MB |https://github.com/geopaparazzi/libjsqlite-spatialite-android/blob/master/archive/20140522.libjsqlite.4.2.0.tar.bz2 ]]
+   * [[`20140522.libjsqlite.4.2.0.tar.bz2` - 9.5 MB |https://raw.github.com/geopaparazzi/libjsqlite-spatialite-android/blob/master/archive/20140522.libjsqlite.4.2.0.tar.bz2 ]]
 
 ---
 <a name="project_R4.2.0"/>
@@ -105,7 +105,7 @@ DaoSpatialite.JavaSqliteDescription
                   * specfic code must be **excluded**
 
 * in the `archive` directory there is a archive with the compile library’s:
-   * [[`20140608.libjsqlite.R4.2.0.tar.bz2` - 14.5 MB |https://github.com/geopaparazzi/libjsqlite-spatialite-android/blob/master/archive/20140608.libjsqlite.R4.2.0.tar.bz2 ]]
+   * [[`20140608.libjsqlite.R4.2.0.tar.bz2` - 14.5 MB |https://raw.github.com/geopaparazzi/libjsqlite-spatialite-android/blob/master/archive/20140608.libjsqlite.R4.2.0.tar.bz2 ]]
 
 ---
 * any `*.mk` files `not` found above in the project
