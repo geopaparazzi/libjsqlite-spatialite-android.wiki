@@ -8,6 +8,10 @@ Project to create the libjsqlite.so used in geopaparazzi
 * in the `archive` directory there is a archive with the compile library’s of the latest version:
    * [[`201400726.libjsqlite.4.2.0.tar.bz2` - 9.6 MB |https://raw.github.com/geopaparazzi/libjsqlite-spatialite-android/master/archive/20140726.libjsqlite.4.2.0.tar.bz2 ]]
 
+```c
+wget https://raw.github.com/geopaparazzi/libjsqlite-spatialite-android/master/archive/20140726.libjsqlite.4.2.0.tar.bz2
+```
+
 * this version will be used in the next release of `geopaparazzi` [2014-07-26]:
 ```c
 DaoSpatialite.JavaSqliteDescription
@@ -26,12 +30,6 @@ DaoSpatialite.JavaSqliteDescription
  rasterlite2_properties[none]
 ]
 recovery_mode[STRICT]
-```
-
-This archive can be directly downloaded with:
-
-```linux
-wget https://raw.github.com/geopaparazzi/libjsqlite-spatialite-android/master/archive/20140726.libjsqlite.4.2.0.tar.bz2
 ```
 
 --
