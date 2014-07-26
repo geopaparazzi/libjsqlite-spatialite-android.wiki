@@ -9,7 +9,16 @@
 
 ---
 **Android_4.2.0.mk - for Spatialite 4.2.0, without Rasterlite2**
-* this is based [2014-06-08] on **RC1** code archive
+* this is based [2014-07-25] final code archiv
+
+* in the `archive` directory there is a archive with the compile library’s:
+   * [[`201400726.libjsqlite.4.2.0.tar.bz2` - 9.6 MB |https://raw.github.com/geopaparazzi/libjsqlite-spatialite-android/master/archive/20140726.libjsqlite.4.2.0.tar.bz2 ]]
+
+This archive can be directly downloaded with:
+
+```linux
+wget https://raw.github.com/geopaparazzi/libjsqlite-spatialite-android/master/archive/20140726.libjsqlite.4.2.0.tar.bz2
+```
 
 ---
 * [`Android_4.2.0.mk`] (https://github.com/geopaparazzi/libjsqlite-spatialite-android/blob/master/libjsqlite-spatialite-android/spatialite-android-library/jni/Android_4.2.0.mk)
