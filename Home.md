@@ -73,7 +73,7 @@ endif
             * [[`libxml2-2.9.1.mk`| libxml2-2.9.1.mk]]
                * [[`iconv-1.13.1.mk`|iconv-1.13.1.mk]]
 
-* this version will be used in the next release of `geopaparazzi` [2014-06-08]:
+* this version will be used in the next release of `geopaparazzi` [2014-07-26]:
 ```c
 DaoSpatialite.JavaSqliteDescription
 [
@@ -91,7 +91,7 @@ DaoSpatialite.JavaSqliteDescription
 ] recovery_mode[3]
 ```
 * in the `archive` directory there is a archive with the compile library’s:
-   * [[`201400710.libjsqlite.4.2.0.tar.bz2` - 9.5 MB |https://raw.github.com/geopaparazzi/libjsqlite-spatialite-android/master/archive/20140710.libjsqlite.4.2.0.tar.bz2 ]]
+   * [[`201400726.libjsqlite.4.2.0.tar.bz2` - 9.5 MB |https://raw.github.com/geopaparazzi/libjsqlite-spatialite-android/master/archive/20140726.libjsqlite.4.2.0.tar.bz2 ]]
 
 ---
 <a name="project_R4.2.0"/>
