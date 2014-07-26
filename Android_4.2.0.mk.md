@@ -46,6 +46,6 @@ wget https://raw.github.com/geopaparazzi/libjsqlite-spatialite-android/master/ar
       * `-O` comes later, overriding `-g`
 
 ---
-2014-06-08: Mark Johnson, Berlin Germany
+2014-07-26: Mark Johnson, Berlin Germany
 
 ---
