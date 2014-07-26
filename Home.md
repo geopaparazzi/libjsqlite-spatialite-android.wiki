@@ -77,18 +77,20 @@ endif
 ```c
 DaoSpatialite.JavaSqliteDescription
 [
- sqlite[3.8.4.3],
- spatialite[4.2.0-rc1],
+ sqlite[3.8.5],
+ spatialite[4.2.0],
  proj4[Rel. 4.8.0, 6 March 2012],
  geos[3.4.2-CAPI-1.8.2 r3921],
  spatialite_properties
  [
   HasIconv[1],HasMathSql[1],HasGeoCallbacks[0],HasProj[1],
   HasGeos[1],HasGeosAdvanced[1],HasGeosTrunk[0],HasLwGeom[0],HasLibXML2[1],
-  HasEpsg[1],HasFreeXL[0],HasGeoPackage[1],target_cpu[armeabi-v7a],
-  rasterlite2_properties[none]
- ]
-] recovery_mode[3]
+  HasEpsg[1],HasFreeXL[0],HasGeoPackage[1],
+  target_cpu[armeabi-v7a]
+ ],
+ rasterlite2_properties[none]
+]
+recovery_mode[STRICT]
 ```
 * in the `archive` directory there is a archive with the compile library’s:
    * [[`201400726.libjsqlite.4.2.0.tar.bz2` - 9.6 MB |https://raw.github.com/geopaparazzi/libjsqlite-spatialite-android/master/archive/20140726.libjsqlite.4.2.0.tar.bz2 ]]
