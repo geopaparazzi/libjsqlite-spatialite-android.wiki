@@ -8,7 +8,7 @@ Project to create the libjsqlite.so used in geopaparazzi
 * in the `archive` directory there is a archive with the compile library’s of the latest version:
    * [[`201400726.libjsqlite.4.2.0.tar.bz2` - 9.6 MB |https://raw.github.com/geopaparazzi/libjsqlite-spatialite-android/master/archive/20140726.libjsqlite.4.2.0.tar.bz2 ]]
 
-```c
+```system
 wget https://raw.github.com/geopaparazzi/libjsqlite-spatialite-android/master/archive/20140726.libjsqlite.4.2.0.tar.bz2
 ```
 
@@ -141,6 +141,6 @@ wget https://raw.github.com/geopaparazzi/libjsqlite-spatialite-android/master/ar
    * should be considered, for the moment at least, **unusable**
 
 ---
-2014-07-10: Mark Johnson, Berlin Germany
+2014-07-26: Mark Johnson, Berlin Germany
 
 ---
