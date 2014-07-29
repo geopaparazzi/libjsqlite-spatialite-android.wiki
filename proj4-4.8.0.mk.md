@@ -7,7 +7,7 @@
 **Proj4 4.8.0**
 
 The development source code from 2014-05-02 can be found in the `archive` directory
-* [[`proj-4.8.0.tar.gz` - 785.3 MB |https://github.com/geopaparazzi/libjsqlite-spatialite-android/blob/master/archive/proj-4.8.0.tar.gz ]]
+* [[`proj-4.8.0.tar.gz` - 785.3 MB |https://raw.github.com/geopaparazzi/libjsqlite-spatialite-android/master/archive/proj-4.8.0.tar.gz ]]
 
 ---
 * [proj-4.8.0.mk] (https://github.com/geopaparazzi/libjsqlite-spatialite-android/blob/master/libjsqlite-spatialite-android/spatialite-android-library/jni/proj-4.8.0.mk)
@@ -17,6 +17,6 @@ The development source code from 2014-05-02 can be found in the `archive` direct
       * [['libgeotiff-1.4.0.mk '|libgeotiff-1.4.0.mk]]
 
 ---
-2014-05-05: Mark Johnson, Berlin Germany
+2014-07-29: Mark Johnson, Berlin Germany
 
 ---
