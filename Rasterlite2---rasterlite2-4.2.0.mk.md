@@ -7,7 +7,7 @@
 
 The source code used here is based of the **development** version extracted on
 * 2014-06-08
-* [[`20140608.librasterlite2-4.2.0.tar.bz2` - 14.4 MB |https://github.com/geopaparazzi/libjsqlite-spatialite-android/blob/master/archive/20140608.librasterlite2-4.2.0.tar.bz2 ]]
+* [[`20140608.librasterlite2-4.2.0.tar.bz2` - 14.4 MB |https://raw.github.com/geopaparazzi/libjsqlite-spatialite-android/master/archive/20140608.librasterlite2-4.2.0.tar.bz2 ]]
 
 ---
 * used in project make file [[`Android_R4.2.0.mk`|Android_R4.2.0.mk]]
@@ -15,7 +15,7 @@ The source code used here is based of the **development** version extracted on
       * reference in project make file [[`jsqlite-R4.2.0.mk`|jsqlite-R4.2.0.mk]]
 
 ---
-* [`rasterlite2-4.2.0.mk`](https://github.com/geopaparazzi/libjsqlite-spatialite-android/blob/master/libjsqlite-spatialite-android/spatialite-android-library/jni/rasterlite2-4.2.0.mk)
+* [`rasterlite2-4.2.0.mk`](https://raw.github.com/geopaparazzi/libjsqlite-spatialite-android/master/libjsqlite-spatialite-android/spatialite-android-library/jni/rasterlite2-4.2.0.mk)
    * **dependent on**:
       * [[`sqlite-3080100.mk`|sqlite-3080100.mk]]
       * [[`libgeotiff-1.4.0.mk`|libgeotiff-1.4.0.mk]]

@@ -7,10 +7,10 @@
 **cairo-1.12.14.mk - for Rasterlite2**
 
 The original source code archive can be found in the `archive` directory
-* [[`cairo-1.12.14.tar.xz` - 898.5 kB |https://github.com/geopaparazzi/libjsqlite-spatialite-android/blob/master/archive/cairo-1.12.14.tar.xz ]]
+* [[`cairo-1.12.14.tar.xz` - 898.5 kB |https://raw.github.com/geopaparazzi/libjsqlite-spatialite-android/master/archive/cairo-1.12.14.tar.xz ]]
 
 ---
-* [`cairo 1.12.14.mk`] (https://github.com/geopaparazzi/libjsqlite-spatialite-android/blob/master/libjsqlite-spatialite-android/spatialite-android-library/jni/cairo 1.12.14.mk)
+* [`cairo 1.12.14.mk`] (https://raw.github.com/geopaparazzi/libjsqlite-spatialite-android/master/libjsqlite-spatialite-android/spatialite-android-library/jni/cairo 1.12.14.mk)
    * **used by**:
       * [['rasterlite2-4.2.0.mk - Rasterlite2 - with Spatialite 4.2.0-dev'|Rasterlite2---rasterlite2-4.2.0.mk]]
 

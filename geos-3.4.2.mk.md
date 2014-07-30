@@ -10,7 +10,7 @@ The development source code from 2014-05-02 can be found in the `archive` direct
 * [[`geos-3.4.2.tar.bz2` - 1.8 MB |https://raw.github.com/geopaparazzi/libjsqlite-spatialite-android/master/archive/geos-3.4.2.tar.bz2 ]]
 
 ---
-* [`geos-3.4.2.mk`] (https://github.com/geopaparazzi/libjsqlite-spatialite-android/blob/master/libjsqlite-spatialite-android/spatialite-android-library/jni/geos-3.4.2.mk)
+* [`geos-3.4.2.mk`] (https://raw.github.com/geopaparazzi/libjsqlite-spatialite-android/master/libjsqlite-spatialite-android/spatialite-android-library/jni/geos-3.4.2.mk)
    * **used by**:
       * [['spatialite-4.1.1.mk '|spatialite-4.1.1.mk]]
       * [['spatialite-4.2.0.mk '|spatialite-4.2.0.mk]]

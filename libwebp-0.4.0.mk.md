@@ -10,7 +10,7 @@ The original source code archive can be found in the `archive` directory
 * [[`libwebp-0.4.0.tar.gz` - 887.9 kB |https://raw.github.com/geopaparazzi/libjsqlite-spatialite-android/master/archive/libwebp-0.4.0.tar.gz ]]
 
 ---
-* [`libwebp-0.4.0.mk`] (https://github.com/geopaparazzi/libjsqlite-spatialite-android/blob/master/libjsqlite-spatialite-android/spatialite-android-library/jni/libwebp-0.4.0.mk)
+* [`libwebp-0.4.0.mk`] (https://raw.github.com/geopaparazzi/libjsqlite-spatialite-android/master/libjsqlite-spatialite-android/spatialite-android-library/jni/libwebp-0.4.0.mk)
    * **used by**:
       * [['rasterlite2-4.2.0.mk - Rasterlite2 - with Spatialite 4.2.0-dev'|Rasterlite2---rasterlite2-4.2.0.mk]]
 

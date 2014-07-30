@@ -7,10 +7,10 @@
 **libgeotiff 1.4.0**
 
 The development source code from 2014-05-02 can be found in the `archive` directory
-* [[`libgeotiff-1.4.0.tar.gz` - 1.4 MB |https://github.com/geopaparazzi/libjsqlite-spatialite-android/blob/master/archive/libgeotiff-1.4.0.tar.gz ]]
+* [[`libgeotiff-1.4.0.tar.gz` - 1.4 MB |https://raw.github.com/geopaparazzi/libjsqlite-spatialite-android/master/archive/libgeotiff-1.4.0.tar.gz ]]
 
 ---
-* [`libgeotiff-1.4.0.mk`] (https://github.com/geopaparazzi/libjsqlite-spatialite-android/blob/master/libjsqlite-spatialite-android/spatialite-android-library/jni/libgeotiff-1.4.0.mk)
+* [`libgeotiff-1.4.0.mk`] (https://raw.github.com/geopaparazzi/libjsqlite-spatialite-android/master/libjsqlite-spatialite-android/spatialite-android-library/jni/libgeotiff-1.4.0.mk)
    * **used by**:
       * [['rasterlite2-4.2.0.mk - Rasterlite2 - with Spatialite 4.2.0-dev'|Rasterlite2---rasterlite2-4.2.0.mk]]
    * **dependent on**::

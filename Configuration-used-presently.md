@@ -7,7 +7,7 @@ Project to create the libjsqlite.so, for Spatialite 4.1.1
 * `android-ndk-r9c` was used to compile this project properly
 
 * in the `archive` directory there is a 
-   * [[`20140105.libjsqlite.4.1.1.tar.bz2` - 7.6 MB |https://github.com/geopaparazzi/libjsqlite-spatialite-android/blob/master/archive/20140105.libjsqlite.4.1.1.tar.bz2 ]]
+   * [[`20140105.libjsqlite.4.1.1.tar.bz2` - 7.6 MB |https://raw.github.com/geopaparazzi/libjsqlite-spatialite-android/master/archive/20140105.libjsqlite.4.1.1.tar.bz2 ]]
       * with the compiled versions of `libjsqlite.so` for
          * `armeabi`, `armeabi-v7a` and `x86`
 

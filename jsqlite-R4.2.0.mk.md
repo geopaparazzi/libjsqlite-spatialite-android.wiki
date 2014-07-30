@@ -7,7 +7,7 @@
 **jssqlite 20120209**
 
 The **original** source code can be found in the `archive` directory
-* [[`javasqlite-20120209.tar.gz` - 550.5 kB |https://github.com/geopaparazzi/libjsqlite-spatialite-android/blob/master/archive/javasqlite-20120209.tar.gz ]]
+* [[`javasqlite-20120209.tar.gz` - 550.5 kB |https://raw.github.com/geopaparazzi/libjsqlite-spatialite-android/master/archive/javasqlite-20120209.tar.gz ]]
 
 * **Note**:
    * this code has been adapted, due to changes in `spatialite` starting with version

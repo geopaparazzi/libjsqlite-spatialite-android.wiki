@@ -9,7 +9,7 @@
 Based on the development source code from 2014-07-09 
 
 ---
-* [`spatialite-4.2.0.mk`] (https://github.com/geopaparazzi/libjsqlite-spatialite-android/blob/master/libjsqlite-spatialite-android/spatialite-android-library/jni/spatialite-4.2.0.mk)
+* [`spatialite-4.2.0.mk`] (https://raw.github.com/geopaparazzi/libjsqlite-spatialite-android/master/libjsqlite-spatialite-android/spatialite-android-library/jni/spatialite-4.2.0.mk)
    * **dependent on**:
       * [[`iconv-1.13.1.mk` | iconv-1.13.1.mk]]
       * [['proj4-4.8.0.mk '|proj4-4.8.0.mk]]

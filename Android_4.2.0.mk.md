@@ -21,7 +21,7 @@ wget https://raw.github.com/geopaparazzi/libjsqlite-spatialite-android/master/ar
 ```
 
 ---
-* [`Android_4.2.0.mk`] (https://github.com/geopaparazzi/libjsqlite-spatialite-android/blob/master/libjsqlite-spatialite-android/spatialite-android-library/jni/Android_4.2.0.mk)
+* [`Android_4.2.0.mk`] (https://raw.github.com/geopaparazzi/libjsqlite-spatialite-android/master/libjsqlite-spatialite-android/spatialite-android-library/jni/Android_4.2.0.mk)
    * [[`jsqlite-20120209.mk`|jsqlite-20120209.mk]]
       * [[`sqlite-3080403.mk`|sqlite-3080403.mk]]
       * [['spatialite-4.2.0.mk'|spatialite-4.2.0.mk]]
