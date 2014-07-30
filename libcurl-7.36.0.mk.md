@@ -7,7 +7,7 @@
 **curl 7.36.0 - for Rasterlite2**
 
 The original source code archive can be found in the `archive` directory
-* [[`curl-7.36.0.tar.bz2` - 2.8 MB |https://raw/github.com/geopaparazzi/libjsqlite-spatialite-android/master/archive/curl-7.36.0.tar.bz2 ]]
+* [[`curl-7.36.0.tar.bz2` - 2.8 MB |https://raw.github.com/geopaparazzi/libjsqlite-spatialite-android/master/archive/curl-7.36.0.tar.bz2 ]]
 
 ---
 * [`libcurl-7.36.0.mk`] (https://github.com/geopaparazzi/libjsqlite-spatialite-android/blob/master/libjsqlite-spatialite-android/spatialite-android-library/jni/libcurl-7.36.0.mk)
