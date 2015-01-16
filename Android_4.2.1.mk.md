@@ -5,7 +5,7 @@
 
 [<-- 'List of Project Android_4.2.1'] (Home#project_4.2.1) 
 
-[<-- 'List of Project Android_R4.2.0'] (Home#project_R4.2.0) 
+[<-- 'List of Project Android_R4.2.1'] (Home#project_R4.2.1) 
 
 ---
 **Android_4.2.1.mk - for Spatialite 4.2.1, without Rasterlite2**
