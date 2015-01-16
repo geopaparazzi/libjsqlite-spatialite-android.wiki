@@ -12,7 +12,7 @@
 * this is based [2015-01-16] development code extracted from fossil
 
 * in the `archive` directory there is a archive with the compile library’s:
-   * [[`20150116.libjsqlite.4.2.1.tar.bz2` - 9.6 MB |https://raw.github.com/geopaparazzi/libjsqlite-spatialite-android/master/archive/20150116.libjsqlite.4.2.1.tar.bz2 ]]
+   * [[`20150116.libjsqlite.4.2.1.tar.bz2` - 10.3 MB |https://raw.github.com/geopaparazzi/libjsqlite-spatialite-android/master/archive/20150116.libjsqlite.4.2.1.tar.bz2 ]]
 
 This archive can be directly downloaded with:
 
@@ -33,7 +33,7 @@ wget https://raw.github.com/geopaparazzi/libjsqlite-spatialite-android/master/ar
 
 ---
 * to create this project:
-   * replace `Android.mk` with `Android_4.2.0.mk` 
+   * replace `Android.mk` with `Android_4.2.1.mk` 
    * run
       * `ndk-build clean`
       * `ndk-build`
