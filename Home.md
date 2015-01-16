@@ -69,6 +69,7 @@ endif
 ---
 <a name="projects"/>
 * `Projects`:
+
 <a name="project_4.1.1"/>
    * [['Android_4.1.1.mk - for Spatialite 4.1.1'|Android_4.1.1.mk]]
       * [[`jsqlite-20120209.mk`|jsqlite-20120209.mk]]
@@ -79,6 +80,20 @@ endif
                   * `iconv` is needed
             * [[`proj4-4.8.0.mk`|proj4-4.8.0.mk]]
             * [[`geos-3.4.2.mk`|geos-3.4.2.mk]]
+
+---
+<a name="project_4.2.1"/>
+   * [['Android_4.2.1.mk - for Spatialite 4.2.1, without Rasterlite2'|Android_4.2.1.mk]] 
+      * [[`jsqlite-20120209.mk`|jsqlite-20120209.mk]]
+         * [[`sqlite-3080403.mk`|sqlite-3080403.mk]]
+         * [['spatialite-4.2.0.mk'|spatialite-4.2.0.mk]]
+            * [[`iconv-1.13.1.mk`|iconv-1.13.1.mk]]
+               * For Spatialite with VirtualShapes,VirtualXL support
+                  * `iconv` is needed
+            * [[`proj4-4.8.0.mk`|proj4-4.8.0.mk]]
+            * [[`geos-3.4.2.mk`|geos-3.4.2.mk]]
+            * [[`libxml2-2.9.1.mk`| libxml2-2.9.1.mk]]
+               * [[`iconv-1.13.1.mk`|iconv-1.13.1.mk]]
 
 ---
 <a name="project_4.2.0"/>
