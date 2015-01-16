@@ -3,12 +3,12 @@
 
 [<-- 'List of Projects'] (Home#projects) 
 
-[<-- 'List of Project Android_4.2.0'] (Home#project_4.2.0) 
+[<-- 'List of Project Android_4.2.1'] (Home#project_4.2.1) 
 
-[<-- 'List of Project Android_R4.2.0'] (Home#project_R4.2.0) 
+[<-- 'List of Project Android_R4.2.1'] (Home#project_R4.2.1) 
 
 ---
-**Android_R4.2.0.mk - for Spatialite 4.2.0, with Rasterlite2**
+**Android_R4.2.1.mk - for Spatialite 4.2.1, with Rasterlite2**
 * this is based [2015-01-16] on the develement spatialite 4.2.1 code and
    * the rasterlite2 development code as of `2015-01-16`
 
