@@ -136,6 +136,23 @@ This archive can be directly downloaded with:
 ```linux
 wget https://raw.github.com/geopaparazzi/libjsqlite-spatialite-android/master/archive/20140726.libjsqlite.4.2.0.tar.bz2
 ```
+---
+<a name="project_R4.2.1"/>
+   * [['Android_R4.2.1.mk - for Spatialite 4.2.1, with Rasterlite2'|Android_R4.2.1.mk]] 
+      * status **2015-01-16**:
+         * `armeabi` compiled and linked (with `-mfpu=neon`)
+         * `armeabi-v7a`:  compiled and linked (with `-mfpu=neon`)
+         * `X86` compiled and linked (**without** `-mfpu=neon`)
+            * `pixman-0.32.4.mk` and `libwebp-0.4.0.mk`
+               * `NEON / SIMD`
+                  * specific code must be **excluded**
+
+* in the `archive` directory there is a archive with the compile library’s:
+   * [[`20150116.libjsqlite.R4.2.1.tar.bz2` - 15.7 MB |https://raw.github.com/geopaparazzi/libjsqlite-spatialite-android/master/archive/20150116.libjsqlite.R4.2.1.tar.bz2 ]]
+
+```linux
+wget https://raw.github.com/geopaparazzi/libjsqlite-spatialite-android/master/archive/20150116.libjsqlite.R4.2.1.tar.bz2
+```
 
 ---
 <a name="project_R4.2.0"/>
