@@ -85,8 +85,8 @@ endif
 <a name="project_4.2.1"/>
    * [['Android_4.2.1.mk - for Spatialite 4.2.1, without Rasterlite2'|Android_4.2.1.mk]] 
       * [[`jsqlite-20120209.mk`|jsqlite-20120209.mk]]
-         * [[`sqlite-3080403.mk`|sqlite-3080403.mk]]
-         * [['spatialite-4.2.0.mk'|spatialite-4.2.0.mk]]
+         * [[`sqlite-3080801.mk`|sqlite-3080801.mk]]
+         * [['spatialite-4.2.1.mk'|spatialite-4.2.1.mk]]
             * [[`iconv-1.13.1.mk`|iconv-1.13.1.mk]]
                * For Spatialite with VirtualShapes,VirtualXL support
                   * `iconv` is needed
@@ -94,6 +94,14 @@ endif
             * [[`geos-3.4.2.mk`|geos-3.4.2.mk]]
             * [[`libxml2-2.9.1.mk`| libxml2-2.9.1.mk]]
                * [[`iconv-1.13.1.mk`|iconv-1.13.1.mk]]
+
+* in the `archive` directory there is a archive with the compile library’s:
+   * [[`20150121.libjsqlite.4.2.1.tar.bz2` - 10.3 MB |https://raw.github.com/geopaparazzi/libjsqlite-spatialite-android/master/archive/20150121.libjsqlite.4.2.1.tar.bz2 ]]
+
+```linux
+wget https://raw.github.com/geopaparazzi/libjsqlite-spatialite-android/master/archive/20150121.libjsqlite.4.2.1.tar.bz2
+```
+
 
 ---
 <a name="project_4.2.0"/>
@@ -148,10 +156,10 @@ wget https://raw.github.com/geopaparazzi/libjsqlite-spatialite-android/master/ar
                   * specific code must be **excluded**
 
 * in the `archive` directory there is a archive with the compile library’s:
-   * [[`20150116.libjsqlite.R4.2.1.tar.bz2` - 15.7 MB |https://raw.github.com/geopaparazzi/libjsqlite-spatialite-android/master/archive/20150116.libjsqlite.R4.2.1.tar.bz2 ]]
+   * [[`20150121.libjsqlite.R4.2.1.tar.bz2` - 15.8 MB |https://raw.github.com/geopaparazzi/libjsqlite-spatialite-android/master/archive/20150121.libjsqlite.R4.2.1.tar.bz2 ]]
 
 ```linux
-wget https://raw.github.com/geopaparazzi/libjsqlite-spatialite-android/master/archive/20150116.libjsqlite.R4.2.1.tar.bz2
+wget https://raw.github.com/geopaparazzi/libjsqlite-spatialite-android/master/archive/20150121.libjsqlite.R4.2.1.tar.bz2
 ```
 
 ---
