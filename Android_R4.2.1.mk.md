@@ -13,10 +13,10 @@
    * the rasterlite2 development code as of `2015-01-16`
 
 * in the `archive` directory there is a archive with the compile library’s:
-   * [[`20150116.libjsqlite.R4.2.1.tar.bz2` - 15.7 MB |https://raw.github.com/geopaparazzi/libjsqlite-spatialite-android/master/archive/20150116.libjsqlite.R4.2.1.tar.bz2 ]]
+   * [[`20150121.libjsqlite.R4.2.1.tar.bz2` - 15.8 MB |https://raw.github.com/geopaparazzi/libjsqlite-spatialite-android/master/archive/20150121.libjsqlite.R4.2.1.tar.bz2 ]]
 
 ```linux
-wget https://raw.github.com/geopaparazzi/libjsqlite-spatialite-android/master/archive/20150116.libjsqlite.R4.2.1.tar.bz2
+wget https://raw.github.com/geopaparazzi/libjsqlite-spatialite-android/master/archive/20150121.libjsqlite.R4.2.1.tar.bz2
 ```
 
 ---
@@ -29,7 +29,7 @@ wget https://raw.github.com/geopaparazzi/libjsqlite-spatialite-android/master/ar
 ---
 * [`Android_R4.2.1.mk`] (https://raw.github.com/geopaparazzi/libjsqlite-spatialite-android/master/libjsqlite-spatialite-android/spatialite-android-library/jni/Android_R4.2.1.mk)
       * [[`jsqlite-R4.2.0.mk`|jsqlite-R4.2.0.mk]]
-         * [[`sqlite-3080403.mk`|sqlite-3080403.mk]]
+         * [[`sqlite-3080801.mk`|sqlite-3080801.mk]]
          * [['spatialite-4.2.1.mk '|spatialite-4.2.1.mk]]
             * [[`iconv-1.13.1.mk`|iconv-1.13.1.mk]]
                * For Spatialite with VirtualShapes,VirtualXL support
@@ -109,6 +109,6 @@ $(call import-module,android/cpufeatures)
 
 
 ---
-2015-01-16: Mark Johnson, Berlin Germany
+2015-01-21: Mark Johnson, Berlin Germany
 
 ---
