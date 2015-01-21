@@ -147,7 +147,8 @@ wget https://raw.github.com/geopaparazzi/libjsqlite-spatialite-android/master/ar
 ---
 <a name="project_R4.2.1"/>
    * [['Android_R4.2.1.mk - for Spatialite 4.2.1, with Rasterlite2'|Android_R4.2.1.mk]] 
-      * status **2015-01-16**:
+      * status **2015-01-21**:
+         * `sqlite` compiled version 3.8.8.1
          * `armeabi` compiled and linked (with `-mfpu=neon`)
          * `armeabi-v7a`:  compiled and linked (with `-mfpu=neon`)
          * `X86` compiled and linked (**without** `-mfpu=neon`)
