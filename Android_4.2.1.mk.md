@@ -12,18 +12,18 @@
 * this is based [2015-01-16] development code extracted from fossil
 
 * in the `archive` directory there is a archive with the compile library’s:
-   * [[`20150116.libjsqlite.4.2.1.tar.bz2` - 10.3 MB |https://raw.github.com/geopaparazzi/libjsqlite-spatialite-android/master/archive/20150116.libjsqlite.4.2.1.tar.bz2 ]]
+   * [[`20150121.libjsqlite.4.2.1.tar.bz2` - 10.3 MB |https://raw.github.com/geopaparazzi/libjsqlite-spatialite-android/master/archive/20150121.libjsqlite.4.2.1.tar.bz2 ]]
 
 This archive can be directly downloaded with:
 
 ```linux
-wget https://raw.github.com/geopaparazzi/libjsqlite-spatialite-android/master/archive/20150116.libjsqlite.4.2.1.tar.bz2
+wget https://raw.github.com/geopaparazzi/libjsqlite-spatialite-android/master/archive/20150121.libjsqlite.4.2.1.tar.bz2
 ```
 
 ---
 * [`Android_4.2.1.mk`] (https://raw.github.com/geopaparazzi/libjsqlite-spatialite-android/master/libjsqlite-spatialite-android/spatialite-android-library/jni/Android_4.2.1.mk)
    * [[`jsqlite-20120209.mk`|jsqlite-20120209.mk]]
-      * [[`sqlite-3080403.mk`|sqlite-3080403.mk]]
+      * [[`sqlite-3080801.mk`|sqlite-3080801.mk]]
       * [['spatialite-4.2.1.mk'|spatialite-4.2.1.mk]]
          * [[`iconv-1.13.1.mk`|iconv-1.13.1.mk]]
             * For Spatialite with VirtualShapes,VirtualXL support
@@ -46,6 +46,6 @@ wget https://raw.github.com/geopaparazzi/libjsqlite-spatialite-android/master/ar
       * `-O` comes later, overriding `-g`
 
 ---
-2015-01-66: Mark Johnson, Berlin Germany
+2015-01-21: Mark Johnson, Berlin Germany
 
 ---
