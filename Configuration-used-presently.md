@@ -16,11 +16,10 @@ Project to create the libjsqlite.so, for Spatialite 4.3.0-dev
          * `armeabi`, `armeabi-v7a` and `x86`
 
 Configuration used presently [**2015-06-07**]:
-* [['Android_4.3.0.mk - for Spatialite 4.3.0-dev,of which `Android.mk` is a copy'|4.3.0.mk]]
+* [['Android_4.3.0.mk - for Spatialite 4.3.0-dev,of which `Android.mk` is a copy'|Android_4.3.0.mk]]
 * Application.mk
    * `armeabi  armeabi-v7a x86`
    </pre>
-
 * in the `archive` directory there is a archive with the compile library’s:
    *   [[`20150607.libjsqlite.4.3.0.tar.bz2` - 10.4 MB |https://raw.github.com/geopaparazzi/libjsqlite-spatialite-android/master/archive/20150607.libjsqlite.4.3.0.tar.bz2 ]]
 
