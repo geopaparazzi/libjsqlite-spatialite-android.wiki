@@ -7,7 +7,7 @@
 ---
 <a name="project_4.3.0"/>
 
-Project to create the libjsqlite.so, for Spatialite 4.3.0-dev 
+Project to create the libjsqlite.so, based on Spatialite 4.3.0-dev 
 * `android-ndk-r9c` was used to compile this project properly
 
 * in the `archive` directory there is a 
@@ -30,7 +30,7 @@ wget https://raw.github.com/geopaparazzi/libjsqlite-spatialite-android/master/ar
 ---
 <a name="project_R4.3.0"/>
 
-   * [['Android_R4.3.0.mk - for Spatialite 4.3.0-dev, with Rasterlite2'|Android_R4.2.1.mk]] 
+   * [['Android_R4.3.0.mk - based on Spatialite 4.3.0-dev, with Rasterlite2'|Android_R4.2.1.mk]] 
       * status **2015-06-07**:
          * `sqlite` compiled version 3.8.10.2
          * `armeabi` compiled and linked (with `-mfpu=neon`)
