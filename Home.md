@@ -80,7 +80,6 @@ endif
 <a name="project_4.3.0"/>
    * [['Android_4.3.0.mk - for Spatialite 4.3.0, without Rasterlite2'|Android_4.3.0.mk]] 
 
----
 <a name="project_R4.3.0"/>
    * [['Android_R4.3.0.mk - for Spatialite 4.3.0, with Rasterlite2'|Android_R4.3.0.mk]]
 
@@ -91,7 +90,6 @@ Older Projects that should no longer be used:
 <a name="project_4.2.1"/>
    * [['Android_4.2.1.mk - for Spatialite 4.2.1, without Rasterlite2'|Android_4.2.1.mk]] 
 
----
 <a name="project_R4.2.1"/>
    * [['Android_R4.2.1.mk - for Spatialite 4.2.1, with Rasterlite2'|Android_R4.2.1.mk]] 
 
@@ -99,7 +97,6 @@ Older Projects that should no longer be used:
 <a name="project_4.2.0"/>
    * [['Android_4.2.0.mk - for Spatialite 4.2.0, without Rasterlite2'|Android_4.2.0.mk]] 
 
----
 <a name="project_R4.2.0"/>
    * [['Android_R4.2.0.mk - for Spatialite 4.2.0, with Rasterlite2'|Android_R4.2.0.mk]] 
 
