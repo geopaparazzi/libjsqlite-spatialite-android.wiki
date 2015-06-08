@@ -16,7 +16,7 @@ Project to create the libjsqlite.so, based on Spatialite 4.3.0-dev
          * `armeabi`, `armeabi-v7a` and `x86`
 
 Configuration used presently [**2015-06-07**]:
-* [['Android_4.3.0.mk - for Spatialite 4.3.0-dev,of which `Android.mk` is a copy'|Android_4.3.0.mk]]
+* [['Android_4.3.0.mk - for Spatialite 4.3.0-dev'|Android_4.3.0.mk]]
 * Application.mk
    * `armeabi  armeabi-v7a x86`
    </pre>
