@@ -32,6 +32,7 @@ wget https://raw.github.com/geopaparazzi/libjsqlite-spatialite-android/master/ar
          * [[`geos-3.4.2.mk`|geos-3.4.2.mk]]
 
 ---
+<a name="libspatialite.so"/>
 **Android_4.3.0_so.mk - for Spatialite 4.3.0, creating a `libspatialite.so`**
 * this is based [2015-01-16] development code extracted from fossil
 
