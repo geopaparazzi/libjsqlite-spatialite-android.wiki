@@ -32,6 +32,22 @@ wget https://raw.github.com/geopaparazzi/libjsqlite-spatialite-android/master/ar
          * [[`geos-3.4.2.mk`|geos-3.4.2.mk]]
 
 ---
+**Android_4.3.0_so.mk - for Spatialite 4.3.0, creating a `libspatialite.so`**
+* this is based [2015-01-16] development code extracted from fossil
+
+* in the `archive` directory there is a archive with the compile library’s:
+   * [[`20150623.libspatialite_so.V4.3.0.tar.bz2` - 10.4 MB |https://raw.github.com/geopaparazzi/libjsqlite-spatialite-android/master/archive/20150623.libspatialite_so.V4.3.0.tar.bz2 ]]
+
+This archive can be directly downloaded with:
+
+```linux
+wget https://raw.github.com/geopaparazzi/libjsqlite-spatialite-android/master/archive/20150623.libspatialite_so.V4.3.0.tar.bz2
+```
+**Note:**:
+* this is a first attempt and has **not** been tested
+   * iconv proj geos libxml2 sqlite are included as in the other projects
+
+---
 * to create this project:
    * replace `Android.mk` with `Android_4.3.0.mk` 
    * run
@@ -46,6 +62,6 @@ wget https://raw.github.com/geopaparazzi/libjsqlite-spatialite-android/master/ar
       * `-O` comes later, overriding `-g`
 
 ---
-2015-06-07: Mark Johnson, Berlin Germany
+2015-06-23: Mark Johnson, Berlin Germany
 
 ---
