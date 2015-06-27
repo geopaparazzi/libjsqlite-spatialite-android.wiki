@@ -4,13 +4,13 @@
 [<-- 'List of Projects'] (Home#projects) 
 
 ---
-**giflib-5.6.0.mk - for Rasterlite2**
+**giflib-5.0.6.mk - for Rasterlite2**
 
 The original source code archive can be found in the `archive` directory
 * [[`giflib-5.0.6.tar.bz2` - 621.1 kB |https://raw.github.com/geopaparazzi/libjsqlite-spatialite-android/master/archive/giflib-5.0.6.tar.bz2 ]]
 
 ---
-* [`giflib-5.6.0.mk`](https://raw.github.com/geopaparazzi/libjsqlite-spatialite-android/master/libjsqlite-spatialite-android/spatialite-android-library/jni/giflib-5.6.0.mk)
+* [`giflib-5.0.6.mk`](https://raw.github.com/geopaparazzi/libjsqlite-spatialite-android/master/libjsqlite-spatialite-android/spatialite-android-library/jni/giflib-5.0.6.mk)
    * **used by**:
       * [['rasterlite2-4.2.0.mk - Rasterlite2 - with Spatialite 4.2.0-dev'|Rasterlite2---rasterlite2-4.2.0.mk]]
 
