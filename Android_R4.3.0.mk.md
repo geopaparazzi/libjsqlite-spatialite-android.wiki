@@ -36,7 +36,7 @@ wget https://raw.github.com/geopaparazzi/libjsqlite-spatialite-android/master/ar
                   * `iconv` is needed
             * [[`proj4-4.9.1.mk`|proj4-4.9.1.mk]]
             * [[`geos-3.4.2.mk`|geos-3.4.2.mk]]
-            * [[`libxml2-2.9.1.mk`| libxml2-2.9.1.mk]]
+            * [[`libxml2-2.9.2.mk`| libxml2-2.9.2.mk]]
                * [[`iconv-1.13.1.mk`|iconv-1.13.1.mk]]
          * [['rasterlite2-4.3.0.mk - Rasterlite2 - with Spatialite 4.3.0-dev'|Rasterlite2-rasterlite2-4.3.0.mk]]
             * [[`sqlite-3080100.mk`|sqlite-3080100.mk]]
@@ -50,7 +50,7 @@ wget https://raw.github.com/geopaparazzi/libjsqlite-spatialite-android/master/ar
                * ***code changes needed***
                * [[`pixman-0.32.4.mk`|pixman-0.32.4.mk]]
                * [[`freetype-2.5.3.mk`|freetype-2.5.3.mk]]
-               * [[`fontconfig-2.11.1.mk`|fontconfig-2.11.1.mk]]
+               * [[`fontconfig-2.11.2.mk`|fontconfig-2.11.2.mk]]
                   * [[`expat-2.1.0.mk`|expat-2.1.0.mk]]                  
             * [[`libpng-1.6.10.mk` | libpng-1.6.10.mk]]
             * [[`libwebp-0.4.0.mk`|libwebp-0.4.0.mk]]
@@ -109,6 +109,6 @@ $(call import-module,android/cpufeatures)
 
 
 ---
-2015-06-07: Mark Johnson, Berlin Germany
+2015-06-27: Mark Johnson, Berlin Germany
 
 ---
