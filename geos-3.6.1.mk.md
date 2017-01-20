@@ -6,7 +6,7 @@
 ---
 **geos 3.6.1**
 
-The development source code from 2014-05-02 can be found in the `archive` directory
+The development source code from 2016-12-24 can be found in the `archive` directory
 * [[`geos-3.6.1.tar.bz2` - 1.8 MB |https://raw.github.com/geopaparazzi/libjsqlite-spatialite-android/master/archive/geos-3.6.1.tar.bz2 ]]
 
 ---
