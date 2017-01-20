@@ -39,7 +39,7 @@ wget https://raw.github.com/geopaparazzi/libjsqlite-spatialite-android/master/ar
             * [[`librttopo-1.1.0.mk`|librttopo-1.1.0.mk]]
             * [[`libxml2-2.9.2.mk`| libxml2-2.9.2.mk]]
                * [[`iconv-1.13.1.mk`|iconv-1.13.1.mk]]
-         * [['rasterlite2-4.4.0.mk - Rasterlite2 - with Spatialite 4.4.0-dev'|Rasterlite2-rasterlite2-4.4.0.mk]]
+         * [['rasterlite2-4.4.0.cutline.mk - Rasterlite2 - with Spatialite 4.4.0-dev'|Rasterlite2-rasterlite2-4.4.0.culine.mk]]
             * [[`sqlite-3080100.mk`|sqlite-3080100.mk]]
             * [[`libgeotiff-1.4.0.mk`|libgeotiff-1.4.0.mk]]
                * which is depends on
