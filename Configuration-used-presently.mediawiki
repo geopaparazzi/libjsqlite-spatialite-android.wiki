@@ -1,4 +1,4 @@
-[<-- 'List of Themes'] (Home#themes) 
+['<-- List of Themes'] (Home#themes) 
 
 [--> 'Spatialite only'] (#project_4.4.0) 
 
