@@ -1,11 +1,11 @@
 ---
-['<-- List of Themes'] (Home#themes) 
+['<-- List of Themes'](Home#themes) 
 
-['<-- List of Projects'] (Home#projects) 
+['<-- List of Projects'](Home#projects) 
 
-['<-- List of Project Android_4.4.0'] (Home#project_4.4.0) 
+['<-- List of Project Android_4.4.0'](Home#project_4.4.0) 
 
-['<-- List of Project Android_R4.4.0'] (Home#project_R4.4.0) 
+['<-- List of Project Android_R4.4.0'](Home#project_R4.4.0) 
 
 ---
 **Android_R4.4.0.mk - for Spatialite 4.4.0, with Rasterlite2**
@@ -13,7 +13,7 @@
    * the rasterlite2 development code as of `2015-06-07`
 
 * in the `archive` directory there is a archive with the compile library’s:
-   * ['20170118.libjsqlite.R4.4.0.tar.bz2 - 17.1 MB with RasterLite2 support'] (https://raw.github.com/geopaparazzi/libjsqlite-spatialite-android/master/archive/20170118.libjsqlite.R4.4.0.tar.bz2 ]]
+   * ['20170118.libjsqlite.R4.4.0.tar.bz2 - 17.1 MB with RasterLite2 support'] (https://raw.github.com/geopaparazzi/libjsqlite-spatialite-android/master/archive/20170118.libjsqlite.R4.4.0.tar.bz2 )
 
 ```linux
 wget https://raw.github.com/geopaparazzi/libjsqlite-spatialite-android/master/archive/20170118.libjsqlite.R4.4.0.tar.bz2
@@ -39,7 +39,7 @@ wget https://raw.github.com/geopaparazzi/libjsqlite-spatialite-android/master/ar
             * [`librttopo-1.1.0.mk`](librttopo-1.1.0.mk)
             * [`libxml2-2.9.2.mk`]( libxml2-2.9.2.mk)
                * [`iconv-1.13.1.mk`](iconv-1.13.1.mk)
-         * ['rasterlite2-4.4.0.cutline.mk - Rasterlite2 - with Spatialite 4.4.0-dev'|Rasterlite2-rasterlite2-4.4.0.cutline.mk]]
+         * ['rasterlite2-4.4.0.cutline.mk - Rasterlite2 - with Spatialite 4.4.0-dev'](Rasterlite2-rasterlite2-4.4.0.cutline.mk]]
             * [`sqlite-3080100.mk`](sqlite-3080100.mk)
             * [`libgeotiff-1.4.0.mk`](libgeotiff-1.4.0.mk)
                * which is depends on
@@ -64,8 +64,8 @@ wget https://raw.github.com/geopaparazzi/libjsqlite-spatialite-android/master/ar
 * first results:
    * normal spatialite functionality
    * unexpected rasterlite2 version number [returns the png-version]
-   * ['--> first image retrieved in geopaparazzi'] (RL2_GetMapImage-from-geopaparazzi-01)
-   * ['--> first image shown in geopaparazzi'] (RL2_GetMapImage-from-geopaparazzi-02)
+   * ['--> first image retrieved in geopaparazzi'](RL2_GetMapImage-from-geopaparazzi-01)
+   * ['--> first image shown in geopaparazzi'](RL2_GetMapImage-from-geopaparazzi-02)
 
 
 ```c
