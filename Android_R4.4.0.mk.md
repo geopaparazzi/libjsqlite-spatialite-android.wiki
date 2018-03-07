@@ -39,15 +39,15 @@ wget https://raw.github.com/geopaparazzi/libjsqlite-spatialite-android/master/ar
             * [`librttopo-1.1.0.mk`](librttopo-1.1.0.mk)
             * [`libxml2-2.9.2.mk`]( libxml2-2.9.2.mk)
                * [`iconv-1.13.1.mk`](iconv-1.13.1.mk)
-         * ['rasterlite2-4.4.0.cutline.mk - Rasterlite2 - with Spatialite 4.4.0-dev'](Rasterlite2-rasterlite2-4.4.0.cutline.mk]]
+         * ['rasterlite2-4.4.0.cutline.mk - Rasterlite2 - with Spatialite 4.4.0-dev'](Rasterlite2-rasterlite2-4.4.0.cutline.mk)
             * [`sqlite-3080100.mk`](sqlite-3080100.mk)
             * [`libgeotiff-1.4.0.mk`](libgeotiff-1.4.0.mk)
                * which is depends on
                   * [`proj4-4.9.3.mk`](proj4-4.9.3.mk)
                   * [`libtiff-4.0.4.mk`](libtiff-4.0.4.mk)
                   * [`libjpeg-6b.mk`](libjpeg-6b.mk)
-            * [`giflib-5.1.1.mk`](giflib-5.1.1.mk]]
-            * [`cairo-1.14.2.mk`](cairo-1.14.2.mk]]
+            * [`giflib-5.1.1.mk`](giflib-5.1.1.mk)
+            * [`cairo-1.14.2.mk`](cairo-1.14.2.mk)
                * ***code changes needed***
                * [`pixman-0.32.4.mk`](pixman-0.32.4.mk)
                * [[`freetype-2.6.mk`](freetype-2.6.mk)
