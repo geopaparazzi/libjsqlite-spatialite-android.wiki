@@ -13,7 +13,7 @@
    * the rasterlite2 development code as of `2015-06-07`
 
 * in the `archive` directory there is a archive with the compile library’s:
-   * ['20170118.libjsqlite.R4.4.0.tar.bz2 - 17.1 MB with RasterLite2 support'] (https://raw.github.com/geopaparazzi/libjsqlite-spatialite-android/master/archive/20170118.libjsqlite.R4.4.0.tar.bz2 )
+   * ['20170118.libjsqlite.R4.4.0.tar.bz2 - 17.1 MB with RasterLite2 support'](https://raw.github.com/geopaparazzi/libjsqlite-spatialite-android/master/archive/20170118.libjsqlite.R4.4.0.tar.bz2 )
 
 ```linux
 wget https://raw.github.com/geopaparazzi/libjsqlite-spatialite-android/master/archive/20170118.libjsqlite.R4.4.0.tar.bz2
@@ -27,10 +27,10 @@ wget https://raw.github.com/geopaparazzi/libjsqlite-spatialite-android/master/ar
       * `ndk-build`
 
 ---
-* [`Android_R4.4.0.mk`] (https://raw.github.com/geopaparazzi/libjsqlite-spatialite-android/master/libjsqlite-spatialite-android/spatialite-android-library/jni/Android_R4.4.0.mk)
-      * [`jsqlite-R4.2.0.mk`] (jsqlite-R4.2.0.mk)
-         * [`sqlite-3081002.mk`|sqlite-3081002.mk)
-         * ['spatialite-4.4.0.mk '] (spatialite-4.4.0.mk)
+* [`Android_R4.4.0.mk`](https://raw.github.com/geopaparazzi/libjsqlite-spatialite-android/master/libjsqlite-spatialite-android/spatialite-android-library/jni/Android_R4.4.0.mk)
+      * [`jsqlite-R4.2.0.mk`](jsqlite-R4.2.0.mk)
+         * [`sqlite-3081002.mk`](sqlite-3081002.mk)
+         * ['spatialite-4.4.0.mk '](spatialite-4.4.0.mk)
             * [`iconv-1.13.1.mk`](iconv-1.13.1.mk)
                * For Spatialite with VirtualShapes,VirtualXL support
                   * `iconv` is needed
@@ -46,14 +46,14 @@ wget https://raw.github.com/geopaparazzi/libjsqlite-spatialite-android/master/ar
                   * [`proj4-4.9.3.mk`](proj4-4.9.3.mk)
                   * [`libtiff-4.0.4.mk`](libtiff-4.0.4.mk)
                   * [`libjpeg-6b.mk`](libjpeg-6b.mk)
-            * [`giflib-5.1.1.mk`|giflib-5.1.1.mk]]
-            * [`cairo-1.14.2.mk`|cairo-1.14.2.mk]]
+            * [`giflib-5.1.1.mk`](giflib-5.1.1.mk]]
+            * [`cairo-1.14.2.mk`](cairo-1.14.2.mk]]
                * ***code changes needed***
                * [`pixman-0.32.4.mk`](pixman-0.32.4.mk)
                * [[`freetype-2.6.mk`](freetype-2.6.mk)
                * [`fontconfig-2.11.1.mk`](fontconfig-2.11.1.mk)
                   * [`expat-2.1.0.mk`](expat-2.1.0.mk)                  
-            * [`libpng-1.6.10.mk`]( libpng-1.6.10.mk)
+            * [`libpng-1.6.10.mk`](libpng-1.6.10.mk)
             * [`libwebp-0.4.0.mk`](libwebp-0.4.0.mk)
                * ***code changes needed***
             * [`libxml2-2.9.2.mk`](libxml2-2.9.2.mk)
