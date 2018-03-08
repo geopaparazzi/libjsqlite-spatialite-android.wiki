@@ -1,6 +1,6 @@
 First RasterLite2 Image from spatialite database shown in `geopaparazzi`
 
-[<-- `Android_R4.2.0.mk` ] (Android_R4.2.0.mk)
+[<-- `Android_R4.2.0.mk` ](Android_R4.2.0.mk)
 
 ---
 * Retrieve a portion of the Raster-Image
