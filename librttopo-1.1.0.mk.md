@@ -1,7 +1,7 @@
 ---
 [<-- 'List of Themes'](Home#themes) 
 
-[<-- ÄList of Projects'](Home#projects) 
+[<-- 'List of Projects'](Home#projects) 
 
 ---
 **librttopo 1.1.0**
