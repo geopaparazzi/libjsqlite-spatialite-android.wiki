@@ -12,7 +12,7 @@ The original source code archive can be found in the `archive` directory
 ---
 * [`expat-2.1.0.mk`](https://raw.github.com/geopaparazzi/libjsqlite-spatialite-android/master/libjsqlite-spatialite-android/spatialite-android-library/jni/expat-2.1.0)
    * **used by**:
-      * ['fontconfig-2.11.1 for Rasterlite2 - with Spatialite 4.2.0-dev'](fontconfig-2.11.1.mk)
+      * [`fontconfig-2.11.1 for Rasterlite2 - with Spatialite 4.2.0-dev`](fontconfig-2.11.1.mk)
 
 ---
 
