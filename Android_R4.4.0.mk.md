@@ -30,7 +30,7 @@ wget https://raw.github.com/geopaparazzi/libjsqlite-spatialite-android/master/ar
 * [`Android_R4.4.0.mk`](https://raw.github.com/geopaparazzi/libjsqlite-spatialite-android/master/libjsqlite-spatialite-android/spatialite-android-library/jni/Android_R4.4.0.mk)
    * [`jsqlite-R4.2.0.mk`](jsqlite-R4.2.0.mk)
       * [`sqlite-3081002.mk`](sqlite-3081002.mk)
-      * ['spatialite-4.4.0.mk '](spatialite-4.4.0.mk)
+      * [`spatialite-4.4.0.mk`](spatialite-4.4.0.mk)
       * [`iconv-1.13.1.mk`](iconv-1.13.1.mk)
          * For Spatialite with VirtualShapes,VirtualXL support
             * `iconv` is needed
@@ -39,7 +39,7 @@ wget https://raw.github.com/geopaparazzi/libjsqlite-spatialite-android/master/ar
             * [`librttopo-1.1.0.mk`](librttopo-1.1.0.mk)
             * [`libxml2-2.9.2.mk`]( libxml2-2.9.2.mk)
                * [`iconv-1.13.1.mk`](iconv-1.13.1.mk)
-         * ['rasterlite2-4.4.0.cutline.mk - Rasterlite2 - with Spatialite 4.4.0-dev'](Rasterlite2-rasterlite2-4.4.0.cutline.mk)
+         * [`rasterlite2-4.4.0.cutline.mk - Rasterlite2 - with Spatialite 4.4.0-dev`](Rasterlite2-rasterlite2-4.4.0.cutline.mk)
             * [`sqlite-3080100.mk`](sqlite-3080100.mk)
             * [`libgeotiff-1.4.0.mk`](libgeotiff-1.4.0.mk)
                * which is depends on
