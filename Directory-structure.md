@@ -1,6 +1,6 @@
-[<-- 'List of Themes'] (Home#themes) 
+[<-- 'List of Themes'](Home#themes) 
 
-[<-- 'List of Projects'] (Home#projects) 
+[<-- 'List of Projects'](Home#projects) 
 
 ---
 
