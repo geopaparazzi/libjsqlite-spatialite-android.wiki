@@ -1,18 +1,18 @@
 ---
-[<-- 'List of Themes'] (Home#themes) 
+['<-- List of Themes'](Home#themes) 
 
-[<-- 'List of Projects'] (Home#projects) 
+['<-- List of Projects'](Home#projects) 
 
 ---
 **fontconfig-2.11.1 - for cairo-1.12.14**
 
 The original source code archive can be found in the `archive` directory
-* [[`fontconfig-2.11.1.tar.gz` - 1.8 MB |https://raw.github.com/geopaparazzi/libjsqlite-spatialite-android/master/archive/fontconfig-2.11.1.tar.gz ]]
+* [`fontconfig-2.11.1.tar.gz` - 1.8 MB](https://raw.github.com/geopaparazzi/libjsqlite-spatialite-android/master/archive/fontconfig-2.11.1.tar.gz)
 
 ---
-* [`fontconfig-2.11.1.mk`] (https://raw.github.com/geopaparazzi/libjsqlite-spatialite-android/master/libjsqlite-spatialite-android/spatialite-android-library/jni/fontconfig-2.11.1.mk)
+* [`fontconfig-2.11.1.mk`](https://raw.github.com/geopaparazzi/libjsqlite-spatialite-android/master/libjsqlite-spatialite-android/spatialite-android-library/jni/fontconfig-2.11.1.mk)
    * **used by**:
-      * [['cairo 1.12.14.mk for Rasterlite2 - with Spatialite 4.2.0-dev'|cairo 1.12.14.mk]]
+      * ['cairo-1.12.14.mk for Rasterlite2 - with Spatialite 4.2.0-dev'](cairo-1.12.14.mk)
 
 ---
 
