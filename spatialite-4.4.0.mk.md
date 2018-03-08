@@ -35,7 +35,7 @@ simply have to reconfigure by specifying the following options:
    * **dependent on**:
       * [`sqlite-3081002.mk`](sqlite-3081002.mk)
       * [`iconv-1.13.1.mk`](iconv-1.13.1.mk)
-      * ['proj4-4.9.3.mk '](proj4-4.9.3.mk)
+      * [`proj4-4.9.3.mk`](proj4-4.9.3.mk)
       * [`geos-3.6.1.mk`](geos-3.6.1.mk)
       * [`librttopo-1.1.0.mk`](librttopo-1.1.0.mk)
 
