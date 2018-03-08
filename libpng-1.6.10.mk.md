@@ -1,13 +1,13 @@
 ---
-[<-- 'List of Themes'] (Home#themes) 
+['<-- List of Themes'](Home#themes) 
 
-[<-- 'List of Projects'] (Home#projects) 
+['<-- List of Projects'](Home#projects) 
 
 ---
 **libpng-1.6.10.mk - for Rasterlite2**
 
 The original source code archive can be found in the `archive` directory
-* [[`libpng-1.6.10.tar.xz` - 898.5 kB |https://raw.github.com/geopaparazzi/libjsqlite-spatialite-android/master/archive/libpng-1.6.10.tar.xz ]]
+* [`libpng-1.6.10.tar.xz` - 898.5 kB](https://raw.github.com/geopaparazzi/libjsqlite-spatialite-android/master/archive/libpng-1.6.10.tar.xz)
 
 ---
 * unpacked from archive
@@ -17,9 +17,9 @@ The original source code archive can be found in the `archive` directory
       * will be read in from `png.h`
 
 ---
-* [`libpng-1.6.10.mk`] (https://raw.github.com/geopaparazzi/libjsqlite-spatialite-android/master/libjsqlite-spatialite-android/spatialite-android-library/jni/libpng-1.6.10.mk)
+* [`libpng-1.6.10.mk`](https://raw.github.com/geopaparazzi/libjsqlite-spatialite-android/master/libjsqlite-spatialite-android/spatialite-android-library/jni/libpng-1.6.10.mk)
    * **used by**:
-      * [['rasterlite2-4.2.0.mk - Rasterlite2 - with Spatialite 4.2.0-dev'|Rasterlite2---rasterlite2-4.2.0.mk]]
+      * ['rasterlite2-4.2.0.mk - Rasterlite2 - with Spatialite 4.2.0-dev'](Rasterlite2---rasterlite2-4.2.0.mk)
 
 ---
 2014-05-05: Mark Johnson, Berlin Germany
