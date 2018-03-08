@@ -1,18 +1,18 @@
 ---
-[<-- 'List of Themes'] (Home#themes) 
+['<-- List of Themes'](Home#themes) 
 
-[<-- 'List of Projects'] (Home#projects) 
+['<-- List of Projects'](Home#projects) 
 
-[<-- 'List of Project Android_4.4.0'] (Home#project_4.4.0) 
+['<-- List of Project Android_4.4.0'](Home#project_4.4.0) 
 
-[<-- 'List of Project Android_R4.4.0'] (Home#project_R4.4.0) 
+['<-- List of Project Android_R4.4.0'](Home#project_R4.4.0) 
 
 ---
 **Android_4.4.0.mk - for Spatialite 4.4.0 RC 1, without Rasterlite2**
 * this is based [2016-12-10] development code extracted from fossil
 
 * in the `archive` directory there is a archive with the compile library’s:
-   * [[`20170118.libjsqlite.4.4.0.tar.bz2` - 11.4 MB |https://raw.github.com/geopaparazzi/libjsqlite-spatialite-android/master/archive/20170118.libjsqlite.4.4.0.tar.bz2 ]]
+   * [`20170118.libjsqlite.4.4.0.tar.bz2` - 11.4 MB ](https://raw.github.com/geopaparazzi/libjsqlite-spatialite-android/master/archive/20170118.libjsqlite.4.4.0.tar.bz2 )
 
 This archive can be directly downloaded with:
 
@@ -21,16 +21,16 @@ wget https://raw.github.com/geopaparazzi/libjsqlite-spatialite-android/master/ar
 ```
 
 ---
-* [`Android_4.4.0.mk`] (https://raw.github.com/geopaparazzi/libjsqlite-spatialite-android/master/libjsqlite-spatialite-android/spatialite-android-library/jni/Android_4.4.0.mk)
-   * [[`jsqlite-20120209.mk`|jsqlite-20120209.mk]]
-      * [[`sqlite-3081002.mk`|sqlite-3081002.mk]]
-      * [['spatialite-4.4.0.mk'|spatialite-4.4.0.mk]]
-         * [[`iconv-1.13.1.mk`|iconv-1.13.1.mk]]
+* [`Android_4.4.0.mk`](https://raw.github.com/geopaparazzi/libjsqlite-spatialite-android/master/libjsqlite-spatialite-android/spatialite-android-library/jni/Android_4.4.0.mk)
+   * [`jsqlite-20120209.mk`](jsqlite-20120209.mk)
+      * [`sqlite-3081002.mk`](sqlite-3081002.mk)
+      * [['spatialite-4.4.0.mk'](spatialite-4.4.0.mk)
+         * [`iconv-1.13.1.mk`](iconv-1.13.1.mk]]
             * For Spatialite with VirtualShapes,VirtualXL support
                * `iconv` is needed
-         * [[`proj4-4.9.3.mk`|proj4-4.9.3.mk]]
-         * [[`geos-3.6.1.mk`|geos-3.6.1.mk]]
-         * [[`librttopo-1.1.0.mk`|librttopo-1.1.0.mk]]
+         * [`proj4-4.9.3.mk`](proj4-4.9.3.mk)
+         * [`geos-3.6.1.mk`](geos-3.6.1.mk)
+         * [`librttopo-1.1.0.mk`](librttopo-1.1.0.mk)
 
 
 ---
