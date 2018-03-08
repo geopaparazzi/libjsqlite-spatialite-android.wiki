@@ -1,4 +1,4 @@
-[<-- 'List of Themes'] (Home#themes) 
+[<-- 'List of Themes'](Home#themes) 
 
 ---
 Adding new project sources:
