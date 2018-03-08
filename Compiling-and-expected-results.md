@@ -1,5 +1,5 @@
 
-[<-- 'List of Themes'] (Home#themes) 
+[<-- 'List of Themes'](Home#themes) 
 
 ---
 Compiling and expected results:
