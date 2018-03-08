@@ -1,21 +1,21 @@
 ---
-[<-- 'List of Themes'] (Home#themes) 
+[<-- 'List of Themes'](Home#themes) 
 
-[<-- 'List of Projects'] (Home#projects) 
+[<-- 'List of Projects'](Home#projects) 
 
 ---
 **Android_4.1.1.mk - for Spatialite 4.1.1**
 
 ---
-* [`Android_4.1.1.mk`] (https://raw.github.com/geopaparazzi/libjsqlite-spatialite-android/master/libjsqlite-spatialite-android/spatialite-android-library/jni/Android_4.1.1.mk)
-   * [[`jsqlite-20120209.mk`|jsqlite-20120209.mk]]
-      * [[`sqlite-3080100.mk`|sqlite-3080100.mk]]
-      * [['spatialite-4.1.1.mk '|spatialite-4.1.1.mk]]
-         * [[`iconv-1.13.1.mk`|iconv-1.13.1.mk]]
+* [`Android_4.1.1.mk`](https://raw.github.com/geopaparazzi/libjsqlite-spatialite-android/master/libjsqlite-spatialite-android/spatialite-android-library/jni/Android_4.1.1.mk)
+   * [`jsqlite-20120209.mk`](jsqlite-20120209.mk)
+      * [`sqlite-3080100.mk`](sqlite-3080100.mk)
+      * [`spatialite-4.1.1.mk`](spatialite-4.1.1.mk)
+         * [`iconv-1.13.1.mk`](iconv-1.13.1.mk)
             * For Spatialite with VirtualShapes,VirtualXL support
                * `iconv` is needed
-         * [[`proj4-4.8.0.mk`|proj4-4.8.0.mk]]
-         * [[`geos-3.4.2.mk`|geos-3.4.2.mk]]
+         * [`proj4-4.8.0.mk`](proj4-4.8.0.mk)
+         * [`geos-3.4.2.mk`](geos-3.4.2.mk)
 
 ---
 * to create this project:
