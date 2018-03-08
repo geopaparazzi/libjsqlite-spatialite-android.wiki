@@ -1,5 +1,5 @@
 
-[<-- 'List of Themes'] (Home#themes) 
+[<-- 'List of Themes'](Home#themes) 
 
 ---
 Known portions of the project that do not work:
