@@ -1,7 +1,7 @@
 ---
-[<-- 'List of Themes'] (Home#themes) 
+['<-- List of Themes'](Home#themes) 
 
-[<-- 'List of Projects'] (Home#projects) 
+['<-- List of Projects'](Home#projects) 
 
 ---
 **Spatialite 4.4.0**
@@ -31,13 +31,13 @@ simply have to reconfigure by specifying the following options:
 ```
 
 ---
-* [`spatialite-4.4.0.mk`] (https://raw.github.com/geopaparazzi/libjsqlite-spatialite-android/master/libjsqlite-spatialite-android/spatialite-android-library/jni/spatialite-4.4.0.mk)
+* [`spatialite-4.4.0.mk`](https://raw.github.com/geopaparazzi/libjsqlite-spatialite-android/master/libjsqlite-spatialite-android/spatialite-android-library/jni/spatialite-4.4.0.mk)
    * **dependent on**:
-      * [[`sqlite-3081002.mk`|sqlite-3081002.mk]]
-      * [[`iconv-1.13.1.mk` | iconv-1.13.1.mk]]
-      * [['proj4-4.9.3.mk '|proj4-4.9.3.mk]]
-      * [[`geos-3.6.1.mk`|geos-3.6.1.mk]]
-      * [[`librttopo-1.1.0.mk`|librttopo-1.1.0.mk]]
+      * [`sqlite-3081002.mk`](sqlite-3081002.mk)
+      * [`iconv-1.13.1.mk`](iconv-1.13.1.mk)
+      * ['proj4-4.9.3.mk '](proj4-4.9.3.mk)
+      * [`geos-3.6.1.mk`](geos-3.6.1.mk)
+      * [`librttopo-1.1.0.mk`](librttopo-1.1.0.mk)
 
 ***flags settings***
 
