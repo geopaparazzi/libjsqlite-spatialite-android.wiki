@@ -1,11 +1,11 @@
 ---
-['<-- List of Themes'](Home#themes) 
+[<-- 'List of Themes'](Home#themes) 
 
-['<-- List of Projects'](Home#projects) 
+[<-- 'List of Projects'](Home#projects) 
 
-['<-- List of Project Android_4.4.0'](Home#project_4.4.0) 
+[<-- 'List of Project Android_4.4.0'](Home#project_4.4.0) 
 
-['<-- List of Project Android_R4.4.0'](Home#project_R4.4.0) 
+[<-- 'List of Project Android_R4.4.0'](Home#project_R4.4.0) 
 
 ---
 **Android_R4.4.0.mk - for Spatialite 4.4.0, with Rasterlite2**
@@ -13,7 +13,7 @@
    * the rasterlite2 development code as of `2015-06-07`
 
 * in the `archive` directory there is a archive with the compile library’s:
-   * ['20170118.libjsqlite.R4.4.0.tar.bz2 - 17.1 MB with RasterLite2 support'](https://raw.github.com/geopaparazzi/libjsqlite-spatialite-android/master/archive/20170118.libjsqlite.R4.4.0.tar.bz2 )
+   * [`20170118.libjsqlite.R4.4.0.tar.bz2 - 17.1 MB with RasterLite2 support`](https://raw.github.com/geopaparazzi/libjsqlite-spatialite-android/master/archive/20170118.libjsqlite.R4.4.0.tar.bz2 )
 
 ```linux
 wget https://raw.github.com/geopaparazzi/libjsqlite-spatialite-android/master/archive/20170118.libjsqlite.R4.4.0.tar.bz2
