@@ -1,13 +1,13 @@
 ---
-[<-- 'List of Themes'] (Home#themes) 
+[<-- 'List of Themes'](Home#themes) 
 
-[<-- 'List of Projects'] (Home#projects) 
+[<-- 'List of Projects'](Home#projects) 
 
 ---
 **jssqlite 20120209**
 
 The **original** source code can be found in the `archive` directory
-* [[`javasqlite-20120209.tar.gz` - 550.5 kB |https://raw.github.com/geopaparazzi/libjsqlite-spatialite-android/master/archive/javasqlite-20120209.tar.gz ]]
+* [`javasqlite-20120209.tar.gz` - 550.5 k](https://raw.github.com/geopaparazzi/libjsqlite-spatialite-android/master/archive/javasqlite-20120209.tar.gz)
 
 * **Note**:
    * this code has been adapted, due to changes in `spatialite` starting with version
@@ -41,9 +41,9 @@ This function is now DEPRECATED because is not reentrant (not thread safe);
 ```
 ---
 * **used by**:
-   * [['Android_R4.2.0.mk - for Spatialite 4.2.0, with Rasterlite2'|Android_R4.2.0.mk]]
-      * same as [[`jsqlite-20120209.mk`|jsqlite-20120209.mk]] **plus** support for
-         * [['rasterlite2-4.2.0.mk - Rasterlite2 - with Spatialite 4.2.0-dev'|Rasterlite2---rasterlite2-4.2.0.mk]]
+   * [`Android_R4.2.0.mk - for Spatialite 4.2.0, with Rasterlite2`](Android_R4.2.0.mk)
+      * same as [`jsqlite-20120209.mk`](jsqlite-20120209.mk) **plus** support for
+         * [`rasterlite2-4.2.0.mk - Rasterlite2 - with Spatialite 4.2.0-dev`](Rasterlite2---rasterlite2-4.2.0.mk)
 
 ---
 * **code changes**:
