@@ -11,7 +11,7 @@ The source code used here is based of the **development** version extracted on
 
 ---
 * used in project make file [`Android_R4.4.0.mk`](Android_R4.4.0.mk)
-   * make file `rasterlite2-4.4.0.cutline.mk`
+   * make file [`rasterlite2-4.4.0.cutline.mk`](rasterlite2-4.4.0.cutline.mk)
       * reference in project make file [`jsqlite-R4.2.0.mk`](jsqlite-R4.2.0.mk)
 
 ---
