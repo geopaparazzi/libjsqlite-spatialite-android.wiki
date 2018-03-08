@@ -1,18 +1,18 @@
 ---
-[<-- 'List of Themes'] (Home#themes) 
+['<-- List of Themes'](Home#themes) 
 
-[<-- 'List of Projects'] (Home#projects) 
+['<-- List of Projects'](Home#projects) 
 
 ---
 **libxml2-2.9.2.mk - for Rasterlite2**
 
 The original source code archive can be found in the `archive` directory
-* [[`libxml2-2.9.2.tar.gz` - 898.5.4 kB |https://raw.github.com/geopaparazzi/libjsqlite-spatialite-android/master/archive/libxml2-2.9.2.tar.gz ]]
+* [`libxml2-2.9.2.tar.gz` - 898.5.4 kB](https://raw.github.com/geopaparazzi/libjsqlite-spatialite-android/master/archive/libxml2-2.9.2.tar.gz)
 
 ---
-* [`libxml2-2.9.2.mk`] (https://raw.github.com/geopaparazzi/libjsqlite-spatialite-android/master/libjsqlite-spatialite-android/spatialite-android-library/jni/libxml2-2.9.2.mk)
+* [`libxml2-2.9.2.mk`](https://raw.github.com/geopaparazzi/libjsqlite-spatialite-android/master/libjsqlite-spatialite-android/spatialite-android-library/jni/libxml2-2.9.2.mk)
    * **dependent on**
-      * [[`iconv-1.13.1.mk`|iconv-1.13.1.mk]] 
+      * [`iconv-1.13.1.mk`](iconv-1.13.1.mk) 
 
 
 ---
