@@ -1,5 +1,5 @@
 
-[<-- 'List of Themes'] (Home#themes) 
+[<-- 'List of Themes'](Home#themes) 
 
 ---
 Notes: when the use of `ndk-build clean` fails:
