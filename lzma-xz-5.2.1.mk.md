@@ -12,6 +12,8 @@ The original source code archive can be found in the `archive` directory
 ---
 * [`lzma-xz-5.2.1.mk`](https://raw.github.com/geopaparazzi/libjsqlite-spatialite-android/master/libjsqlite-spatialite-android/spatialite-android-library/jni/lzma-xz-5.2.1.mk)
    * **used by**:
+      * [`spatialite-4.5.0.mk`](spatialite-4.5.0.mk)
+
       * [`rasterlite2-4.3.0.mk - Rasterlite2 - with Spatialite 4.5.0`](Rasterlite2-rasterlite2-4.3.0.mk)
 
 Note:
