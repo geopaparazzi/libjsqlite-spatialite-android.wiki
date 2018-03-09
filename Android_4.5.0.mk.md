@@ -12,12 +12,15 @@
 * this is based [2018-03-09] on the development spatialite 5.0.0 code extracted from fossil
 
 * in the `archive` directory there is a archive with the compile library’s:
-   * [`20170118.libjsqlite.4.4.0.tar.bz2` - 11.4 MB ](https://raw.github.com/geopaparazzi/libjsqlite-spatialite-android/master/archive/20170118.libjsqlite.4.4.0.tar.bz2 )
+   * [`20180309.libjsqlite.4.5.0.tar.bz2` - 13.5 MB ](https://raw.github.com/geopaparazzi/libjsqlite-spatialite-android/master/archive/20180309.libjsqlite.4.5.0.tar.bz2)
+      * **armeabi-v7a**  32-bit  
+      * **arm64-v8a**    64-bit
+      * **x86_64**       64-bit
 
 This archive can be directly downloaded with:
 
 ```linux
-wget https://raw.github.com/geopaparazzi/libjsqlite-spatialite-android/master/archive/20170118.libjsqlite.4.4.0.tar.bz2
+wget https://raw.github.com/geopaparazzi/libjsqlite-spatialite-android/master/archive/20180309.libjsqlite.4.5.0.tar.bz2
 ```
 
 ---
