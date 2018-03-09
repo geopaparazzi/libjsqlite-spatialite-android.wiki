@@ -7,7 +7,7 @@
 **liblzma from xz-5.2.1 - for Rasterlite2**
 
 The original source code archive can be found in the `archive` directory
-* [`xz-5.2.1.tar.gz` - 1.5 MB`https://raw.github.com/geopaparazzi/libjsqlite-spatialite-android/master/archive/xz-5.2.1.tar.gz)
+* [`xz-5.2.1.tar.gz` - 1.5 MB`](https://raw.github.com/geopaparazzi/libjsqlite-spatialite-android/master/archive/xz-5.2.1.tar.gz)
 
 ---
 * [`lzma-xz-5.2.1.mk`](https://raw.github.com/geopaparazzi/libjsqlite-spatialite-android/master/libjsqlite-spatialite-android/spatialite-android-library/jni/lzma-xz-5.2.1.mk)
