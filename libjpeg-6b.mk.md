@@ -6,8 +6,8 @@
 ---
 **libjpeg 6b**
 
-The development source code from 2014-05-02 can be found in the `archive` directory
-* [`jpegsrc.v6b.tar.gz` - 991.5 kB](https://raw.github.com/geopaparazzi/libjsqlite-spatialite-android/master/archive/jpegsrc.v6b.tar.gz)
+The source code from 2015-06-13 can be found in the `archive` directory
+* [`jpegsrc.v6b.tar.gz` - 613.3 kB](https://raw.github.com/geopaparazzi/libjsqlite-spatialite-android/master/archive/jpegsrc.v6b.tar.gz)
 
 ---
 * [`libjpeg-6b.mk`](https://raw.github.com/geopaparazzi/libjsqlite-spatialite-android/master/libjsqlite-spatialite-android/spatialite-android-library/jni/libjpeg-6b.mk)
