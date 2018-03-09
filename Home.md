@@ -2,9 +2,9 @@ Welcome to the libjsqlite-spatialite-android wiki!
 
 Project to create the libjsqlite.so used in geopaparazzi
 * ['Configuration used presently [4.4.0] '](Configuration-used-presently)
-   * ['Spatialite only'|Configuration-used-presently#project_4.4.0) 
+   * ['Spatialite only'](Configuration-used-presently#project_4.4.0) 
    * ['Spatialite with Rasterlite2'](Configuration-used-presently#project_R4.4.0) 
-* `android-ndk-r9c` was used to compile this project properly
+* `android-ndk-r16b` was used to compile this project properly
    * `LOCAL_LDLIBS is always ignored for static libraries`
 * for proper SpatialIndex support, the rtree module must be activated in the sqlite.mk files
    * `-DSQLITE_ENABLE_RTREE=1` in the common_sqlite_flags
@@ -80,16 +80,24 @@ endif
 * `Projects`:
 
 ---
+<a name="project_4.5.0"/>
+(in preparation)
+
+* ['Android_4.5.0.mk - for Spatialite 4.5.0, without Rasterlite2'](Android_4.5.0.mk) 
+
+<a name="project_R4.4.0"/>
+
+   * ['Android_R4.5.0.mk - for Spatialite 4.5.0, with Rasterlite2'](Android_R4.5.0.mk)
+
+---
+Older Projects that should no longer be used:
+
+---
 <a name="project_4.4.0"/>
 
 * ['Android_4.4.0.mk - for Spatialite 4.4.0, without Rasterlite2'](Android_4.4.0.mk) 
 
 <a name="project_R4.4.0"/>
-
-   * ['Android_R4.4.0.mk - for Spatialite 4.4.0, with Rasterlite2'](Android_R4.4.0.mk)
-
----
-Older Projects that should no longer be used:
 
 ---
 <a name="project_4.3.0"/>
