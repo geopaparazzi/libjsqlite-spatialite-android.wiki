@@ -17,10 +17,10 @@ The original source code archive can be found in the `archive` directory
 
 ***code changes***
 
-* ***config.h***
-   * **libiconv-1.15**
-   * **libiconv-1.15/lib**
-   * **libiconv-1.15/libcharset**
+* ***config.h*** in:
+   * *libiconv-1.15*
+   * *libiconv-1.15/lib*
+   * *libiconv-1.15/libcharset*
 
 must be commented out:
 
