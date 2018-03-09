@@ -1,10 +1,10 @@
 ---
-[<-- 'List of Themes'] (Home#themes) 
+[<-- 'List of Themes'](Home#themes) 
 
-[<-- 'List of Projects'] (Home#projects) 
+[<-- 'List of Projects'](Home#projects) 
 
 ---
-**liblzma from xz-5.1.3 - for Rasterlite2**
+**liblzma from xz-5.2.1 - for Rasterlite2**
 
 The original source code archive can be found in the `archive` directory
 * [[`xz-5.2.1.tar.gz` - 1.5 MB |https://raw.github.com/geopaparazzi/libjsqlite-spatialite-android/master/archive/xz-5.2.1.tar.gz ]]
@@ -12,9 +12,15 @@ The original source code archive can be found in the `archive` directory
 ---
 * [`lzma-xz-5.2.1.mk`](https://raw.github.com/geopaparazzi/libjsqlite-spatialite-android/master/libjsqlite-spatialite-android/spatialite-android-library/jni/lzma-xz-5.2.1.mk)
    * **used by**:
-      * [['rasterlite2-4.3.0.mk - Rasterlite2 - with Spatialite 4.3.0-rc1'|Rasterlite2-rasterlite2-4.3.0.mk]]
+      * [`rasterlite2-4.3.0.mk - Rasterlite2 - with Spatialite 4.5.0`](Rasterlite2-rasterlite2-4.3.0.mk)
 
+Note:
+* Version 5.2.3 cannot be compiled
 
+```c
+ndk-r16b/toolchains/llvm/prebuilt/linux-x86_64/lib64/clang/5.0.300080/include/mmintrin.h:539:12: error:
+invalid conversion between vector type '__m64' (vector of 1 'long long' value) and integer type 'int' of different size
+```
 
 ---
 **2015-06-25**:  compiled and linked properly
