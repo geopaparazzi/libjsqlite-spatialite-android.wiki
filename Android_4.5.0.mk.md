@@ -21,10 +21,10 @@ wget https://raw.github.com/geopaparazzi/libjsqlite-spatialite-android/master/ar
 ```
 
 ---
-* [`Android_4.4.0.mk`](https://raw.github.com/geopaparazzi/libjsqlite-spatialite-android/master/libjsqlite-spatialite-android/spatialite-android-library/jni/Android_4.4.0.mk)
+* [`Android_4.5.0.mk`](https://raw.github.com/geopaparazzi/libjsqlite-spatialite-android/master/libjsqlite-spatialite-android/spatialite-android-library/jni/Android_4.5.0.mk)
    * [`jsqlite-20120209.mk`](jsqlite-20120209.mk)
       * [`sqlite-3220000.mk`](sqlite-3220000.mk)
-      * [`spatialite-4.4.0.mk`](spatialite-4.4.0.mk)
+      * [`spatialite-4.5.0.mk`](spatialite-4.5.0.mk)
          * [`iconv-1.15.mk`](iconv-1.15.mk)
             * For Spatialite with VirtualShapes,VirtualXL support
                * `iconv` is needed
