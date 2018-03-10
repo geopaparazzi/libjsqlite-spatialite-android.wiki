@@ -48,7 +48,7 @@ wget https://raw.github.com/geopaparazzi/libjsqlite-spatialite-android/master/ar
          * [`librttopo-1.1.0.mk`](librttopo-1.1.0.mk)
          * [`libxml2-2.9.8.mk`]( libxml2-2.9.8.mk)
             * [`iconv-1.15.mk`](iconv-1.15.mk)
-         * [`pixman-0.32.4.mk`](pixman-0.32.4.mk)
+         * [`pixman-0.34.0.mk`](pixman-0.34.0.mk)
          * [`fontconfig-2.11.1.mk`](fontconfig-2.11.1.mk)
             * [`expat-2.1.0.mk`](expat-2.1.0.mk)
          * [`libtiff-4.0.9.mk`](libtiff-4.0.9.mk)
