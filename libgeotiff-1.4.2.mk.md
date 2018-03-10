@@ -6,7 +6,7 @@
 ---
 **libgeotiff 1.4.2**
 
-The source code from 2017-02-05 can be found in the `archive` directory
+The original source code from 2017-02-05 can be found in the `archive` directory
 * [`libgeotiff-1.4.2.tar.gz` - 1.8 MB](https://raw.github.com/geopaparazzi/libjsqlite-spatialite-android/master/archive/libgeotiff-1.4.2.tar.gz)
 
 ---
