@@ -27,6 +27,10 @@ wget https://raw.github.com/geopaparazzi/libjsqlite-spatialite-android/master/ar
       * `ndk-build`
 
 ---
+
+The projects are listed in the order of compilation
+* indentation implies dependency
+
 * [`Android_R4.4.0.mk`](https://raw.github.com/geopaparazzi/libjsqlite-spatialite-android/master/libjsqlite-spatialite-android/spatialite-android-library/jni/Android_R4.4.0.mk)
    * [`jsqlite-R20120209.mk`](jsqlite-R20120209.mk)
       * [`sqlite-3220000.mk`](sqlite-3220000.mk)
@@ -62,8 +66,6 @@ wget https://raw.github.com/geopaparazzi/libjsqlite-spatialite-android/master/ar
          * [`libjpeg-6b.mk`](libjpeg-6b.mk)
          * [`libpng-1.6.34.mk`](libpng-1.6.34.mk)
 
-The projects are listed in the order of compilation
-   * indentation implies dependency
 
 * first results:
    * normal spatialite functionality
