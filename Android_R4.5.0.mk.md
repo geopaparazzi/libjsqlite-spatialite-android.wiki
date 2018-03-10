@@ -28,7 +28,7 @@ wget https://raw.github.com/geopaparazzi/libjsqlite-spatialite-android/master/ar
 
 ---
 * [`Android_R4.4.0.mk`](https://raw.github.com/geopaparazzi/libjsqlite-spatialite-android/master/libjsqlite-spatialite-android/spatialite-android-library/jni/Android_R4.4.0.mk)
-   * [`jsqlite-R4.2.0.mk`](jsqlite-R4.2.0.mk)
+   * [`jsqlite-R20120209.mk`](jsqlite-R20120209.mk)
       * [`sqlite-3220000.mk`](sqlite-3220000.mk)
       * [`rasterlite2-4.4.0.cutline.mk - Rasterlite2 - with Spatialite 4.4.0-dev`](Rasterlite2-rasterlite2-4.4.0.cutline.mk)
          * [`charls-1.0.mk`](charls-1.0.mk)
