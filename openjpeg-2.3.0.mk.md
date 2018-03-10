@@ -12,8 +12,8 @@ The original source code archive can be found in the `archive` directory
 
 ---
 * [`openjpeg-2.3.0.mk`](https://raw.github.com/geopaparazzi/libjsqlite-spatialite-android/master/libjsqlite-spatialite-android/spatialite-android-library/jni/openjpeg-2.3.0.mk)
-   * **used by**:
-      * [`rasterlite2-4.5.0.mk - Rasterlite2 - with Spatialite 4.5.0-dev`](Rasterlite2---rasterlite2-4.5.0.mk)
+   * **not used**:
+      * could not get compiled
 
 ---
 2018-03-10: Mark Johnson, Berlin Germany
