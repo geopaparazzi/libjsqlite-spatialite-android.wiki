@@ -36,6 +36,8 @@ wget https://raw.github.com/geopaparazzi/libjsqlite-spatialite-android/master/ar
             * For Spatialite with VirtualShapes,VirtualXL support
                * `iconv` is needed
 
+The projects are listed in the order of compilation.
+
 ---
 * to create this project:
    * replace `Android.mk` with `Android_4.4.0.mk` 
