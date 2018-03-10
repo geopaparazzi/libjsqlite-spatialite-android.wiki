@@ -61,7 +61,7 @@ wget https://raw.github.com/geopaparazzi/libjsqlite-spatialite-android/master/ar
          * [`expat-2.1.0.mk`](expat-2.1.0.mk)  
          * [`lzma-xz-5.2.1.mk`](lzma-xz-5.2.1.mk) 
          * [`libjpeg-6b.mk`](libjpeg-6b.mk)
-         * [`libpng-1.6.10.mk`](libpng-1.6.10.mk)
+         * [`libpng-1.6.34.mk`](libpng-1.6.34.mk)
 
 The projects are listed in the order of compilation
    * indentation implies dependency
