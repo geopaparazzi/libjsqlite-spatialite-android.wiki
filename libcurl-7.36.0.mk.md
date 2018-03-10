@@ -48,11 +48,14 @@ The original source code archive can be found in the `archive` directory
 
 ```c
 /* The size of `long', as computed by sizeof. */
-#if defined(__amd64__) || defined(_x86_64__)
+#if __SIZEOF_POINTER__ == 8
 #define CURL_SIZEOF_LONG 8
 #else
 #define CURL_SIZEOF_LONG 4
 #endif
+
+32 bit: __SIZEOF_POINTER__=4
+64 bit: __SIZEOF_POINTER__=8
 ````
 
 ---
