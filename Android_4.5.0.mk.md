@@ -28,14 +28,13 @@ wget https://raw.github.com/geopaparazzi/libjsqlite-spatialite-android/master/ar
    * [`jsqlite-20120209.mk`](jsqlite-20120209.mk)
       * [`sqlite-3220000.mk`](sqlite-3220000.mk)
       * [`spatialite-4.5.0.mk`](spatialite-4.5.0.mk)
-         * [`iconv-1.15.mk`](iconv-1.15.mk)
-            * For Spatialite with VirtualShapes,VirtualXL support
-               * `iconv` is needed
          * [`proj4-4.9.3.mk`](proj4-4.9.3.mk)
          * [`geos-3.6.2.mk`](geos-3.6.2.mk)
          * [`librttopo-1.1.0.mk`](librttopo-1.1.0.mk)
          * [`lzma-xz-5.2.1.mk`](lzma-xz-5.2.1.mk)
-
+         * [`iconv-1.15.mk`](iconv-1.15.mk)
+            * For Spatialite with VirtualShapes,VirtualXL support
+               * `iconv` is needed
 
 ---
 * to create this project:
