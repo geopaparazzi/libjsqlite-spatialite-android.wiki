@@ -56,7 +56,7 @@ wget https://raw.github.com/geopaparazzi/libjsqlite-spatialite-android/master/ar
          * [`iconv-1.15.mk`](iconv-1.15.mk)
             * For Spatialite with VirtualShapes,VirtualXL support
                * `iconv` is needed
-         * [`freetype-2.6.mk`](freetype-2.6.mk) 
+         * [`freetype-2.9.mk`](freetype-2.9.mk) 
          * [`expat-2.2.5.mk`](expat-2.2.5.mk)  
          * [`lzma-xz-5.2.1.mk`](lzma-xz-5.2.1.mk) 
          * [`libjpeg-6b.mk`](libjpeg-6b.mk)
