@@ -37,7 +37,7 @@ wget https://raw.github.com/geopaparazzi/libjsqlite-spatialite-android/master/ar
          * [`spatialite-4.5.0.mk`](spatialite-4.5.0.mk)
          * [`cairo-1.14.12.mk`](cairo-1.14.12.mk)
          * [`libcurl-7.36.0.mk`](libcurl-7.36.0.mk)
-         * [`libgeotiff-1.4.0.mk`](libgeotiff-1.4.0.mk)
+         * [`libgeotiff-1.4.2.mk`](libgeotiff-1.4.2.mk)
             * which is depends on
                * [`proj4-4.9.3.mk`](proj4-4.9.3.mk)
                * [`libtiff-4.0.4.mk`](libtiff-4.0.4.mk)
