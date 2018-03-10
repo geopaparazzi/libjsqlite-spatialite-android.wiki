@@ -59,7 +59,7 @@ wget https://raw.github.com/geopaparazzi/libjsqlite-spatialite-android/master/ar
             * [`libxml2-2.9.8.mk`](libxml2-2.9.8.mk)
                * [`iconv-1.15.mk`](iconv-1.16.mk)
             * [`libcurl-7.43.0.mk`](libcurl-7.43.0.mk)
-            * [`lzma-xz-5.1.3a.mk`](lzma-xz-5.1.3a.mk)
+            * [`lzma-xz-5.2.1.mk`](lzma-xz-5.2.1.mk)
 
 * first results:
    * normal spatialite functionality
