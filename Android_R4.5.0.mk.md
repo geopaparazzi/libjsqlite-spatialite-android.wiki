@@ -30,36 +30,41 @@ wget https://raw.github.com/geopaparazzi/libjsqlite-spatialite-android/master/ar
 * [`Android_R4.4.0.mk`](https://raw.github.com/geopaparazzi/libjsqlite-spatialite-android/master/libjsqlite-spatialite-android/spatialite-android-library/jni/Android_R4.4.0.mk)
    * [`jsqlite-R4.2.0.mk`](jsqlite-R4.2.0.mk)
       * [`sqlite-3220000.mk`](sqlite-3220000.mk)
-      * [`spatialite-4.5.0.mk`](spatialite-4.5.0.mk)
-      * [`iconv-1.15.mk`](iconv-1.15.mk)
-         * For Spatialite with VirtualShapes,VirtualXL support
-            * `iconv` is needed
-            * [`proj4-4.9.3.mk`](proj4-4.9.3.mk)
-            * [`geos-3.6.2.mk`](geos-3.6.2.mk)
-            * [`librttopo-1.1.0.mk`](librttopo-1.1.0.mk)
-            * [`libxml2-2.9.8.mk`]( libxml2-2.9.8.mk)
-               * [`iconv-1.15.mk`](iconv-1.15.mk)
-         * [`rasterlite2-4.4.0.cutline.mk - Rasterlite2 - with Spatialite 4.4.0-dev`](Rasterlite2-rasterlite2-4.4.0.cutline.mk)
-            * [`sqlite-3220000.mk`](sqlite-3220000.mk)
-            * [`libgeotiff-1.4.0.mk`](libgeotiff-1.4.0.mk)
-               * which is depends on
-                  * [`proj4-4.9.3.mk`](proj4-4.9.3.mk)
-                  * [`libtiff-4.0.4.mk`](libtiff-4.0.4.mk)
-                  * [`libjpeg-6b.mk`](libjpeg-6b.mk)
-            * [`giflib-5.1.1.mk`](giflib-5.1.1.mk)
-            * [`cairo-1.14.2.mk`](cairo-1.14.2.mk)
-               * ***code changes needed***
-               * [`pixman-0.32.4.mk`](pixman-0.32.4.mk)
-               * [`freetype-2.6.mk`](freetype-2.6.mk)
-               * [`fontconfig-2.11.1.mk`](fontconfig-2.11.1.mk)
-                  * [`expat-2.1.0.mk`](expat-2.1.0.mk)                  
-            * [`libpng-1.6.10.mk`](libpng-1.6.10.mk)
-            * [`libwebp-0.4.0.mk`](libwebp-0.4.0.mk)
-               * ***code changes needed***
-            * [`libxml2-2.9.8.mk`](libxml2-2.9.8.mk)
-               * [`iconv-1.15.mk`](iconv-1.16.mk)
-            * [`libcurl-7.43.0.mk`](libcurl-7.43.0.mk)
-            * [`lzma-xz-5.2.1.mk`](lzma-xz-5.2.1.mk)
+      * [`rasterlite2-4.4.0.cutline.mk - Rasterlite2 - with Spatialite 4.4.0-dev`](Rasterlite2-rasterlite2-4.4.0.cutline.mk)
+         * [`charls-1.0.mk`](charls-1.0.mk)
+         * [`openjpeg-2.0.0.mk`](openjpeg-2.0.0.mk)
+         * [`libwebp-0.4.0.mk`](libwebp-0.4.0.mk)
+         * [`spatialite-4.5.0.mk`](spatialite-4.5.0.mk)
+         * [`cairo-1.14.2.mk`](cairo-1.14.2.mk)
+            * ***code changes needed***
+         * [`libcurl-7.43.0.mk`](libcurl-7.43.0.mk)
+         * [`libgeotiff-1.4.0.mk`](libgeotiff-1.4.0.mk)
+            * which is depends on
+               * [`proj4-4.9.3.mk`](proj4-4.9.3.mk)
+               * [`libtiff-4.0.4.mk`](libtiff-4.0.4.mk)
+               * [`libjpeg-6b.mk`](libjpeg-6b.mk)
+         * [`giflib-5.1.1.mk`](giflib-5.1.1.mk)
+         * [`geos-3.6.2.mk`](geos-3.6.2.mk)
+         * [`json-c-0.13.1.mk`](json-c-0.13.1.mk)
+         * [`librttopo-1.1.0.mk`](librttopo-1.1.0.mk)
+         * [`libxml2-2.9.8.mk`]( libxml2-2.9.8.mk)
+            * [`iconv-1.15.mk`](iconv-1.15.mk)
+         * [`pixman-0.32.4.mk`](pixman-0.32.4.mk)
+         * [`fontconfig-2.11.1.mk`](fontconfig-2.11.1.mk)
+            * [`expat-2.1.0.mk`](expat-2.1.0.mk)
+         * [`libtiff-4.0.4.mk`](libtiff-4.0.4.mk)
+         * [`proj4-4.9.3.mk`](proj4-4.9.3.mk)
+         * [`iconv-1.15.mk`](iconv-1.15.mk)
+            * For Spatialite with VirtualShapes,VirtualXL support
+               * `iconv` is needed
+         * [`freetype-2.6.mk`](freetype-2.6.mk) 
+         * [`expat-2.1.0.mk`](expat-2.1.0.mk)  
+         * [`lzma-xz-5.2.1.mk`](lzma-xz-5.2.1.mk) 
+         * [`libjpeg-6b.mk`](libjpeg-6b.mk)
+         * [`libpng-1.6.10.mk`](libpng-1.6.10.mk)
+
+The projects are listed in the order of compilation
+   * indentation implies dependency
 
 * first results:
    * normal spatialite functionality
