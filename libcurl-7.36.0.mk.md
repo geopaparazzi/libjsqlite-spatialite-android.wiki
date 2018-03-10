@@ -24,6 +24,7 @@ The original source code archive can be found in the `archive` directory
 ```
 * **cause**
 <a name="error_cause"/>
+
    * during `./ configure` on 64-bit machine
       * `CURL_SIZEOF_CURL_OFF_T`
       * `CURL_SIZEOF_CURL_OFF_T`
@@ -42,8 +43,19 @@ The original source code archive can be found in the `archive` directory
    * `curl-7.36.0/src/tool_xattr.c:25:66: fatal error: sys/xattr.h: No such file or directory`
       * `<linux/xattr.h>` instead of `<sys/xattr.h>`
 `
+---
+* **code changes** 2018-03-10
+
+```c
+/* The size of `long', as computed by sizeof. */
+#if defined(__amd64__) || defined(_x86_64__)
+#define CURL_SIZEOF_LONG 8
+#else
+#define CURL_SIZEOF_LONG 4
+#endif
+````
 
 ---
-2014-05-05: Mark Johnson, Berlin Germany
+2018-03-10: Mark Johnson, Berlin Germany
 
 ---
