@@ -42,7 +42,7 @@ wget https://raw.github.com/geopaparazzi/libjsqlite-spatialite-android/master/ar
                * [`proj4-4.9.3.mk`](proj4-4.9.3.mk)
                * [`libtiff-4.0.9.mk`](libtiff-4.0.9.mk)
                * [`libjpeg-6b.mk`](libjpeg-6b.mk)
-         * [`giflib-5.1.1.mk`](giflib-5.1.1.mk)
+         * [`giflib-5.1.4.mk`](giflib-5.1.4.mk)
          * [`geos-3.6.2.mk`](geos-3.6.2.mk)
          * [`json-c-0.13.1.mk`](json-c-0.13.1.mk)
          * [`librttopo-1.1.0.mk`](librttopo-1.1.0.mk)
