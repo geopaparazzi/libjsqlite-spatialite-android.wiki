@@ -53,7 +53,7 @@ From inside this directory you can call the script with `--help`
 ```c
 ./make_standalone_toolchain.py --help
 
-  --arch {**arm**,**arm64**,mips,mips64,x86,**x86_64**}
+  --arch {arm,arm64,mips,mips64,x86,x86_64}
   --api API             Target the given API version (example: "--api 24").
   --stl {gnustl,**libc++**,stlport}
   --install-dir INSTALL_DIR
@@ -62,6 +62,15 @@ From inside this directory you can call the script with `--help`
 
 ```
 
+I will be creating for:
+* **arm**,**arm64****x86_64**
+* --api 21
+
+to be stored in 
+* **long/path/to/adt-bundle-linux/ndk/toolchains/**
+   * arm32.21
+   * arm64.21
+   * x8664.21
 
 ---
 2018-03-11: Mark Johnson, Berlin Germany
