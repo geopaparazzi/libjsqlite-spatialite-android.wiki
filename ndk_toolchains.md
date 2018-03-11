@@ -93,6 +93,7 @@ Look inside the **arm64.21/bin** directory:
       * **aarch64-linux-android-g++**
          * **aarch64-linux-android** is the **target triplet** 
             * used for the **--host** parameter of ./configure
+   * **aarch64-linux-android** will exist as a directory 
 
 
 **call.arm64.sh**
