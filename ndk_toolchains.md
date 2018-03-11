@@ -95,6 +95,33 @@ Look inside the **arm64.21/bin** directory:
             * used for the **--host** parameter of ./configure
 
 
+**call.arm64.sh**
+```bash
+#/bin/bash
+#--------------------------------------
+ANDROID_TOOLCHAIN_BIN=/home/mj10777/000_links/gnu_source/adt-bundle-linux/ndk/toolchains/arm64.21/bin
+# Add the standalone toolchain to the search path.
+export PATH=$PATH:${ANDROID_TOOLCHAIN_BIN}
+#--------------------------------------
+build_host=x86_64-pc-linux-gnu
+#--------------------------------------
+# Tell configure what tools to use.
+target_host=aarch64-linux-android
+#--------------------------------------
+export AR=${target_host}-ar
+export AS=${target_host}-clang
+export CC=${target_host}-clang
+export CXX=${target_host}-clang++
+export LD=${target_host}-ld
+export STRIP=${target_host}-strip
+#--------------------------------------
+# Tell configure what flags Android requires.
+export CFLAGS="-fPIE -fPIC"
+export LDFLAGS="-pie"
+#--------------------------------------
+./configure  --host=${target_host}  --build=${build_host}
+#--------------------------------------
+```
 
 ---
 
