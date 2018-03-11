@@ -31,7 +31,7 @@ wget https://dl.google.com/android/repository/android-ndk-r16b-linux-x86_64.zip
 At the time of writing it is version **r16b**
 
 I have placed this in
-***long/path/to/adt-bundle-linux/archive***
+**long/path/to/adt-bundle-linux/archive**
 
 and unziped the archive to 
 **long/path/to/adt-bundle-linux/ndk**
@@ -39,12 +39,27 @@ and unziped the archive to
 so that you now have a directory called:
    * **long/path/to/adt-bundle-linux/ndk/android-ndk-r16b**
 
+Inside the **ndk** directory, I created a **toolchains** directory
+   * **long/path/to/adt-bundle-linux/ndk/toolchains**
+
+This is where the needed toolchains will be stored.
+
+Inside the **android-ndk-r16b/build/tools** directory
+* there you will find a python script: **make_standalone_toolchain.py**
+   * Note: the same of the original page uses a faulty syntax
+      * all parameters are **without* the `=` between the parameter and value
+
+From inside this directory you can call the script with `--help` 
 ```c
- freetype_flags := \
- -DDARWIN_NO_CARBON \
- -DFT2_BUILD_LIBRARY \
- -fPIC \
- -DPIC
+./make_standalone_toolchain.py --help
+
+  --arch {**arm**,**arm64**,mips,mips64,x86,**x86_64**}
+  --api API             Target the given API version (example: "--api 24").
+  --stl {gnustl,**libc++**,stlport}
+  --install-dir INSTALL_DIR
+                        Install toolchain to the given directory instead of
+                        packaging.
+
 ```
 
 
