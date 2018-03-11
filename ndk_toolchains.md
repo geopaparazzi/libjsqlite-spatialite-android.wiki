@@ -68,9 +68,9 @@ I will be creating for:
 
 to be stored in 
 * **long/path/to/adt-bundle-linux/ndk/toolchains/**
-   * arm32.21
-   * arm64.21
-   * x8664.21
+   * **arm32.21**
+   * **arm64.21**
+   * **x8664.21**
 
 Call from ndk/android-ndk-r16b/build/tools
 ```c
@@ -80,6 +80,18 @@ Call from ndk/android-ndk-r16b/build/tools
 
 ./make_standalone_toolchain.py --arch x86_64 --api 21 --stl libc++ --install-dir /home/mj10777/000_links/gnu_source/adt-bundle-linux/ndk/toolchains/x8664.21
 ```
+
+After a few minutes, you will find that the 2 directories have been created and filled.
+
+Now come the important part: which **target triplets** must be used.
+
+Sample **arm64**, which was created in directory **arm64.21**
+
+Look inside the **arm64.21/bin** directory:
+
+
+
+---
 
 ---
 2018-03-11: Mark Johnson, Berlin Germany
