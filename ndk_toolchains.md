@@ -20,14 +20,24 @@ The original documentation for this theme can be found here:
 ---
 
 ***NDK***
+
 First you must download the latest ndk from here:
 
-         * [`NDK Downloads`](https://developer.android.com/ndk/downloads/index.html)
+   * [`NDK Downloads`](https://developer.android.com/ndk/downloads/index.html)
+
 ```c
 wget https://dl.google.com/android/repository/android-ndk-r16b-linux-x86_64.zip
 ```
-At the time of writing it is version ***r16b***
+At the time of writing it is version **r16b**
 
+I have placed this in
+***long/path/to/adt-bundle-linux/archive***
+
+and unziped the archive to 
+**long/path/to/adt-bundle-linux/ndk**
+
+so that you now have a directory called:
+   * **long/path/to/adt-bundle-linux/ndk/android-ndk-r16b**
 
 ```c
  freetype_flags := \
