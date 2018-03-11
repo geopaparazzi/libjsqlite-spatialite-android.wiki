@@ -16,6 +16,10 @@ The original source code archive can be found in the `archive` directory
       * [`cairo-1.14.12.mk for Rasterlite2 - with Spatialite 4.5.0-dev`](cairo-1.14.12.mk)
 
 ---
+`fontconfig-2.12.93`
+* cannot be used due to the usage of ** <uuid/uuid.h>**
+
+---
 
 ***flags settings***
 ```mk
