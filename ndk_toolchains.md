@@ -63,7 +63,7 @@ From inside this directory you can call the script with `--help`
 ```
 
 I will be creating for:
-* **arm**,**arm64****x86_64**
+* **arm**,**arm64**,**x86_64**
 * --api 21
 
 to be stored in 
@@ -71,6 +71,15 @@ to be stored in
    * arm32.21
    * arm64.21
    * x8664.21
+
+Call from ndk/android-ndk-r16b/build/tools
+```c
+./make_standalone_toolchain.py --arch arm --api 21 --stl libc++ --install-dir /home/mj10777/000_links/gnu_source/adt-bundle-linux/ndk/toolchains/arm32.21
+
+./make_standalone_toolchain.py --arch arm64 --api 21 --stl libc++ --install-dir /home/mj10777/000_links/gnu_source/adt-bundle-linux/ndk/toolchains/arm64.21
+
+./make_standalone_toolchain.py --arch x86_64 --api 21 --stl libc++ --install-dir /home/mj10777/000_links/gnu_source/adt-bundle-linux/ndk/toolchains/x8664.21
+```
 
 ---
 2018-03-11: Mark Johnson, Berlin Germany
