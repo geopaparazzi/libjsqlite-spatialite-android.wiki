@@ -99,7 +99,9 @@ Look inside the **arm64.21/bin** directory:
 ```bash
 #/bin/bash
 #--------------------------------------
-ANDROID_TOOLCHAIN_BIN=/home/mj10777/000_links/gnu_source/adt-bundle-linux/ndk/toolchains/arm64.21/bin
+ANDROID_NDK="/home/mj10777/000_links/gnu_source/adt-bundle-linux/ndk";
+ANDROID_TOOLCHAIN="${ANDROID_NDK}/toolchains/arm64.21";
+ANDROID_TOOLCHAIN_BIN="${ANDROID_TOOLCHAIN}/bin";
 # Add the standalone toolchain to the search path.
 export PATH=$PATH:${ANDROID_TOOLCHAIN_BIN}
 #--------------------------------------
