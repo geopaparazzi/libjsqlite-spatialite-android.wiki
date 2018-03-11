@@ -4,19 +4,31 @@
 [<-- 'List of Projects'](Home#projects) 
 
 ---
-**Creating toolchains from ndk**
+**Creating toolchains from the installed ndk**
 
-The original source code archive can be found in the `archive` directory
+The original documentation for this theme can be found here:
 * [`Building Open Source Projects Using Standalone Toolchains`](https://developer.android.com/ndk/guides/standalone_toolchain.html#building_open_source_projects_using_standalone_toolchains)
 
 ---
-* [`freetype-2.6.mk`](https://raw.github.com/geopaparazzi/libjsqlite-spatialite-android/master/libjsqlite-spatialite-android/spatialite-android-library/jni/freetype-2.6.mk)
-   * **used by**:
-      * [`cairo-1.14.2.mk for Rasterlite2 - with Spatialite 4.2.0-dev`](cairo-1.14.2.mk)
+* Goal is to call **./configure** for a specific project, using a specific target 
+   * **armeabi-v7a**  32-bit  
+   * **arm64-v8a**    64-bit
+   * **x86_64**       64-bit
+      * such as this project that contains **arm** specific source code not used in X86
+         * [`pixman-0.34.0.mk`](pixman-0.34.0.mk)
 
 ---
 
-***flags settings***
+***NDK***
+First you must download the latest ndk from here:
+
+         * [`NDK Downloads`](https://developer.android.com/ndk/downloads/index.html)
+```c
+wget https://dl.google.com/android/repository/android-ndk-r16b-linux-x86_64.zip
+```
+At the time of writing it is version ***r16b***
+
+
 ```c
  freetype_flags := \
  -DDARWIN_NO_CARBON \
