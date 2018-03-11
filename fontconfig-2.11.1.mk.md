@@ -17,7 +17,7 @@ The original source code archive can be found in the `archive` directory
 
 ---
 `fontconfig-2.12.93`
-* cannot be used due to the usage of ** <uuid/uuid.h>**
+* cannot be used due to the usage of **<uuid/uuid.h>**
 
 ---
 
