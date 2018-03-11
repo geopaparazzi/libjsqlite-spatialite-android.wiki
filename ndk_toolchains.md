@@ -95,6 +95,7 @@ Look inside the **arm64.21/bin** directory:
             * used for the **--host** parameter of ./configure
    * **aarch64-linux-android** will exist as a directory 
 
+---
 
 **call.arm64.sh**
 ```bash
