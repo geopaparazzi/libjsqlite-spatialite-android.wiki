@@ -88,6 +88,11 @@ Now come the important part: which **target triplets** must be used.
 Sample **arm64**, which was created in directory **arm64.21**
 
 Look inside the **arm64.21/bin** directory:
+* look for any file that **ends** with
+   * **-ar**, **-c++**,, **-cpp**, **-gcc**, **-g++**
+      * **aarch64-linux-android-g++**
+         * **aarch64-linux-android** is the **target triplet** 
+            * used for the **--host** parameter of ./configure
 
 
 
