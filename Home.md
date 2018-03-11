@@ -68,6 +68,7 @@ endif
 * `Themes`:
 
    * [Directory structure](Directory-structure)
+   * [Creating Toolchains from NDK](ndk_toolchains)
    * ['Configuration used presently [2015-06-07 - spatialite 4.3.0]'](Configuration-used-presently)
    * ['./configure` commands'](configure--commands)
    * ['Compiling and expected results'](Compiling-and-expected-results)
