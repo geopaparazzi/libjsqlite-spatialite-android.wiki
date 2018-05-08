@@ -1,15 +1,15 @@
 Welcome to the libjsqlite-spatialite-android wiki!
 
 Project to create the libjsqlite.so used in geopaparazzi
-* ['Configuration used presently [4.4.0] '](Configuration-used-presently)
-   * ['Spatialite only'](Configuration-used-presently#project_4.4.0) 
+* ['Configuration used presently [5.0.0] '](Configuration-used-presently)
+   * ['Spatialite only'](Configuration-used-presently#project_5.0.0) 
    * ['Spatialite with Rasterlite2'](Configuration-used-presently#project_R4.4.0) 
 * `android-ndk-r16b` was used to compile this project properly
    * `LOCAL_LDLIBS is always ignored for static libraries`
 * for proper SpatialIndex support, the rtree module must be activated in the sqlite.mk files
    * `-DSQLITE_ENABLE_RTREE=1` in the common_sqlite_flags
 * in the `archive` directory there is a archive with the compiled library’s of the latest version:
-   * [`20170118.libjsqlite.4.4.0.tar.bz2` - 11.4 MB](https://raw.github.com/geopaparazzi/libjsqlite-spatialite-android/master/archive/20170118.libjsqlite.4.4.0.tar.bz2 )
+   * [`20180508.libjsqlite.5.0.0.tar.bz2` - 11.4 MB](https://raw.github.com/geopaparazzi/libjsqlite-spatialite-android/master/archive/20180508.libjsqlite.5.0.0.tar.bz2 )
    * [`20170118.libjsqlite.R4.4.0.tar.bz2` - 17.1 MB with RasterLite2 support](https://raw.github.com/geopaparazzi/libjsqlite-spatialite-android/master/archive/20170118.libjsqlite.R4.4.0.tar.bz2)
 
 ```system
@@ -81,12 +81,12 @@ endif
 * `Projects`:
 
 ---
-<a name="project_4.5.0"/>
-(in preparation)
+<a name="project_5.0.0"/>
 
-* ['Android_4.5.0.mk - for Spatialite 4.5.0, without Rasterlite2'](Android_4.5.0.mk) 
+* ['Android_5.0.0.mk - for Spatialite 5.0.0, without Rasterlite2'](Android_5.0.0.mk) 
 
 <a name="project_R4.4.0"/>
+(in preparation)
 
    * ['Android_R4.5.0.mk - for Spatialite 4.5.0, with Rasterlite2'](Android_R4.5.0.mk)
 
@@ -138,6 +138,6 @@ Older Projects that should no longer be used:
    * should be considered, for the moment at least, **unusable**
 
 ---
-2017-01-20: Mark Johnson, Berlin Germany
+2018-05-08: Mark Johnson, Berlin Germany
 
 ---
