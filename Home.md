@@ -2,20 +2,20 @@ Welcome to the libjsqlite-spatialite-android wiki!
 
 Project to create the libjsqlite.so used in geopaparazzi
 * ['Configuration used presently [5.0.0] '](Android_5.0.0.mk)
-   * ['Spatialite only'](Configuration-used-presently#project_5.0.0) 
-   * ['Spatialite with Rasterlite2'](Configuration-used-presently#project_R4.4.0) 
+   * ['Spatialite only'](Android_5.0.0.mk) 
+   * ['Spatialite with Rasterlite2'](Android_R5.0.0.mk) 
 * `android-ndk-r16b` was used to compile this project properly
    * `LOCAL_LDLIBS is always ignored for static libraries`
 * for proper SpatialIndex support, the rtree module must be activated in the sqlite.mk files
    * `-DSQLITE_ENABLE_RTREE=1` in the common_sqlite_flags
 * in the `archive` directory there is a archive with the compiled library’s of the latest version:
    * [`20180508.libjsqlite.5.0.0.tar.bz2` - 13.9 MB](https://raw.github.com/geopaparazzi/libjsqlite-spatialite-android/master/archive/20180508.libjsqlite.5.0.0.tar.bz2 )
-   * [`20170118.libjsqlite.R4.4.0.tar.bz2` - 17.1 MB with RasterLite2 support](https://raw.github.com/geopaparazzi/libjsqlite-spatialite-android/master/archive/20170118.libjsqlite.R4.4.0.tar.bz2)
+   * [`20180508.libjsqlite.R5.0.0.tar.bz2` - 20.5 MB with RasterLite2 support](https://raw.github.com/geopaparazzi/libjsqlite-spatialite-android/master/archive/20180508.libjsqlite.R5.0.0.tar.bz2)
 
 ```system
-wget https://raw.github.com/geopaparazzi/libjsqlite-spatialite-android/master/archive/20170118.libjsqlite.4.4.0.tar.bz2
+wget https://raw.github.com/geopaparazzi/libjsqlite-spatialite-android/master/archive/20180508.libjsqlite.5.0.0.tar.bz2
 
-wget https://raw.github.com/geopaparazzi/libjsqlite-spatialite-android/master/archive/20170118.libjsqlite.R4.4.0.tar.bz2
+wget https://raw.github.com/geopaparazzi/libjsqlite-spatialite-android/master/archive/20180508.libjsqlite.R5.0.0.tar.bz2
 ```
 
 * this version can be used in the next release of `geopaparazzi` :
