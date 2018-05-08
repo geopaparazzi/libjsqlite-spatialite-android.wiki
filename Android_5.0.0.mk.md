@@ -10,6 +10,9 @@
 ---
 **Android_5.0.0.mk - for Spatialite 5.0.0 development, without Rasterlite2**
 * this is based [2018-05-08] on the development spatialite 5.0.0 code extracted from fossil
+   * including **VirtualRouting**
+      * [`Introduction to VirtualRouting`](https://www.gaia-gis.it/fossil/libspatialite/wiki?name=VirtualRouting)
+
 
 * in the `archive` directory there is a archive with the compile library’s:
    * [`20180508.libjsqlite.5.0.0.tar.bz2` - 13.9 MB ](https://raw.github.com/geopaparazzi/libjsqlite-spatialite-android/master/archive/20180508.libjsqlite.5.0.0.tar.bz2)
