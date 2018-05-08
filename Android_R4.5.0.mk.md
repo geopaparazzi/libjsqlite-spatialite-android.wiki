@@ -13,15 +13,16 @@
    * the rasterlite2 development code as of `2018-03-09`
 
 * in the `archive` directory there is a archive with the compile library’s:
-   * [`20170118.libjsqlite.R4.4.0.tar.bz2 - 17.1 MB with RasterLite2 support`](https://raw.github.com/geopaparazzi/libjsqlite-spatialite-android/master/archive/20170118.libjsqlite.R4.4.0.tar.bz2 )
+   * [`20180508.libjsqlite.R5.0.0.tar.bz2 - 20.5 MB with RasterLite2 support`](https://raw.github.com/geopaparazzi/libjsqlite-spatialite-android/master/archive/20180508.libjsqlite.R5.0.0.tar.bz2 )
+(not yet uploaded)
 
 ```linux
-wget https://raw.github.com/geopaparazzi/libjsqlite-spatialite-android/master/archive/20170118.libjsqlite.R4.4.0.tar.bz2
+wget https://raw.github.com/geopaparazzi/libjsqlite-spatialite-android/master/archive/20180508.libjsqlite.R5.0.0.tar.bz2
 ```
 
 ---
 * to create this project:
-   * replace `Android.mk` with `Android_R4.4.0.mk` 
+   * replace `Android.mk` with `Android_R5.0.0.mk` 
    * run
       * `ndk-build clean`
       * `ndk-build`
@@ -122,6 +123,6 @@ $(call import-module,android/cpufeatures)
 ```
 
 ---
-2018-03-09: Mark Johnson, Berlin Germany
+2018-05-08: Mark Johnson, Berlin Germany
 
 ---
