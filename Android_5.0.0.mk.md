@@ -14,7 +14,7 @@
       * [`Introduction to VirtualRouting`](https://www.gaia-gis.it/fossil/libspatialite/wiki?name=VirtualRouting)
 
 
-* in the `archive` directory there is a archive with the compile library’s:
+* in the `archive` directory there is a archive with the compile library’s [**android-21**]:
    * [`20180508.libjsqlite.5.0.0.tar.bz2` - 13.9 MB ](https://raw.github.com/geopaparazzi/libjsqlite-spatialite-android/master/archive/20180508.libjsqlite.5.0.0.tar.bz2)
       * **armeabi-v7a**  32-bit  
       * **arm64-v8a**    64-bit
