@@ -1,7 +1,7 @@
 Welcome to the libjsqlite-spatialite-android wiki!
 
 Project to create the libjsqlite.so used in geopaparazzi
-* ['Configuration used presently [5.0.0] '](Configuration-used-presently)
+* ['Configuration used presently [5.0.0] '](Android_5.0.0.mk)
    * ['Spatialite only'](Configuration-used-presently#project_5.0.0) 
    * ['Spatialite with Rasterlite2'](Configuration-used-presently#project_R4.4.0) 
 * `android-ndk-r16b` was used to compile this project properly
