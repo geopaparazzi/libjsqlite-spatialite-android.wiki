@@ -7,7 +7,7 @@
 **curl 7.59.0 - for Rasterlite2**
 
 The original source code archive can be found in the `archive` directory
-* [`curl-7.59.0.tar.gz` - 3.9 MB](https://raw.github.com/geopaparazzi/libjsqlite-spatialite-android/master/archive/curl-7.59.0.tar.gz)
+* [`curl-7.59.0.tar.bz2` - 2.9 MB](https://raw.github.com/geopaparazzi/libjsqlite-spatialite-android/master/archive/curl-7.59.0.tar.bz2)
 
 **Note**: this version has no problems when being compiled for 64 bit versions
 * ** -DBUILDING_LIBCURL** must be set to avoid `conflicting types for 'curl_easy_escape' and 'curl_easy_unescape'`
