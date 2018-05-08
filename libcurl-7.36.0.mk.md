@@ -9,6 +9,8 @@
 The original source code archive can be found in the `archive` directory
 * [`curl-7.36.0.tar.bz2` - 2.8 MB](https://raw.github.com/geopaparazzi/libjsqlite-spatialite-android/master/archive/curl-7.36.0.tar.bz2)
 
+**Note**: this version contains code that make it difficult to compile for 64 bit versions
+
 ---
 * [`libcurl-7.36.0.mk`](https://raw.github.com/geopaparazzi/libjsqlite-spatialite-android/master/libjsqlite-spatialite-android/spatialite-android-library/jni/libcurl-7.36.0.mk)
    * **used by**:
