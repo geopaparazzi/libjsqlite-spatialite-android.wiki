@@ -41,7 +41,7 @@ The projects are listed in the order of compilation
          * [`libwebp-0.4.0.mk`](libwebp-0.4.0.mk)
          * [`spatialite-4.5.0.mk`](spatialite-4.5.0.mk)
          * [`cairo-1.14.12.mk`](cairo-1.14.12.mk)
-         * [`libcurl-7.36.0.mk`](libcurl-7.36.0.mk)
+         * [`libcurl-7.59.0.mk`](libcurl-7.59.0.mk)
          * [`libgeotiff-1.4.2.mk`](libgeotiff-1.4.2.mk)
             * which is depends on
                * [`proj4-4.9.3.mk`](proj4-4.9.3.mk)
@@ -110,14 +110,14 @@ recovery_mode[STRICT]
 * ` unknown type name 'AndroidCpuFamily'`
    * after compiling correctly for `armeabi`
       * `armeabi-v7a` failed during **libwebp**
-         * added to: `Android_R4.2.0.mk`
+         * added to: `Android_R5.0.0.mk`
             * [`Android NDK CPU Features detection library`](http://www.kandroid.org/ndk/docs/CPU-FEATURES.html)
 
    * add the following in the projects that need `cpufeatures`
       * in this case [`libwebp-0.4.0.mk`](libwebp-0.4.0.mk)
       * `LOCAL_STATIC_LIBRARIES := cpufeatures`
          * after the source files
-   a add as **last** entry in `Android_R4.2.0.mk`
+   a add as **last** entry in `Android_R5.0.0.mk`
 ```c
 $(call import-module,android/cpufeatures)
 ```
