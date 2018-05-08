@@ -4,7 +4,7 @@
 [<-- 'List of Projects'](Home#projects) 
 
 ---
-**Spatialite 4.4.0**
+**Spatialite 4.5.0**
 
 Based on the development source code from 2016-12-10 
 
