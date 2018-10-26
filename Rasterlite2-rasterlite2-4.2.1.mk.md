@@ -1,7 +1,7 @@
-[<-- 'List of Themes'](Home#themes) 
+[<-- 'List of Themes'](Home#themes)
 
 
-[<-- 'List of Projects'](Home#projects) 
+[<-- 'List of Projects'](Home#projects)
 
 ---
 
@@ -12,7 +12,7 @@ The source code used here is based of the **development** version extracted on
 ---
 * used in project make file [`Android_R4.2.1.mk`](Android_R4.2.1.mk)
    * make file `rasterlite2-4.2.1.mk`
-      * reference in project make file [`jsqlite-R4.2.0.mk`](jsqlite-R4.2.0.mk]]
+      * reference in project make file [`jsqlite-R4.2.0.mk`](jsqlite-R4.2.0.mk)
 
 ---
 * [`rasterlite2-4.2.1.mk`](https://raw.github.com/geopaparazzi/libjsqlite-spatialite-android/master/libjsqlite-spatialite-android/spatialite-android-library/jni/rasterlite2-4.2.1.mk)
@@ -66,9 +66,9 @@ rasterlite2_flags := \
    * without `-g` and `-O` added (which overrides  -g):
       * `rasterlite2_flags := -O` in `rasterlite2-4.2.1.mk`
 
-* with `ndk-build V=1` 
+* with `ndk-build V=1`
    * you can see where flags for compiling are being used
-      * the `-g` comes first (from the original `Makefile` of the project) 
+      * the `-g` comes first (from the original `Makefile` of the project)
       * `-O` comes later, overriding `-g`
 
 ---

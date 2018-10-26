@@ -1,18 +1,18 @@
 ---
-[<-- 'List of Themes'] (Home#themes) 
+[<-- 'List of Themes'] (Home#themes)
 
-[<-- 'List of Projects'] (Home#projects) 
+[<-- 'List of Projects'] (Home#projects)
 
 ---
 **liblzma from xz-5.6.0 - for Rasterlite2**
 
 The original source code archive can be found in the `archive` directory
-* [[`xz-5.0.5.tar.bz2` - 621.1 kB |https://raw.github.com/geopaparazzi/libjsqlite-spatialite-android/master/archive/xz-5.0.5.tar.bz2 ]]
+* ['xz-5.0.5.tar.bz2` - 621.1 kB ](https://raw.github.com/geopaparazzi/libjsqlite-spatialite-android/master/archive/xz-5.0.5.tar.bz2 )
 
 ---
 * [`lzma-xz-5.0.5.mk`](https://raw.github.com/geopaparazzi/libjsqlite-spatialite-android/master/libjsqlite-spatialite-android/spatialite-android-library/jni/lzma-xz-5.0.5.mk)
    * **used by**:
-      * [['rasterlite2-4.2.0.mk - Rasterlite2 - with Spatialite 4.2.0-dev'|Rasterlite2---rasterlite2-4.2.0.mk]]
+      * ['rasterlite2-4.2.0.mk - Rasterlite2 - with Spatialite 4.2.0-dev'](Rasterlite2---rasterlite2-4.2.0.mk)
 
 
 ---
@@ -31,7 +31,7 @@ The original source code archive can be found in the `archive` directory
 
 ---
 * **code change**
-   * `none as yet`: 
+   * `none as yet`:
 
 
 ---
